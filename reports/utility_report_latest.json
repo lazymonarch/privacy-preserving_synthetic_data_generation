@@ -1,0 +1,110 @@
+{
+    "processed_dataset_path": "data/processed/heart_disease_processed.csv",
+    "synthetic_paths": {
+        "synthetic_4x": "data/synthetic/synthetic_4x_20260501_224008.csv"
+    },
+    "utility_ratio_results": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "real_accuracy": 0.8152173913043478,
+            "synthetic_accuracy": 0.7228260869565217,
+            "utility_acceptance_ratio": 0.8866666666666667,
+            "utility_ratio_threshold": 0.6,
+            "utility_ratio_passed": true
+        }
+    ],
+    "task_utility_results": [
+        {
+            "dataset": "synthetic_4x",
+            "Model": "RandomForest",
+            "Train Data": "Real",
+            "Accuracy": 0.8152173913043478,
+            "Precision": 0.8207547169811321,
+            "Recall": 0.8529411764705882,
+            "F1": 0.8365384615384616,
+            "ROC_AUC": 0.8797824007651841
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Model": "RandomForest",
+            "Train Data": "Synthetic",
+            "Accuracy": 0.7228260869565217,
+            "Precision": 0.7524752475247525,
+            "Recall": 0.7450980392156863,
+            "F1": 0.7487684729064039,
+            "ROC_AUC": 0.8113940698230512
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Model": "HistGradientBoosting",
+            "Train Data": "Real",
+            "Accuracy": 0.782608695652174,
+            "Precision": 0.7870370370370371,
+            "Recall": 0.8333333333333334,
+            "F1": 0.8095238095238095,
+            "ROC_AUC": 0.8646580583452893
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Model": "HistGradientBoosting",
+            "Train Data": "Synthetic",
+            "Accuracy": 0.7554347826086957,
+            "Precision": 0.7821782178217822,
+            "Recall": 0.7745098039215687,
+            "F1": 0.7783251231527094,
+            "ROC_AUC": 0.8354854136776662
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Model": "LogisticRegression",
+            "Train Data": "Real",
+            "Accuracy": 0.7771739130434783,
+            "Precision": 0.8080808080808081,
+            "Recall": 0.7843137254901961,
+            "F1": 0.7960199004975125,
+            "ROC_AUC": 0.8827116212338594
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Model": "LogisticRegression",
+            "Train Data": "Synthetic",
+            "Accuracy": 0.7391304347826086,
+            "Precision": 0.8,
+            "Recall": 0.7058823529411765,
+            "F1": 0.75,
+            "ROC_AUC": 0.8559301769488283
+        }
+    ],
+    "representation_similarity_results": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "embedding_cosine_similarity": -0.3525225612276767,
+            "embedding_centroid_distance": 53.41152349926732,
+            "embedding_variance_gap": 103.299519970338,
+            "representation_similarity_threshold": -0.3,
+            "representation_similarity_passed": false
+        }
+    ],
+    "approval_matrix": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "statistical_privacy_passed": true,
+            "privacy_gate_passed": true,
+            "utility_acceptance_ratio": 0.8866666666666667,
+            "utility_ratio_passed": true,
+            "accuracy_retention_mean": 0.9343311318311317,
+            "f1_retention_mean": 0.9329091666888715,
+            "task_utility_passed": true,
+            "utility_passed": true,
+            "embedding_cosine_similarity": -0.3525225612276767,
+            "representation_similarity_passed": false,
+            "approval_status": "APPROVED_SYNTHETIC_DATASET"
+        }
+    ],
+    "approved_synthetic_datasets": [
+        "synthetic_4x"
+    ]
+}

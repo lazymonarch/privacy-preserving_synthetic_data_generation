@@ -1,0 +1,2945 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,target_binary
+40,Male,asymptomatic,145,54,,st-t abnormality,124,,0.2,flat,1
+52,Male,asymptomatic,133,360,True,st-t abnormality,126,,0.5,flat,0
+34,Male,atypical angina,105,220,False,normal,134,False,2.2,,0
+47,Male,asymptomatic,132,19,False,lv hypertrophy,63,True,2.6,flat,1
+43,Female,atypical angina,130,133,False,normal,192,False,2.1,,0
+77,Male,non-anginal,128,0,,lv hypertrophy,155,False,2.8,,0
+68,Male,atypical angina,130,49,False,normal,73,True,0.4,,1
+77,Male,asymptomatic,132,249,False,normal,140,True,1.4,flat,1
+45,Male,asymptomatic,118,172,True,normal,165,False,0.2,,0
+66,Male,asymptomatic,187,155,,st-t abnormality,115,True,5.6,flat,1
+48,Male,asymptomatic,129,119,False,normal,86,,1.5,flat,1
+72,Male,asymptomatic,110,308,False,normal,109,True,-1.2,flat,1
+48,Male,asymptomatic,130,111,False,normal,96,True,0.5,upsloping,1
+75,Male,non-anginal,141,0,False,normal,132,True,0.2,flat,0
+49,Male,non-anginal,124,126,False,normal,182,False,-0.1,,0
+57,Male,asymptomatic,129,237,False,normal,135,False,-0.2,downsloping,0
+63,Male,atypical angina,131,148,True,st-t abnormality,140,False,3.2,,1
+46,Female,atypical angina,127,182,,normal,170,False,0.2,,0
+66,Male,asymptomatic,122,160,False,normal,166,False,3.7,flat,1
+47,Male,asymptomatic,132,177,False,st-t abnormality,102,True,2.6,flat,1
+48,Female,asymptomatic,123,150,False,normal,192,True,0.5,,0
+61,Male,atypical angina,132,188,False,normal,150,True,0.0,,1
+41,Female,atypical angina,95,294,False,normal,192,False,0.2,,0
+40,Male,asymptomatic,106,34,False,normal,144,False,0.1,,1
+49,Male,asymptomatic,130,142,False,normal,153,False,4.1,flat,1
+77,Male,asymptomatic,136,136,False,lv hypertrophy,108,False,0.6,flat,1
+77,Male,asymptomatic,120,215,True,,72,True,3.4,flat,1
+57,Male,asymptomatic,140,0,False,normal,144,,0.5,flat,1
+54,Male,asymptomatic,124,187,False,normal,166,False,0.5,,0
+41,Male,asymptomatic,137,298,True,lv hypertrophy,67,False,0.5,upsloping,1
+41,Female,atypical angina,125,127,False,normal,159,False,1.8,,0
+50,Male,asymptomatic,117,266,False,normal,113,False,5.0,flat,0
+48,Female,asymptomatic,126,183,False,st-t abnormality,158,False,-0.4,,0
+38,Male,typical angina,129,0,False,lv hypertrophy,133,False,-0.2,,0
+53,Female,asymptomatic,130,124,True,st-t abnormality,142,False,0.0,upsloping,0
+48,Male,asymptomatic,131,0,False,normal,63,True,3.5,,1
+42,Male,typical angina,147,225,False,normal,129,False,2.9,flat,0
+75,Male,typical angina,149,323,,normal,118,False,-0.2,flat,0
+50,Female,atypical angina,103,169,False,normal,192,False,0.3,upsloping,0
+65,Female,non-anginal,118,221,,normal,87,False,-0.1,,0
+34,Male,atypical angina,134,228,False,lv hypertrophy,140,False,-0.1,,1
+28,Female,typical angina,127,175,False,normal,140,False,0.2,upsloping,0
+50,Male,non-anginal,129,0,,normal,130,True,2.6,flat,0
+75,Male,asymptomatic,130,25,True,normal,128,True,1.3,flat,1
+58,Male,asymptomatic,130,203,True,st-t abnormality,119,False,3.8,,1
+37,Male,atypical angina,127,185,False,normal,140,False,1.2,,0
+52,Male,asymptomatic,133,156,False,st-t abnormality,90,False,1.5,flat,0
+30,Male,non-anginal,114,112,,normal,192,False,0.1,upsloping,0
+71,Male,atypical angina,157,218,False,normal,165,False,0.2,flat,0
+56,Male,non-anginal,140,191,False,st-t abnormality,145,False,0.8,,1
+35,Female,asymptomatic,113,0,False,normal,159,False,1.5,upsloping,1
+60,Male,asymptomatic,129,134,False,st-t abnormality,123,,2.6,,1
+51,Male,asymptomatic,134,10,False,lv hypertrophy,131,,2.8,,1
+40,Female,non-anginal,87,170,False,normal,95,False,-0.1,,0
+41,Male,non-anginal,124,285,False,lv hypertrophy,135,False,0.5,flat,0
+30,Female,atypical angina,130,57,False,normal,152,False,1.4,flat,0
+64,Male,atypical angina,137,179,False,st-t abnormality,182,False,0.7,,0
+45,Female,atypical angina,114,139,False,normal,173,False,-0.2,upsloping,0
+33,Male,typical angina,160,490,True,normal,93,False,-0.1,,0
+35,Female,non-anginal,92,105,False,normal,192,False,0.0,upsloping,0
+54,Male,non-anginal,105,150,False,normal,88,True,0.8,downsloping,1
+64,Male,non-anginal,128,302,False,normal,77,False,3.2,,0
+49,Male,non-anginal,130,381,False,lv hypertrophy,67,False,2.1,,0
+46,Male,non-anginal,126,134,False,normal,184,False,0.2,downsloping,1
+35,Male,non-anginal,130,122,,normal,163,False,5.0,,0
+77,Male,asymptomatic,141,292,False,st-t abnormality,152,True,3.5,flat,1
+47,Male,atypical angina,125,118,False,normal,168,False,-0.1,flat,0
+66,Male,asymptomatic,167,206,False,normal,88,True,2.5,flat,1
+63,Male,asymptomatic,182,21,True,st-t abnormality,63,,4.9,flat,1
+63,Male,asymptomatic,151,23,True,st-t abnormality,63,True,-0.1,flat,1
+58,Male,non-anginal,131,6,False,lv hypertrophy,84,False,4.3,,0
+56,Female,non-anginal,129,0,False,,157,,0.8,flat,1
+36,Male,non-anginal,123,103,,normal,181,False,2.5,downsloping,0
+52,Male,typical angina,112,129,False,st-t abnormality,147,False,2.6,,1
+47,Female,non-anginal,116,152,False,normal,63,False,-0.1,upsloping,0
+36,Female,atypical angina,99,0,True,normal,143,False,0.5,upsloping,1
+77,Male,non-anginal,130,268,True,normal,132,False,2.3,downsloping,1
+35,Male,non-anginal,110,23,False,normal,69,False,-0.2,flat,1
+42,Male,non-anginal,130,66,True,normal,156,False,1.4,,0
+77,Male,atypical angina,131,204,,normal,123,False,1.6,,1
+72,Male,atypical angina,126,158,False,normal,186,True,1.3,upsloping,0
+45,Female,non-anginal,118,115,False,st-t abnormality,140,False,0.5,,0
+73,Male,typical angina,118,178,,normal,120,True,3.4,,0
+38,Female,non-anginal,109,102,False,normal,192,False,-0.1,downsloping,0
+38,Male,atypical angina,124,0,False,normal,109,True,-0.2,upsloping,0
+45,Male,non-anginal,124,138,False,normal,158,False,-0.1,,0
+54,Male,atypical angina,115,115,False,normal,192,False,0.2,,0
+49,Female,asymptomatic,121,282,True,normal,125,False,0.0,upsloping,0
+66,Male,asymptomatic,147,165,True,st-t abnormality,130,True,0.5,downsloping,1
+63,Male,asymptomatic,148,231,True,st-t abnormality,117,False,1.1,flat,1
+73,Male,asymptomatic,139,278,False,lv hypertrophy,63,True,2.1,flat,1
+77,Male,asymptomatic,128,221,False,normal,67,True,2.6,flat,1
+57,Male,asymptomatic,133,195,False,normal,63,True,3.6,,0
+77,Male,non-anginal,120,207,False,normal,178,False,-0.2,,0
+49,Male,non-anginal,123,136,False,normal,87,True,0.1,flat,0
+65,Male,typical angina,127,0,True,st-t abnormality,134,,1.9,upsloping,1
+69,Male,asymptomatic,124,489,True,lv hypertrophy,85,False,1.0,flat,1
+65,Male,asymptomatic,135,248,False,st-t abnormality,98,True,3.6,flat,1
+62,Male,non-anginal,126,0,False,st-t abnormality,132,False,0.6,upsloping,1
+46,Male,asymptomatic,130,125,False,normal,152,True,0.2,flat,1
+46,Female,atypical angina,138,144,False,normal,174,False,-0.1,,0
+70,Male,asymptomatic,115,0,False,st-t abnormality,125,True,2.7,upsloping,0
+55,Male,non-anginal,130,173,False,normal,114,False,0.6,flat,1
+35,Male,non-anginal,127,0,False,normal,149,False,0.5,,0
+77,Male,asymptomatic,112,14,True,normal,192,False,0.0,,1
+62,Male,asymptomatic,187,145,False,normal,95,False,3.3,flat,0
+77,Male,asymptomatic,140,45,True,normal,63,True,2.4,flat,1
+40,Male,non-anginal,167,137,False,normal,148,True,-0.1,upsloping,0
+77,Male,atypical angina,139,9,False,normal,80,True,-0.2,,0
+37,Female,typical angina,130,130,False,lv hypertrophy,71,False,0.9,,0
+77,Male,non-anginal,138,9,False,normal,113,True,-0.2,flat,1
+51,Male,atypical angina,146,13,False,normal,192,False,0.1,,1
+51,Female,non-anginal,143,235,False,st-t abnormality,143,True,1.6,,1
+30,Male,atypical angina,150,126,False,normal,162,False,0.0,,1
+77,Male,asymptomatic,138,41,False,st-t abnormality,112,True,1.1,flat,1
+66,Male,non-anginal,149,213,False,st-t abnormality,173,,0.1,upsloping,1
+28,Female,atypical angina,127,99,False,normal,192,False,0.2,,0
+28,Male,atypical angina,130,210,False,normal,176,False,0.0,upsloping,0
+38,Male,asymptomatic,184,224,False,normal,140,False,2.5,flat,1
+47,Male,asymptomatic,139,0,False,st-t abnormality,133,False,-0.2,upsloping,0
+56,Male,asymptomatic,137,168,False,lv hypertrophy,179,False,1.3,,0
+67,Male,non-anginal,133,180,False,st-t abnormality,133,False,-0.1,,0
+52,Female,non-anginal,116,91,True,lv hypertrophy,171,False,2.0,upsloping,1
+74,Male,non-anginal,131,134,False,normal,118,True,0.1,,1
+53,Male,asymptomatic,131,35,False,lv hypertrophy,77,True,-0.3,flat,1
+63,Male,asymptomatic,130,197,False,st-t abnormality,180,False,-0.3,upsloping,0
+65,Male,asymptomatic,127,134,,st-t abnormality,165,False,0.0,upsloping,0
+77,Male,non-anginal,200,185,False,st-t abnormality,130,False,-0.3,upsloping,1
+65,Male,asymptomatic,160,0,False,lv hypertrophy,153,True,-0.4,flat,0
+53,Male,non-anginal,126,269,False,lv hypertrophy,139,False,0.1,downsloping,1
+38,Male,asymptomatic,118,172,,normal,160,True,0.5,upsloping,1
+55,Male,typical angina,130,223,True,lv hypertrophy,63,False,1.4,flat,0
+42,Female,non-anginal,127,111,False,st-t abnormality,132,False,0.1,,0
+53,Male,asymptomatic,135,216,False,normal,148,True,1.6,flat,0
+77,Male,atypical angina,154,133,,normal,181,False,-0.0,upsloping,0
+63,Male,asymptomatic,135,187,False,normal,106,True,5.5,flat,1
+29,Male,non-anginal,91,152,False,normal,181,False,-0.1,,0
+43,Male,asymptomatic,135,146,True,normal,128,False,-0.1,flat,1
+77,Male,asymptomatic,137,2,False,normal,79,True,1.5,flat,1
+50,Male,asymptomatic,127,126,,lv hypertrophy,174,True,2.2,,0
+67,Male,asymptomatic,168,0,False,normal,72,True,4.2,,1
+55,Male,asymptomatic,124,200,False,normal,119,True,3.5,upsloping,1
+63,Male,non-anginal,124,123,False,lv hypertrophy,93,False,0.5,,0
+50,Male,asymptomatic,172,0,,normal,63,True,2.3,downsloping,1
+59,Female,non-anginal,112,250,False,normal,177,False,0.1,,0
+71,Male,asymptomatic,110,249,True,normal,120,True,0.5,downsloping,1
+48,Male,asymptomatic,120,246,,lv hypertrophy,123,False,-2.6,,0
+47,Male,atypical angina,118,142,False,normal,154,False,-2.6,,0
+29,Male,asymptomatic,98,178,False,lv hypertrophy,160,False,3.6,flat,1
+60,Male,atypical angina,155,122,False,normal,183,False,-0.2,upsloping,0
+52,Male,non-anginal,137,228,False,normal,122,True,-0.2,flat,1
+48,Male,atypical angina,125,29,False,lv hypertrophy,140,False,0.5,flat,1
+41,Female,atypical angina,144,184,False,normal,163,False,0.1,upsloping,0
+77,Male,asymptomatic,107,250,True,st-t abnormality,139,True,3.8,flat,1
+50,Male,asymptomatic,131,259,True,normal,108,True,1.3,downsloping,1
+58,Male,asymptomatic,144,232,False,normal,174,False,1.4,downsloping,1
+39,Male,asymptomatic,120,256,False,normal,140,False,2.8,flat,0
+34,Male,asymptomatic,180,130,True,normal,144,,3.1,,0
+40,Male,atypical angina,133,268,True,normal,180,False,-0.2,upsloping,0
+58,Male,asymptomatic,130,35,,normal,63,True,3.7,flat,1
+66,Male,asymptomatic,118,176,False,normal,192,True,1.2,upsloping,1
+38,Female,atypical angina,119,221,False,normal,144,False,1.8,,0
+75,Male,non-anginal,136,603,True,normal,131,False,-0.2,upsloping,1
+41,Female,non-anginal,108,101,,normal,187,False,-0.1,,0
+77,Female,asymptomatic,131,603,False,st-t abnormality,68,True,1.3,flat,1
+47,Male,non-anginal,124,129,,st-t abnormality,192,False,-0.1,upsloping,0
+71,Male,asymptomatic,118,0,False,st-t abnormality,63,True,0.1,flat,1
+41,Male,asymptomatic,103,208,True,normal,136,False,3.9,upsloping,0
+57,Female,atypical angina,131,122,False,st-t abnormality,188,False,-0.2,,0
+77,Male,asymptomatic,151,10,True,st-t abnormality,141,True,0.3,flat,1
+57,Male,non-anginal,116,125,False,normal,146,True,1.5,flat,1
+45,Male,non-anginal,106,123,,normal,152,False,0.5,,0
+54,Male,atypical angina,161,179,False,st-t abnormality,144,False,0.9,,0
+66,Male,atypical angina,130,132,False,normal,137,False,0.4,upsloping,0
+50,Male,asymptomatic,130,143,False,normal,180,False,4.3,,1
+72,Female,non-anginal,120,137,False,normal,140,False,1.3,upsloping,1
+63,Female,atypical angina,125,161,False,lv hypertrophy,63,False,1.0,,0
+31,Male,atypical angina,125,156,,st-t abnormality,68,False,0.0,,0
+58,Male,atypical angina,129,150,False,normal,175,False,1.4,,0
+68,Male,asymptomatic,136,6,True,st-t abnormality,71,,0.1,flat,1
+74,Male,asymptomatic,134,302,False,normal,112,True,3.3,flat,1
+44,Male,non-anginal,120,236,False,normal,151,False,2.9,downsloping,1
+77,Male,non-anginal,138,0,True,normal,109,True,1.0,downsloping,1
+45,Male,non-anginal,112,137,False,normal,180,False,-0.2,,0
+63,Male,non-anginal,119,0,,normal,149,False,1.1,,1
+35,Male,non-anginal,127,209,False,normal,189,True,0.1,,0
+72,Male,non-anginal,129,169,,normal,108,True,-2.6,downsloping,1
+47,Male,asymptomatic,132,190,False,normal,141,True,0.5,flat,0
+41,Male,asymptomatic,133,304,False,lv hypertrophy,127,False,1.0,upsloping,0
+37,Male,atypical angina,168,321,False,normal,129,True,-0.1,,1
+54,Male,asymptomatic,132,0,False,normal,127,,1.5,flat,1
+77,Male,asymptomatic,128,0,True,normal,63,True,1.7,flat,1
+28,Male,atypical angina,119,198,False,st-t abnormality,106,False,-0.0,upsloping,0
+54,Female,non-anginal,142,154,False,st-t abnormality,144,False,2.2,,0
+69,Male,non-anginal,125,130,True,normal,116,False,-0.1,flat,1
+62,Male,asymptomatic,156,368,,normal,140,False,0.5,upsloping,0
+36,Male,asymptomatic,129,111,False,normal,106,False,0.2,,0
+62,Male,atypical angina,133,0,False,normal,161,False,5.6,flat,1
+48,Female,asymptomatic,94,198,False,normal,184,False,0.5,,1
+69,Male,asymptomatic,130,60,,normal,63,True,1.2,flat,1
+44,Male,asymptomatic,125,0,True,lv hypertrophy,140,True,0.5,upsloping,0
+66,Male,asymptomatic,134,146,False,st-t abnormality,127,True,0.1,,0
+48,Male,atypical angina,152,121,False,normal,192,False,-0.1,,0
+71,Male,non-anginal,147,125,False,lv hypertrophy,130,False,-0.1,,0
+77,Female,atypical angina,169,200,True,st-t abnormality,189,False,0.5,upsloping,0
+69,Male,asymptomatic,135,0,,normal,103,True,4.1,downsloping,1
+49,Female,non-anginal,133,89,False,normal,189,False,-0.3,,0
+77,Male,asymptomatic,122,173,,lv hypertrophy,131,False,0.1,flat,0
+61,Male,asymptomatic,129,205,,st-t abnormality,118,True,0.5,flat,1
+64,Male,atypical angina,137,231,False,normal,114,False,-0.1,flat,1
+67,Male,atypical angina,111,112,False,normal,192,False,0.1,,0
+72,Male,asymptomatic,110,152,False,normal,131,True,2.3,flat,1
+55,Male,asymptomatic,104,213,True,st-t abnormality,124,True,1.6,flat,1
+62,Male,non-anginal,120,214,False,normal,157,False,0.5,flat,0
+40,Male,non-anginal,148,166,True,lv hypertrophy,114,,-0.2,upsloping,0
+36,Female,atypical angina,130,136,True,normal,180,False,-0.1,,0
+48,Male,atypical angina,123,141,False,normal,129,False,-0.2,upsloping,1
+52,Male,non-anginal,116,112,False,normal,192,True,-0.1,upsloping,0
+44,Male,asymptomatic,114,279,False,normal,66,False,0.1,flat,1
+49,Female,atypical angina,116,231,False,normal,164,True,-0.0,,1
+34,Male,typical angina,144,221,False,normal,80,False,0.3,flat,1
+77,Male,non-anginal,140,342,,st-t abnormality,82,False,3.0,,0
+29,Male,atypical angina,118,178,,normal,163,False,0.5,,0
+41,Male,non-anginal,134,387,False,normal,75,,1.8,downsloping,1
+29,Female,atypical angina,127,92,False,normal,192,False,0.2,,0
+38,Male,asymptomatic,151,144,False,st-t abnormality,104,,3.0,upsloping,1
+54,Male,non-anginal,127,0,False,lv hypertrophy,153,True,3.2,,0
+71,Male,asymptomatic,130,55,False,st-t abnormality,63,True,5.0,downsloping,1
+76,Male,asymptomatic,130,197,False,normal,121,True,3.7,flat,1
+55,Male,non-anginal,126,198,False,st-t abnormality,151,False,0.1,upsloping,0
+74,Male,asymptomatic,134,170,True,lv hypertrophy,74,False,0.5,downsloping,1
+56,Female,atypical angina,121,114,False,normal,192,False,0.0,,0
+44,Male,asymptomatic,110,207,False,normal,93,False,0.5,upsloping,0
+55,Male,asymptomatic,175,1,False,lv hypertrophy,81,True,0.1,flat,1
+28,Female,atypical angina,132,117,False,normal,164,False,0.1,,0
+50,Male,asymptomatic,140,195,False,st-t abnormality,65,True,1.5,flat,1
+68,Male,asymptomatic,119,227,False,normal,63,True,0.5,flat,1
+63,Male,asymptomatic,131,227,False,normal,68,True,2.6,flat,1
+58,Male,non-anginal,129,207,False,normal,140,False,0.3,upsloping,0
+55,Male,asymptomatic,106,185,,st-t abnormality,146,True,1.7,flat,1
+53,Male,asymptomatic,103,308,False,normal,140,False,3.8,,0
+71,Male,asymptomatic,159,0,True,normal,119,False,1.1,downsloping,1
+77,Male,atypical angina,127,134,False,normal,144,False,-0.2,,0
+56,Male,asymptomatic,127,281,True,normal,70,True,2.0,flat,1
+63,Male,non-anginal,156,199,False,st-t abnormality,124,False,-0.2,downsloping,0
+43,Male,asymptomatic,145,180,False,normal,148,,4.4,flat,1
+55,Male,asymptomatic,130,147,False,normal,78,False,0.0,flat,1
+61,Male,asymptomatic,132,12,True,normal,63,False,0.9,flat,1
+57,Female,typical angina,130,129,,normal,113,False,1.6,,0
+45,Male,asymptomatic,140,152,True,normal,164,False,2.5,flat,1
+32,Male,atypical angina,127,0,False,st-t abnormality,186,False,0.2,,0
+67,Male,typical angina,143,0,False,normal,178,False,0.2,flat,1
+56,Male,non-anginal,133,118,False,st-t abnormality,178,,0.5,upsloping,0
+28,Female,asymptomatic,134,269,False,normal,94,False,0.5,,0
+76,Male,typical angina,138,26,,st-t abnormality,63,True,4.6,flat,1
+59,Male,asymptomatic,130,226,False,normal,71,True,1.4,flat,1
+28,Female,atypical angina,128,116,False,normal,192,False,0.1,,0
+58,Male,asymptomatic,132,252,True,st-t abnormality,129,False,0.5,flat,1
+46,Female,atypical angina,131,129,False,normal,192,,0.1,,0
+77,Male,asymptomatic,129,168,True,st-t abnormality,63,True,5.5,flat,1
+64,Female,non-anginal,123,233,False,st-t abnormality,127,False,2.8,upsloping,0
+37,Female,atypical angina,91,119,False,normal,191,False,0.0,,0
+66,Male,non-anginal,128,237,False,lv hypertrophy,119,True,0.9,,1
+39,Male,non-anginal,138,100,False,normal,149,False,1.2,,0
+43,Male,non-anginal,121,3,False,lv hypertrophy,110,False,1.5,,0
+77,Male,non-anginal,127,85,False,normal,182,False,3.3,,0
+57,Male,asymptomatic,124,188,True,normal,140,True,0.5,flat,1
+33,Female,atypical angina,94,209,False,normal,174,False,0.8,,0
+28,Male,asymptomatic,119,307,True,normal,154,False,-0.1,,0
+65,Male,atypical angina,112,41,False,lv hypertrophy,63,True,1.6,upsloping,1
+66,Male,non-anginal,160,221,False,normal,123,False,0.1,flat,1
+47,Male,non-anginal,120,134,True,st-t abnormality,137,True,0.2,,1
+42,Male,atypical angina,112,197,False,normal,152,False,0.5,,0
+40,Male,asymptomatic,111,221,False,,111,False,0.5,,0
+40,Female,atypical angina,125,184,False,normal,192,False,0.5,,0
+64,Male,atypical angina,166,267,,st-t abnormality,119,False,1.1,,1
+34,Male,atypical angina,142,92,False,normal,172,False,0.1,downsloping,0
+43,Male,typical angina,173,0,False,normal,66,False,-2.6,upsloping,1
+46,Female,atypical angina,121,221,False,lv hypertrophy,115,False,2.9,flat,1
+38,Male,atypical angina,94,143,True,st-t abnormality,148,False,-0.2,,0
+77,Male,asymptomatic,143,129,False,normal,140,True,-0.0,flat,1
+48,Male,non-anginal,110,111,False,normal,192,False,0.1,,0
+77,Male,non-anginal,120,0,False,normal,140,True,2.6,upsloping,1
+71,Male,asymptomatic,133,177,False,normal,136,True,1.7,flat,1
+77,Male,asymptomatic,131,186,False,,75,True,1.6,flat,1
+44,Male,atypical angina,109,392,False,normal,158,False,0.0,upsloping,1
+29,Female,non-anginal,109,195,,normal,162,False,0.0,,0
+77,Male,asymptomatic,125,0,True,normal,91,False,-0.1,,1
+37,Male,asymptomatic,132,58,,normal,65,False,4.8,,1
+58,Male,asymptomatic,130,42,False,lv hypertrophy,120,False,1.8,upsloping,1
+40,Male,asymptomatic,147,190,False,normal,132,,0.2,flat,1
+49,Male,asymptomatic,138,178,True,normal,189,False,0.2,flat,1
+51,Male,asymptomatic,130,255,True,normal,165,False,0.5,upsloping,1
+53,Male,asymptomatic,134,350,,normal,135,True,0.5,,1
+40,Male,asymptomatic,130,232,False,normal,182,False,0.5,,0
+69,Female,asymptomatic,116,155,False,normal,159,False,1.6,downsloping,0
+77,Male,atypical angina,137,148,False,st-t abnormality,147,False,2.3,upsloping,0
+77,Male,asymptomatic,111,14,True,normal,63,True,4.4,flat,1
+77,Male,asymptomatic,129,0,False,st-t abnormality,117,False,0.2,flat,1
+59,Male,asymptomatic,128,153,False,normal,141,False,0.5,upsloping,0
+60,Female,non-anginal,149,211,False,normal,164,False,0.2,,0
+77,Male,asymptomatic,146,167,True,normal,93,True,0.1,flat,1
+62,Female,atypical angina,129,181,True,st-t abnormality,169,,0.5,downsloping,1
+65,Female,atypical angina,118,253,True,normal,131,False,4.0,flat,1
+65,Female,atypical angina,131,221,False,normal,85,,4.3,upsloping,1
+41,Male,asymptomatic,143,174,,normal,116,False,1.6,upsloping,1
+35,Female,non-anginal,133,51,False,normal,179,False,-0.1,,0
+37,Male,asymptomatic,119,163,False,lv hypertrophy,128,True,1.1,flat,0
+71,Male,asymptomatic,140,0,False,normal,170,True,-0.1,upsloping,1
+67,Male,asymptomatic,137,217,False,normal,101,,0.5,flat,1
+64,Male,asymptomatic,116,23,,lv hypertrophy,63,False,1.2,,1
+44,Male,asymptomatic,126,88,False,normal,140,False,5.7,,0
+39,Male,non-anginal,96,236,False,st-t abnormality,121,False,-0.3,,0
+51,Female,atypical angina,143,152,False,normal,127,False,-2.6,,0
+67,Male,asymptomatic,129,12,True,lv hypertrophy,69,False,3.7,flat,1
+52,Female,typical angina,127,603,True,normal,136,False,1.1,flat,1
+52,Male,asymptomatic,111,235,False,lv hypertrophy,150,True,0.9,,0
+56,Male,asymptomatic,120,159,,st-t abnormality,133,False,0.5,,0
+54,Male,asymptomatic,160,159,True,lv hypertrophy,161,False,0.2,upsloping,0
+77,Male,asymptomatic,131,176,False,lv hypertrophy,63,True,1.7,,1
+53,Male,asymptomatic,125,201,True,normal,140,True,-1.2,flat,0
+60,Male,asymptomatic,131,0,False,normal,141,False,2.8,flat,1
+65,Male,non-anginal,171,149,False,normal,148,False,0.7,downsloping,1
+41,Female,atypical angina,116,0,False,normal,178,False,1.7,,0
+60,Female,asymptomatic,144,153,False,st-t abnormality,165,,1.9,upsloping,1
+56,Male,non-anginal,155,92,False,normal,175,False,0.2,flat,0
+54,Male,atypical angina,114,0,False,st-t abnormality,74,True,-0.2,,1
+50,Male,typical angina,129,160,False,lv hypertrophy,63,False,0.2,,0
+73,Male,non-anginal,130,0,False,st-t abnormality,97,False,0.5,flat,0
+48,Female,atypical angina,138,126,False,normal,167,False,2.1,,0
+45,Male,asymptomatic,96,174,False,normal,139,False,0.2,upsloping,0
+56,Male,asymptomatic,172,219,,st-t abnormality,163,False,-0.1,,1
+28,Female,atypical angina,131,122,False,normal,190,False,-0.1,,0
+38,Female,atypical angina,130,111,False,lv hypertrophy,140,False,0.2,,0
+51,Male,asymptomatic,132,154,False,normal,140,False,1.2,,1
+77,Male,asymptomatic,170,41,True,,127,True,-0.2,,1
+77,Male,asymptomatic,130,1,False,normal,63,False,5.3,,1
+41,Male,non-anginal,94,172,True,lv hypertrophy,165,True,-0.1,flat,0
+62,Male,non-anginal,132,221,False,normal,98,True,2.7,upsloping,0
+62,Male,non-anginal,116,153,False,normal,140,True,0.3,flat,1
+49,Male,typical angina,127,171,True,normal,144,False,4.6,flat,1
+58,Male,non-anginal,143,0,True,st-t abnormality,188,False,0.0,upsloping,1
+49,Male,atypical angina,124,299,False,normal,140,,2.2,,1
+55,Male,atypical angina,132,291,False,normal,140,False,-0.6,,0
+65,Male,asymptomatic,125,23,False,normal,145,True,-0.1,downsloping,1
+45,Female,non-anginal,84,330,False,normal,187,True,-0.1,,0
+56,Male,asymptomatic,140,247,False,normal,134,False,2.8,upsloping,1
+68,Male,asymptomatic,128,138,False,normal,154,True,0.2,flat,0
+62,Male,asymptomatic,86,0,False,normal,112,True,-0.3,,1
+77,Male,asymptomatic,145,203,True,st-t abnormality,63,True,1.7,flat,1
+77,Male,asymptomatic,135,235,,st-t abnormality,63,True,2.5,flat,1
+47,Male,typical angina,173,160,False,normal,159,False,-0.2,,0
+55,Female,atypical angina,161,122,False,normal,174,False,3.3,,0
+48,Female,asymptomatic,185,159,False,normal,192,False,-0.1,downsloping,0
+43,Male,non-anginal,120,221,False,normal,152,False,-0.2,upsloping,0
+53,Male,atypical angina,130,178,False,normal,145,False,-0.0,,0
+34,Male,typical angina,126,119,False,normal,141,False,-0.2,upsloping,0
+51,Male,non-anginal,124,0,,normal,163,True,4.5,downsloping,1
+67,Male,asymptomatic,156,0,False,normal,141,True,2.8,flat,1
+48,Female,non-anginal,108,123,,lv hypertrophy,143,False,0.1,flat,0
+52,Female,atypical angina,111,119,False,normal,192,False,-0.2,,0
+50,Male,asymptomatic,124,198,False,normal,69,True,0.1,downsloping,1
+69,Male,asymptomatic,115,153,,st-t abnormality,103,,0.2,downsloping,0
+69,Male,non-anginal,166,0,False,normal,192,False,0.6,downsloping,1
+36,Male,asymptomatic,142,207,True,normal,130,,0.1,flat,1
+70,Male,asymptomatic,137,221,False,normal,121,True,2.6,downsloping,1
+75,Male,asymptomatic,127,0,False,normal,108,True,1.8,upsloping,1
+56,Male,asymptomatic,175,246,False,lv hypertrophy,63,False,1.5,flat,1
+77,Male,asymptomatic,138,0,True,normal,144,True,2.1,downsloping,1
+36,Female,atypical angina,129,229,False,normal,136,False,4.3,upsloping,1
+76,Male,asymptomatic,135,192,True,lv hypertrophy,63,True,3.2,downsloping,1
+28,Female,non-anginal,131,236,True,st-t abnormality,95,False,0.5,,0
+57,Male,asymptomatic,138,0,False,st-t abnormality,86,True,0.8,flat,0
+72,Male,asymptomatic,96,249,True,normal,77,True,2.2,downsloping,1
+66,Male,asymptomatic,136,0,False,st-t abnormality,102,True,3.1,flat,1
+28,Male,non-anginal,128,291,False,normal,141,False,-0.2,,0
+70,Male,asymptomatic,128,221,,normal,161,True,1.0,,0
+57,Male,asymptomatic,138,180,False,normal,128,False,0.1,flat,1
+75,Male,asymptomatic,144,5,False,normal,63,True,1.7,flat,1
+70,Male,asymptomatic,129,236,True,normal,124,False,0.2,upsloping,1
+28,Female,atypical angina,137,117,False,normal,192,False,0.0,,0
+28,Male,asymptomatic,116,168,False,normal,132,False,0.2,flat,0
+54,Male,asymptomatic,133,0,False,st-t abnormality,133,False,0.7,flat,1
+39,Male,atypical angina,150,227,False,normal,147,False,0.2,,0
+42,Female,atypical angina,135,143,False,normal,152,False,0.1,,0
+59,Male,asymptomatic,129,201,True,normal,145,False,0.2,,1
+55,Male,asymptomatic,130,259,False,normal,83,False,-0.1,flat,1
+61,Male,asymptomatic,94,125,False,normal,137,False,2.7,flat,0
+70,Male,asymptomatic,152,603,True,st-t abnormality,63,True,1.6,flat,1
+55,Male,asymptomatic,130,189,,,162,False,2.7,upsloping,1
+60,Female,non-anginal,125,256,,normal,133,True,0.1,upsloping,0
+64,Male,non-anginal,137,227,,normal,124,True,6.2,downsloping,1
+43,Female,atypical angina,125,0,False,normal,189,False,-0.2,,0
+66,Male,asymptomatic,146,200,,st-t abnormality,143,False,1.1,flat,1
+48,Female,asymptomatic,134,145,False,normal,156,False,-0.2,upsloping,0
+54,Male,non-anginal,138,223,True,st-t abnormality,188,True,2.2,downsloping,1
+77,Female,non-anginal,113,0,True,normal,125,False,0.5,upsloping,1
+58,Female,non-anginal,147,143,False,normal,141,True,0.2,upsloping,1
+69,Male,atypical angina,122,223,,normal,151,True,1.6,flat,1
+43,Female,atypical angina,119,126,False,normal,159,False,1.4,,1
+49,Male,atypical angina,110,255,False,normal,157,False,0.6,upsloping,1
+61,Male,atypical angina,176,318,True,normal,91,False,3.1,flat,1
+75,Male,asymptomatic,135,181,,st-t abnormality,94,False,2.2,upsloping,0
+28,Female,typical angina,130,150,False,normal,87,False,0.5,flat,0
+48,Male,non-anginal,113,138,False,normal,141,False,-0.3,flat,0
+52,Female,atypical angina,129,124,False,normal,191,False,-0.0,upsloping,0
+61,Male,non-anginal,130,221,False,lv hypertrophy,123,True,-0.6,,1
+66,Male,non-anginal,104,0,,st-t abnormality,176,False,-0.0,,1
+64,Female,asymptomatic,121,217,False,normal,91,False,1.1,downsloping,1
+49,Male,non-anginal,145,132,,,140,True,2.5,flat,0
+52,Female,non-anginal,163,138,False,normal,187,False,0.2,upsloping,0
+53,Male,non-anginal,98,240,False,normal,175,False,-0.3,upsloping,0
+50,Male,asymptomatic,135,136,False,lv hypertrophy,74,,2.4,upsloping,1
+44,Male,asymptomatic,104,234,False,lv hypertrophy,140,,0.4,flat,0
+45,Male,asymptomatic,155,221,False,normal,136,False,3.3,downsloping,1
+47,Male,atypical angina,128,0,True,normal,134,False,-0.1,flat,1
+40,Female,non-anginal,96,123,False,normal,151,False,-0.2,,0
+44,Male,non-anginal,115,311,True,normal,63,True,3.0,flat,1
+64,Male,asymptomatic,120,155,False,normal,63,,-0.0,flat,1
+48,Female,atypical angina,114,221,True,lv hypertrophy,89,False,-0.0,,1
+44,Male,non-anginal,129,155,False,lv hypertrophy,162,False,-0.1,,0
+38,Male,non-anginal,121,143,False,normal,124,False,0.1,,1
+48,Male,asymptomatic,136,0,False,normal,65,True,2.4,downsloping,1
+40,Female,atypical angina,161,0,False,normal,192,True,1.4,,0
+34,Female,asymptomatic,125,104,False,normal,163,False,0.2,flat,1
+42,Male,non-anginal,129,124,,normal,192,False,-0.2,,0
+28,Male,non-anginal,146,172,False,st-t abnormality,192,,-0.1,,0
+67,Male,non-anginal,129,0,False,normal,148,True,-0.2,upsloping,1
+65,Male,asymptomatic,125,286,True,st-t abnormality,110,True,1.5,upsloping,1
+75,Male,asymptomatic,145,0,False,normal,148,False,1.0,upsloping,1
+77,Male,asymptomatic,146,239,False,st-t abnormality,63,True,-0.8,flat,1
+70,Male,asymptomatic,125,221,False,st-t abnormality,115,True,1.8,flat,1
+77,Male,non-anginal,108,2,False,st-t abnormality,113,True,-0.2,,1
+36,Male,non-anginal,135,27,,normal,126,True,0.5,downsloping,0
+77,Male,asymptomatic,132,0,True,normal,174,True,1.1,flat,1
+62,Male,asymptomatic,173,26,False,normal,96,True,2.0,,1
+58,Male,asymptomatic,129,144,True,lv hypertrophy,102,True,0.9,,1
+56,Male,atypical angina,134,0,False,normal,159,False,0.1,flat,0
+56,Male,asymptomatic,130,163,False,lv hypertrophy,110,True,3.6,flat,1
+62,Male,atypical angina,131,108,False,st-t abnormality,135,False,0.1,,0
+47,Male,atypical angina,150,135,False,normal,192,False,0.2,,0
+35,Female,non-anginal,134,140,False,normal,167,False,-0.1,upsloping,0
+69,Male,asymptomatic,180,179,False,st-t abnormality,77,,0.5,upsloping,1
+36,Female,asymptomatic,103,237,True,normal,150,True,4.4,upsloping,1
+73,Male,non-anginal,133,336,False,st-t abnormality,63,False,0.0,,1
+53,Female,non-anginal,91,102,True,normal,160,False,-0.0,,0
+47,Male,asymptomatic,137,0,False,normal,94,False,-0.1,downsloping,1
+48,Female,non-anginal,130,92,False,st-t abnormality,186,False,0.0,upsloping,0
+61,Male,asymptomatic,126,221,False,lv hypertrophy,86,False,1.5,downsloping,0
+77,Male,asymptomatic,136,156,False,lv hypertrophy,86,True,4.8,flat,1
+34,Male,asymptomatic,117,194,False,lv hypertrophy,111,False,2.1,,1
+75,Male,non-anginal,138,202,True,st-t abnormality,63,True,1.3,flat,1
+40,Male,asymptomatic,200,260,False,st-t abnormality,63,True,0.4,,0
+49,Male,non-anginal,120,193,False,normal,138,,0.5,upsloping,1
+77,Male,non-anginal,148,241,False,st-t abnormality,153,True,1.2,upsloping,0
+74,Male,non-anginal,131,130,False,normal,102,True,2.1,upsloping,1
+48,Female,atypical angina,130,203,False,normal,191,False,1.8,,0
+48,Male,asymptomatic,128,290,,st-t abnormality,73,,3.8,,0
+43,Male,non-anginal,131,150,False,normal,114,False,3.1,,0
+75,Male,asymptomatic,87,0,True,normal,138,True,4.8,flat,1
+29,Male,typical angina,125,216,,normal,98,True,1.2,upsloping,0
+39,Female,non-anginal,142,133,False,normal,128,True,0.1,,0
+37,Male,non-anginal,117,0,True,normal,180,False,0.2,,0
+53,Male,asymptomatic,130,22,False,normal,121,True,2.9,flat,1
+29,Female,non-anginal,130,178,False,lv hypertrophy,157,False,1.7,upsloping,0
+77,Male,non-anginal,120,96,False,st-t abnormality,177,False,-0.3,,0
+57,Female,asymptomatic,147,270,False,normal,169,False,2.2,downsloping,0
+55,Female,non-anginal,122,164,False,normal,140,True,0.0,downsloping,0
+69,Male,non-anginal,129,0,,st-t abnormality,87,True,-0.1,,0
+55,Male,non-anginal,139,124,False,normal,67,True,5.6,,1
+28,Male,non-anginal,110,115,False,normal,175,False,-0.2,,0
+67,Male,asymptomatic,174,268,,st-t abnormality,66,True,3.4,flat,1
+77,Male,asymptomatic,138,107,,normal,182,True,0.2,downsloping,1
+54,Male,non-anginal,121,180,True,normal,119,False,1.5,flat,0
+54,Male,atypical angina,111,155,,normal,140,True,0.4,flat,1
+31,Male,non-anginal,116,0,False,normal,165,False,1.2,upsloping,0
+69,Male,atypical angina,130,252,False,normal,145,False,0.1,upsloping,1
+75,Male,asymptomatic,137,52,False,normal,63,False,0.2,flat,1
+32,Female,atypical angina,117,158,False,normal,144,False,-0.2,,0
+67,Female,asymptomatic,109,115,False,normal,144,False,0.2,,0
+77,Male,asymptomatic,124,20,True,lv hypertrophy,95,True,1.5,flat,1
+73,Male,asymptomatic,150,277,True,normal,80,True,1.4,upsloping,1
+57,Male,asymptomatic,174,0,False,normal,185,True,-0.1,flat,1
+41,Male,typical angina,130,113,True,normal,121,False,5.6,flat,1
+48,Male,asymptomatic,173,215,False,normal,63,,4.4,flat,1
+44,Female,non-anginal,92,125,False,normal,147,False,3.0,flat,1
+53,Male,non-anginal,128,185,,normal,161,False,1.9,flat,0
+77,Male,asymptomatic,200,187,False,normal,137,True,1.1,upsloping,1
+64,Male,non-anginal,86,214,,normal,108,False,0.2,,1
+64,Male,typical angina,130,153,False,lv hypertrophy,136,True,4.2,flat,1
+42,Female,atypical angina,86,136,False,normal,180,False,0.0,upsloping,0
+52,Male,asymptomatic,125,190,False,st-t abnormality,141,False,-0.1,flat,1
+48,Female,non-anginal,134,252,False,normal,177,False,1.0,upsloping,0
+66,Male,typical angina,132,325,,normal,63,True,0.6,downsloping,1
+31,Male,atypical angina,117,38,False,normal,152,False,-0.1,flat,0
+77,Male,asymptomatic,125,203,False,normal,142,False,0.0,,1
+76,Male,asymptomatic,147,283,,normal,140,False,1.0,,1
+57,Male,asymptomatic,126,40,False,normal,99,True,0.5,flat,1
+77,Female,non-anginal,128,289,False,st-t abnormality,68,True,0.6,flat,0
+56,Male,non-anginal,127,171,False,normal,192,False,2.0,flat,1
+48,Female,atypical angina,143,144,False,normal,181,False,0.1,flat,0
+58,Female,asymptomatic,119,221,False,lv hypertrophy,119,False,4.1,flat,1
+54,Male,asymptomatic,130,0,False,st-t abnormality,105,True,2.6,upsloping,1
+28,Male,non-anginal,130,114,False,st-t abnormality,189,,0.3,,1
+42,Male,non-anginal,82,150,True,st-t abnormality,63,False,-0.2,flat,0
+77,Male,asymptomatic,170,27,,normal,129,False,-0.1,flat,1
+68,Male,non-anginal,153,141,False,lv hypertrophy,138,False,2.3,,1
+58,Male,atypical angina,160,134,False,normal,69,False,0.0,upsloping,1
+44,Male,non-anginal,125,104,False,normal,189,False,-0.2,,0
+56,Female,non-anginal,145,156,False,normal,150,False,-0.3,,0
+77,Male,asymptomatic,127,171,False,normal,135,True,2.0,flat,1
+59,Male,non-anginal,125,293,False,lv hypertrophy,137,True,-0.0,flat,1
+48,Male,asymptomatic,133,221,False,st-t abnormality,63,True,0.5,flat,1
+42,Female,atypical angina,132,221,False,normal,135,False,0.2,,0
+32,Female,atypical angina,128,122,False,normal,148,False,0.7,,0
+77,Male,asymptomatic,130,224,False,normal,125,,0.9,flat,1
+77,Male,asymptomatic,100,0,True,st-t abnormality,63,True,1.0,flat,1
+74,Male,asymptomatic,97,0,False,st-t abnormality,119,False,0.8,flat,1
+77,Female,asymptomatic,125,0,False,normal,140,False,1.6,,0
+42,Male,non-anginal,147,94,False,st-t abnormality,155,False,2.1,upsloping,1
+46,Male,atypical angina,126,228,False,lv hypertrophy,130,False,0.0,,1
+28,Male,non-anginal,130,106,False,normal,179,False,0.3,flat,0
+54,Male,non-anginal,118,62,,normal,140,True,0.1,,0
+42,Female,asymptomatic,145,359,False,normal,110,False,0.1,,0
+41,Male,atypical angina,93,165,False,st-t abnormality,166,False,1.3,,1
+65,Male,asymptomatic,131,309,False,st-t abnormality,65,False,1.4,flat,0
+42,Male,non-anginal,114,248,False,lv hypertrophy,140,False,2.9,flat,1
+58,Male,asymptomatic,139,154,False,st-t abnormality,114,False,-0.1,upsloping,0
+61,Male,non-anginal,169,230,True,normal,63,,0.5,flat,1
+56,Female,atypical angina,128,234,False,normal,192,False,0.0,upsloping,0
+58,Male,asymptomatic,134,174,False,st-t abnormality,158,False,-2.6,,0
+60,Male,non-anginal,175,0,True,normal,140,False,1.5,,0
+58,Male,atypical angina,127,0,False,normal,187,True,0.1,,1
+59,Male,non-anginal,134,142,True,normal,141,False,-0.2,,1
+55,Male,typical angina,141,37,True,lv hypertrophy,116,,0.1,,1
+28,Male,atypical angina,123,0,,normal,157,False,0.5,downsloping,0
+28,Female,atypical angina,138,270,False,normal,192,False,0.1,,0
+67,Male,atypical angina,130,150,False,normal,125,False,-2.6,,0
+71,Male,asymptomatic,100,174,False,normal,98,False,0.0,,1
+77,Male,asymptomatic,139,46,False,st-t abnormality,73,True,2.4,upsloping,1
+53,Female,non-anginal,159,221,False,normal,94,False,0.0,,0
+38,Male,asymptomatic,110,230,True,normal,127,True,0.0,downsloping,1
+62,Male,non-anginal,118,197,,normal,64,True,1.3,downsloping,1
+47,Male,atypical angina,133,0,,lv hypertrophy,160,,0.5,upsloping,1
+56,Male,atypical angina,118,200,True,normal,151,False,-0.1,,0
+50,Male,non-anginal,114,220,True,normal,192,False,1.3,,1
+60,Female,non-anginal,136,197,False,st-t abnormality,128,False,-0.3,upsloping,0
+38,Female,non-anginal,138,221,False,lv hypertrophy,131,False,0.7,upsloping,0
+77,Male,asymptomatic,101,208,False,normal,151,False,0.4,,1
+40,Male,typical angina,151,94,,normal,123,False,1.3,flat,0
+53,Male,non-anginal,120,146,False,normal,175,False,0.2,,0
+28,Female,non-anginal,130,182,False,normal,185,False,0.1,,0
+58,Male,non-anginal,159,371,,normal,69,True,0.1,upsloping,0
+43,Male,non-anginal,130,0,False,lv hypertrophy,160,,0.2,flat,0
+61,Male,asymptomatic,112,221,False,lv hypertrophy,63,False,-0.0,upsloping,1
+54,Male,non-anginal,114,111,False,normal,146,True,4.5,,1
+28,Male,non-anginal,130,94,,normal,170,False,2.1,flat,0
+70,Male,non-anginal,166,282,False,st-t abnormality,63,True,0.7,,1
+28,Female,asymptomatic,116,0,False,normal,140,False,-0.1,,0
+59,Male,asymptomatic,115,169,False,st-t abnormality,137,True,3.6,flat,1
+68,Male,asymptomatic,136,281,True,normal,134,False,4.2,flat,0
+64,Male,asymptomatic,117,0,False,st-t abnormality,139,True,6.2,flat,1
+54,Male,asymptomatic,115,0,False,normal,157,False,4.2,flat,1
+52,Male,non-anginal,122,140,False,st-t abnormality,128,False,0.8,,0
+59,Male,asymptomatic,119,127,False,normal,97,False,0.5,flat,1
+54,Male,asymptomatic,130,139,True,st-t abnormality,151,False,2.4,flat,1
+68,Male,atypical angina,123,185,False,normal,74,False,-0.1,upsloping,1
+43,Male,typical angina,107,49,False,st-t abnormality,117,True,0.8,,1
+34,Female,atypical angina,114,106,False,normal,192,False,0.1,,0
+28,Male,asymptomatic,139,0,True,normal,109,False,1.6,downsloping,1
+57,Male,asymptomatic,119,42,True,normal,154,True,1.8,flat,1
+69,Male,asymptomatic,127,218,False,normal,72,True,2.7,flat,1
+59,Male,typical angina,137,229,False,normal,64,False,0.7,flat,1
+67,Male,asymptomatic,114,0,False,st-t abnormality,63,True,2.3,upsloping,1
+58,Female,atypical angina,110,277,False,normal,150,True,0.3,,1
+54,Male,asymptomatic,85,210,False,normal,106,True,1.2,,0
+30,Male,non-anginal,109,221,False,normal,143,True,1.1,,0
+46,Male,atypical angina,140,5,False,lv hypertrophy,89,,1.4,flat,0
+77,Male,atypical angina,115,180,False,normal,140,,0.0,upsloping,0
+64,Male,non-anginal,126,146,True,normal,144,False,1.1,upsloping,1
+41,Female,atypical angina,116,180,False,normal,173,False,3.9,,1
+67,Male,asymptomatic,130,164,False,lv hypertrophy,108,True,5.1,,1
+28,Male,atypical angina,143,119,False,normal,169,False,0.5,,0
+56,Male,non-anginal,124,0,False,normal,140,True,2.3,,1
+73,Male,asymptomatic,121,0,False,normal,179,True,0.8,upsloping,1
+56,Male,asymptomatic,123,0,,normal,140,False,2.3,downsloping,1
+51,Male,atypical angina,131,221,False,normal,156,False,-0.3,,0
+43,Female,atypical angina,131,0,False,normal,192,False,-0.2,,0
+34,Male,asymptomatic,144,148,False,st-t abnormality,64,True,5.2,flat,1
+53,Male,non-anginal,111,98,False,normal,147,False,-0.2,,0
+36,Male,non-anginal,86,205,False,normal,156,False,-0.2,upsloping,0
+32,Male,asymptomatic,123,215,False,normal,133,False,5.0,,0
+34,Male,asymptomatic,98,121,False,normal,135,False,0.0,upsloping,0
+77,Male,non-anginal,155,263,False,normal,102,False,4.0,,1
+67,Male,non-anginal,115,265,,st-t abnormality,133,True,0.1,flat,0
+56,Male,non-anginal,136,121,,normal,129,False,4.3,flat,1
+44,Female,non-anginal,137,177,False,lv hypertrophy,111,,2.9,,1
+62,Female,non-anginal,130,172,False,normal,180,False,-0.0,,0
+62,Male,asymptomatic,157,14,True,normal,63,False,-0.2,downsloping,1
+77,Male,asymptomatic,130,184,True,normal,143,False,0.1,flat,1
+57,Male,asymptomatic,139,0,False,normal,187,False,-0.0,flat,1
+61,Male,non-anginal,128,146,False,normal,149,True,0.2,,0
+58,Male,non-anginal,136,111,,normal,181,False,1.3,downsloping,0
+37,Male,atypical angina,136,206,False,normal,102,False,0.2,flat,0
+62,Female,atypical angina,172,117,True,st-t abnormality,179,,0.1,upsloping,0
+58,Male,atypical angina,125,100,,normal,112,False,0.2,,0
+46,Male,non-anginal,115,110,False,lv hypertrophy,170,False,1.3,upsloping,1
+62,Male,asymptomatic,126,205,True,st-t abnormality,158,False,1.6,flat,1
+72,Male,non-anginal,124,187,False,lv hypertrophy,167,False,0.5,upsloping,0
+66,Male,non-anginal,133,245,,normal,112,True,4.9,downsloping,1
+77,Male,asymptomatic,123,0,False,normal,159,False,0.3,upsloping,1
+59,Male,non-anginal,129,146,False,normal,139,False,0.5,,0
+49,Male,asymptomatic,133,194,False,st-t abnormality,63,True,3.8,flat,1
+28,Male,typical angina,122,256,False,normal,151,False,0.1,upsloping,0
+46,Male,atypical angina,200,0,,normal,134,False,2.8,downsloping,1
+74,Male,asymptomatic,128,205,False,normal,149,True,0.2,downsloping,1
+56,Female,non-anginal,133,54,False,normal,167,,0.0,upsloping,0
+31,Female,typical angina,126,108,False,normal,192,False,-0.2,,0
+53,Male,non-anginal,131,40,,lv hypertrophy,68,False,0.9,flat,1
+65,Male,atypical angina,92,121,False,normal,143,False,1.3,,0
+60,Male,non-anginal,102,265,False,normal,140,True,1.8,,1
+47,Male,atypical angina,108,165,,normal,117,False,0.9,,1
+47,Male,atypical angina,123,124,False,normal,124,False,-0.2,,0
+66,Male,non-anginal,146,261,False,normal,147,True,6.2,downsloping,1
+70,Male,asymptomatic,137,185,True,lv hypertrophy,121,True,3.0,upsloping,1
+70,Male,asymptomatic,128,136,False,normal,78,True,0.3,downsloping,1
+63,Male,asymptomatic,139,200,False,normal,80,True,0.7,flat,1
+52,Male,atypical angina,130,0,False,normal,122,False,-0.1,flat,0
+55,Male,atypical angina,124,121,,st-t abnormality,164,False,2.2,upsloping,1
+44,Female,non-anginal,122,149,False,normal,191,False,0.3,,0
+67,Male,typical angina,118,282,True,normal,63,True,1.9,upsloping,1
+63,Female,asymptomatic,116,77,False,normal,192,False,-0.0,,0
+73,Male,asymptomatic,145,251,,normal,117,True,2.1,downsloping,1
+37,Male,non-anginal,118,85,,normal,192,False,-0.1,,0
+70,Male,asymptomatic,121,149,False,lv hypertrophy,115,True,3.2,,1
+56,Male,asymptomatic,131,66,False,normal,136,False,0.7,flat,1
+56,Male,asymptomatic,152,274,False,normal,143,False,2.3,upsloping,1
+34,Female,non-anginal,111,121,False,normal,135,True,2.3,,0
+77,Male,asymptomatic,136,285,False,st-t abnormality,63,False,0.7,downsloping,0
+39,Male,non-anginal,144,174,False,normal,135,False,1.2,flat,1
+61,Male,asymptomatic,125,0,False,st-t abnormality,112,False,1.0,downsloping,0
+28,Male,asymptomatic,124,204,True,normal,179,False,2.9,upsloping,0
+63,Male,asymptomatic,139,326,False,normal,90,False,1.0,,1
+58,Male,atypical angina,120,172,False,lv hypertrophy,129,True,1.9,,1
+43,Male,non-anginal,99,163,False,normal,148,,0.1,,1
+57,Male,non-anginal,134,95,False,normal,140,False,0.5,flat,1
+77,Male,asymptomatic,132,127,False,normal,140,True,0.0,flat,1
+30,Male,atypical angina,92,170,True,normal,106,False,0.2,,1
+71,Male,non-anginal,150,210,False,lv hypertrophy,88,True,0.5,,0
+60,Male,asymptomatic,155,198,True,st-t abnormality,132,False,3.8,upsloping,1
+75,Male,non-anginal,139,182,,st-t abnormality,102,True,3.5,flat,1
+61,Female,non-anginal,130,120,False,normal,112,False,0.8,,1
+58,Male,asymptomatic,133,153,False,normal,140,False,1.2,downsloping,1
+57,Male,atypical angina,131,116,,normal,123,True,3.3,flat,1
+67,Male,atypical angina,137,283,False,lv hypertrophy,116,False,-0.2,,0
+47,Male,typical angina,145,157,False,normal,88,,1.1,upsloping,1
+65,Male,asymptomatic,147,0,True,normal,132,True,0.0,flat,1
+42,Female,asymptomatic,121,139,False,normal,140,False,0.2,flat,0
+29,Male,atypical angina,140,119,False,normal,190,False,2.4,flat,1
+77,Male,asymptomatic,130,0,,normal,63,True,5.4,downsloping,1
+40,Female,asymptomatic,135,125,False,normal,140,False,0.1,,0
+49,Male,asymptomatic,130,137,False,normal,95,True,2.1,flat,1
+56,Male,asymptomatic,138,17,True,normal,114,False,2.3,downsloping,1
+50,Female,atypical angina,162,155,False,normal,192,False,-0.1,flat,1
+66,Male,non-anginal,162,133,False,normal,63,True,1.4,flat,1
+64,Male,asymptomatic,128,248,False,lv hypertrophy,83,,1.6,flat,1
+54,Male,non-anginal,131,221,False,st-t abnormality,163,False,-0.0,,0
+55,Male,non-anginal,130,204,False,st-t abnormality,135,False,-0.3,,0
+28,Male,atypical angina,158,195,,normal,113,False,0.1,flat,0
+54,Male,asymptomatic,136,251,,st-t abnormality,124,True,3.6,flat,1
+36,Male,non-anginal,130,230,False,st-t abnormality,148,False,-0.1,,0
+69,Male,asymptomatic,131,252,False,st-t abnormality,153,False,1.5,flat,0
+55,Female,non-anginal,142,115,False,normal,140,False,1.2,flat,0
+65,Male,non-anginal,138,141,False,st-t abnormality,140,False,-0.3,,0
+61,Male,asymptomatic,117,272,True,lv hypertrophy,192,False,-0.3,flat,0
+59,Male,asymptomatic,142,120,False,normal,133,False,0.5,,0
+33,Female,asymptomatic,119,174,False,normal,178,False,1.9,upsloping,1
+64,Male,asymptomatic,131,255,True,normal,112,,0.0,flat,1
+66,Male,asymptomatic,130,122,True,st-t abnormality,128,,2.8,flat,1
+67,Male,non-anginal,129,165,,lv hypertrophy,63,True,1.9,flat,1
+77,Male,asymptomatic,130,603,True,normal,114,True,2.5,upsloping,1
+28,Male,asymptomatic,130,12,True,normal,184,False,1.3,downsloping,1
+77,Male,asymptomatic,130,26,True,normal,63,True,1.8,flat,1
+28,Female,atypical angina,130,131,False,normal,184,False,0.3,,0
+64,Male,typical angina,106,118,False,normal,140,False,1.7,upsloping,1
+62,Male,asymptomatic,137,253,False,st-t abnormality,140,True,0.7,,1
+63,Male,atypical angina,152,96,,normal,192,False,-0.1,,0
+36,Male,typical angina,112,114,True,normal,112,False,-0.0,,0
+30,Male,atypical angina,130,165,False,normal,179,False,-0.2,,0
+61,Male,non-anginal,125,104,True,normal,171,True,-2.6,flat,0
+48,Female,atypical angina,135,205,,lv hypertrophy,110,,2.4,,0
+62,Male,asymptomatic,130,0,False,normal,121,True,5.3,upsloping,1
+69,Male,non-anginal,128,155,False,normal,64,False,-0.1,downsloping,1
+70,Male,asymptomatic,128,215,False,normal,122,True,2.4,flat,1
+73,Male,atypical angina,119,194,False,normal,146,False,0.8,downsloping,0
+31,Male,non-anginal,96,201,False,lv hypertrophy,110,False,-0.1,flat,0
+74,Male,asymptomatic,124,0,True,normal,151,True,0.3,flat,1
+28,Female,atypical angina,125,115,False,normal,192,False,0.5,,0
+60,Female,non-anginal,89,295,False,normal,185,False,-0.1,upsloping,0
+54,Male,non-anginal,126,152,False,st-t abnormality,141,False,-0.1,upsloping,0
+70,Male,non-anginal,112,194,,st-t abnormality,73,False,0.1,,1
+28,Male,typical angina,121,235,,normal,139,False,0.3,,0
+46,Male,asymptomatic,110,147,False,st-t abnormality,80,True,-0.0,upsloping,1
+28,Male,asymptomatic,95,208,True,normal,133,True,0.1,flat,1
+51,Female,atypical angina,137,190,False,lv hypertrophy,158,False,-0.1,,1
+77,Male,non-anginal,129,123,True,st-t abnormality,106,True,4.1,flat,0
+50,Male,atypical angina,130,136,False,normal,160,False,-2.6,,0
+64,Male,asymptomatic,131,0,True,normal,156,False,-0.0,flat,1
+48,Male,asymptomatic,147,176,False,,95,False,1.2,upsloping,0
+28,Male,asymptomatic,131,123,True,normal,150,False,1.2,flat,1
+70,Male,non-anginal,131,227,False,st-t abnormality,91,False,0.8,,1
+65,Female,non-anginal,90,221,True,normal,181,False,0.2,,0
+65,Male,non-anginal,123,43,False,st-t abnormality,63,True,0.5,flat,1
+32,Male,asymptomatic,146,112,False,st-t abnormality,186,False,2.3,flat,1
+53,Male,typical angina,138,147,True,normal,63,True,1.5,downsloping,0
+51,Male,asymptomatic,136,167,False,,155,False,-0.0,flat,0
+35,Female,asymptomatic,152,168,,lv hypertrophy,65,False,0.2,,0
+43,Female,atypical angina,178,167,False,normal,149,False,-0.1,upsloping,0
+59,Male,asymptomatic,127,276,False,normal,63,True,0.3,flat,1
+41,Male,asymptomatic,120,113,False,normal,161,True,0.1,upsloping,0
+52,Male,non-anginal,128,237,False,normal,192,False,3.9,downsloping,1
+66,Male,asymptomatic,129,406,False,lv hypertrophy,63,True,2.3,flat,1
+49,Male,atypical angina,122,145,True,normal,130,False,-0.2,,0
+42,Female,asymptomatic,112,183,False,normal,192,,-0.1,,0
+51,Female,non-anginal,136,119,False,normal,162,False,-0.2,,0
+39,Male,asymptomatic,110,177,True,,171,False,1.2,flat,1
+50,Male,asymptomatic,148,335,True,st-t abnormality,82,False,0.2,flat,1
+40,Male,non-anginal,130,0,False,normal,106,False,0.1,flat,1
+59,Male,non-anginal,137,150,,normal,138,False,-0.1,upsloping,0
+47,Female,atypical angina,116,137,False,normal,109,False,0.1,,0
+72,Male,asymptomatic,175,0,,normal,98,,3.1,downsloping,1
+70,Male,non-anginal,117,80,False,normal,158,False,1.1,,0
+57,Female,typical angina,116,0,True,lv hypertrophy,67,,-0.2,downsloping,0
+77,Male,asymptomatic,130,135,True,normal,142,True,0.9,flat,1
+59,Male,non-anginal,130,142,False,normal,165,True,0.2,flat,1
+61,Male,asymptomatic,131,8,,normal,70,False,0.5,flat,1
+62,Male,non-anginal,127,0,False,normal,192,False,-0.3,,0
+36,Male,non-anginal,122,151,,normal,106,False,5.1,downsloping,0
+34,Female,atypical angina,103,84,False,normal,140,False,0.5,,0
+51,Male,asymptomatic,146,235,True,st-t abnormality,63,,1.7,flat,1
+57,Male,non-anginal,167,157,False,normal,115,False,-2.3,,0
+66,Male,non-anginal,128,0,False,normal,74,True,3.1,upsloping,1
+52,Male,asymptomatic,134,281,False,normal,78,True,-0.2,,1
+53,Male,non-anginal,168,159,False,normal,114,True,1.5,flat,1
+56,Male,non-anginal,170,169,,st-t abnormality,133,False,1.7,flat,0
+28,Male,asymptomatic,132,0,False,normal,192,False,-0.1,flat,1
+58,Male,asymptomatic,122,95,False,normal,141,False,-0.3,,1
+52,Male,non-anginal,111,170,False,normal,146,False,0.2,,0
+60,Male,asymptomatic,160,218,True,st-t abnormality,63,True,2.2,downsloping,1
+66,Male,asymptomatic,127,185,False,normal,63,True,2.5,flat,1
+48,Male,non-anginal,129,122,False,normal,171,False,-0.2,upsloping,0
+67,Male,typical angina,141,1,True,lv hypertrophy,63,True,0.7,flat,1
+60,Male,asymptomatic,99,69,False,normal,75,,0.0,,1
+55,Male,non-anginal,124,44,,lv hypertrophy,63,,0.4,flat,1
+28,Male,atypical angina,113,109,False,normal,192,False,-0.1,,0
+64,Male,asymptomatic,161,162,True,normal,92,False,0.2,,1
+46,Female,non-anginal,115,92,False,st-t abnormality,165,False,-0.3,upsloping,0
+62,Male,asymptomatic,125,25,True,lv hypertrophy,135,False,0.5,,1
+77,Male,asymptomatic,168,30,True,st-t abnormality,86,True,4.5,flat,1
+66,Male,asymptomatic,137,41,False,normal,85,False,0.1,,1
+71,Male,asymptomatic,127,211,False,st-t abnormality,73,False,1.9,,1
+44,Male,atypical angina,130,139,False,normal,160,False,-0.1,flat,0
+43,Male,non-anginal,124,87,False,normal,140,False,-0.1,,0
+39,Female,atypical angina,131,269,False,normal,172,False,0.0,upsloping,0
+62,Female,non-anginal,151,127,True,normal,101,False,1.3,,0
+45,Male,atypical angina,126,202,True,,116,False,-0.1,upsloping,1
+71,Male,asymptomatic,125,0,True,st-t abnormality,64,False,0.2,flat,1
+33,Female,asymptomatic,130,138,False,normal,104,False,-0.0,upsloping,1
+77,Male,non-anginal,134,253,True,lv hypertrophy,88,False,3.9,flat,1
+50,Male,asymptomatic,126,236,False,normal,125,False,1.9,downsloping,1
+43,Male,asymptomatic,137,253,True,st-t abnormality,112,,1.3,flat,1
+44,Female,asymptomatic,142,99,False,normal,140,False,0.3,flat,1
+43,Male,non-anginal,120,241,True,normal,128,True,1.3,upsloping,0
+77,Male,asymptomatic,129,0,False,lv hypertrophy,132,True,-2.6,flat,1
+52,Female,asymptomatic,132,114,,lv hypertrophy,183,False,0.0,,1
+60,Male,non-anginal,108,126,False,normal,110,False,1.8,flat,1
+56,Male,typical angina,117,319,True,normal,123,False,2.5,,1
+56,Male,atypical angina,155,125,False,normal,151,False,-0.3,downsloping,0
+57,Male,non-anginal,111,153,False,normal,138,False,-0.2,flat,0
+45,Female,asymptomatic,130,277,True,lv hypertrophy,63,True,0.1,flat,0
+28,Male,non-anginal,129,71,False,normal,124,False,-0.1,,0
+58,Female,non-anginal,130,157,False,normal,135,False,2.0,flat,1
+62,Male,non-anginal,118,149,,lv hypertrophy,122,False,1.1,,0
+47,Male,asymptomatic,130,24,,st-t abnormality,83,,2.9,,1
+48,Male,asymptomatic,126,0,,normal,172,False,0.1,,0
+44,Female,asymptomatic,126,12,False,normal,192,False,0.2,flat,0
+58,Male,non-anginal,141,114,,normal,133,True,3.8,,0
+52,Male,asymptomatic,133,221,False,normal,81,True,2.7,flat,1
+39,Male,non-anginal,130,134,False,lv hypertrophy,118,,0.6,,1
+70,Male,asymptomatic,158,0,False,st-t abnormality,72,True,1.2,flat,1
+69,Male,asymptomatic,164,285,False,normal,130,False,0.5,flat,1
+52,Male,asymptomatic,146,0,False,st-t abnormality,63,True,0.1,downsloping,1
+77,Male,asymptomatic,125,225,False,st-t abnormality,63,False,3.1,flat,1
+40,Male,non-anginal,130,176,False,normal,109,True,0.1,upsloping,1
+66,Male,non-anginal,121,164,False,normal,127,True,-0.0,downsloping,1
+63,Male,atypical angina,97,110,False,normal,159,False,4.8,,1
+57,Male,typical angina,137,23,False,st-t abnormality,129,False,1.3,flat,1
+59,Male,atypical angina,116,183,False,normal,146,False,0.8,,0
+33,Male,atypical angina,133,237,False,normal,140,False,1.3,,0
+77,Male,asymptomatic,133,300,True,normal,192,True,-0.4,upsloping,1
+46,Male,atypical angina,122,0,False,st-t abnormality,146,False,0.3,flat,0
+50,Male,non-anginal,126,122,False,normal,134,False,0.3,,0
+45,Male,asymptomatic,118,171,True,normal,152,,-0.1,flat,0
+63,Male,asymptomatic,117,28,True,normal,136,True,-0.1,upsloping,1
+53,Male,asymptomatic,138,235,,lv hypertrophy,140,False,2.9,,1
+70,Male,asymptomatic,100,191,,lv hypertrophy,98,False,-0.1,upsloping,0
+63,Male,asymptomatic,155,21,True,normal,66,True,1.7,upsloping,1
+77,Male,non-anginal,123,235,True,st-t abnormality,140,True,2.0,upsloping,1
+60,Male,non-anginal,132,259,False,normal,165,False,-0.2,flat,0
+60,Female,atypical angina,118,155,,normal,175,False,-0.5,,1
+57,Male,non-anginal,144,11,True,st-t abnormality,121,,3.9,downsloping,0
+77,Male,typical angina,134,221,False,normal,145,True,0.8,flat,1
+45,Male,atypical angina,124,162,False,normal,192,False,0.7,,0
+51,Female,non-anginal,115,143,False,normal,63,False,1.2,upsloping,1
+43,Female,non-anginal,136,101,False,lv hypertrophy,173,False,-0.1,,0
+74,Male,asymptomatic,147,32,,normal,63,False,0.9,flat,1
+72,Male,non-anginal,91,0,,normal,126,False,2.8,flat,1
+35,Male,non-anginal,125,324,False,normal,169,False,4.2,upsloping,0
+49,Male,atypical angina,105,149,False,normal,182,False,-0.3,,0
+74,Male,asymptomatic,134,26,False,normal,140,True,1.4,upsloping,1
+41,Male,typical angina,133,476,False,normal,119,,5.1,flat,0
+36,Male,atypical angina,132,220,False,normal,136,False,-0.1,flat,1
+66,Male,non-anginal,122,190,False,normal,162,False,-0.1,,1
+77,Male,asymptomatic,127,0,,st-t abnormality,170,True,0.3,,1
+52,Male,non-anginal,111,226,,st-t abnormality,138,True,0.1,,0
+28,Male,asymptomatic,89,0,False,normal,160,False,0.1,,0
+32,Male,asymptomatic,132,215,False,lv hypertrophy,128,False,-0.2,,0
+28,Male,atypical angina,166,147,False,st-t abnormality,98,,0.5,flat,1
+51,Male,non-anginal,114,0,False,normal,149,True,2.7,downsloping,0
+67,Male,asymptomatic,163,322,False,normal,91,True,0.5,downsloping,1
+56,Male,non-anginal,127,0,False,normal,103,False,2.8,,1
+66,Male,asymptomatic,131,134,,normal,144,True,2.3,flat,1
+54,Female,atypical angina,143,427,False,normal,160,False,0.0,,0
+47,Male,asymptomatic,118,176,False,normal,149,True,1.7,upsloping,1
+68,Male,asymptomatic,128,0,True,st-t abnormality,139,True,1.9,upsloping,0
+35,Female,non-anginal,135,119,False,st-t abnormality,146,False,-0.3,,0
+57,Female,non-anginal,144,123,,lv hypertrophy,129,False,0.2,flat,0
+56,Male,non-anginal,147,101,False,normal,83,,0.0,flat,1
+28,Female,atypical angina,121,0,False,normal,140,True,-0.0,flat,0
+68,Female,asymptomatic,120,156,False,st-t abnormality,140,False,0.3,,0
+74,Male,asymptomatic,121,0,True,st-t abnormality,166,False,2.4,,1
+29,Female,atypical angina,130,108,False,normal,192,False,-0.1,,0
+51,Male,asymptomatic,131,0,False,normal,82,True,0.7,downsloping,1
+41,Male,non-anginal,137,211,False,normal,90,True,0.1,flat,1
+48,Male,asymptomatic,132,266,False,normal,160,False,0.5,flat,0
+43,Male,asymptomatic,130,4,True,normal,88,False,0.3,flat,1
+76,Male,atypical angina,133,0,False,normal,161,True,5.1,flat,1
+67,Male,non-anginal,144,0,,normal,78,False,0.1,downsloping,1
+61,Female,non-anginal,134,128,False,normal,154,False,-0.3,,0
+42,Male,asymptomatic,130,30,False,st-t abnormality,79,True,1.2,flat,1
+45,Male,asymptomatic,188,161,False,normal,71,,0.5,flat,1
+45,Male,non-anginal,140,0,False,lv hypertrophy,138,False,2.0,,0
+77,Male,asymptomatic,139,147,False,normal,140,True,0.2,flat,1
+71,Male,asymptomatic,132,4,True,st-t abnormality,119,True,0.6,flat,1
+63,Female,atypical angina,112,0,False,normal,147,False,2.7,upsloping,1
+54,Female,atypical angina,101,253,False,normal,142,False,0.7,,1
+67,Male,asymptomatic,125,174,False,lv hypertrophy,161,False,2.6,upsloping,1
+52,Male,typical angina,136,208,,lv hypertrophy,177,,0.5,upsloping,1
+69,Male,non-anginal,126,125,False,normal,109,False,0.5,,0
+54,Male,typical angina,129,169,False,normal,128,True,0.2,upsloping,1
+67,Male,non-anginal,135,302,False,st-t abnormality,99,False,1.1,,0
+40,Male,asymptomatic,122,147,False,normal,159,True,3.7,flat,1
+76,Male,asymptomatic,123,33,False,st-t abnormality,105,True,4.7,flat,1
+42,Male,non-anginal,171,0,False,normal,131,,2.4,,1
+68,Male,non-anginal,126,189,True,lv hypertrophy,75,False,0.1,,1
+41,Male,asymptomatic,146,164,,normal,64,True,4.3,,1
+46,Male,asymptomatic,120,1,False,normal,140,False,-0.1,flat,0
+61,Male,asymptomatic,97,78,False,normal,67,False,-0.0,upsloping,1
+61,Male,non-anginal,121,150,False,normal,189,False,-0.2,,0
+40,Female,non-anginal,121,221,False,normal,183,False,-0.3,,0
+55,Male,asymptomatic,113,16,False,normal,192,False,0.3,upsloping,1
+40,Female,atypical angina,150,99,False,normal,173,False,-0.0,,0
+60,Female,non-anginal,111,0,False,lv hypertrophy,140,False,-0.3,upsloping,0
+58,Female,non-anginal,131,136,True,st-t abnormality,131,True,0.8,upsloping,0
+55,Male,atypical angina,111,278,True,normal,121,True,2.1,upsloping,1
+50,Female,non-anginal,162,151,True,lv hypertrophy,159,False,1.1,,1
+52,Female,asymptomatic,130,108,True,normal,134,True,0.5,upsloping,1
+67,Male,non-anginal,133,166,False,normal,101,False,0.5,,0
+50,Male,non-anginal,152,203,False,normal,135,False,4.4,,1
+45,Male,non-anginal,128,345,False,st-t abnormality,81,False,3.3,upsloping,0
+63,Male,asymptomatic,131,0,False,normal,160,,4.2,downsloping,1
+52,Female,asymptomatic,124,0,False,normal,192,False,1.0,,1
+69,Male,asymptomatic,127,0,False,normal,162,True,2.0,upsloping,1
+72,Male,asymptomatic,146,22,False,,63,True,2.6,downsloping,1
+35,Female,asymptomatic,122,131,False,normal,155,False,0.5,,0
+61,Male,asymptomatic,140,0,True,st-t abnormality,97,True,3.5,flat,1
+28,Female,atypical angina,91,91,False,normal,192,False,0.5,,0
+39,Female,atypical angina,127,160,True,normal,153,True,1.1,,1
+54,Female,non-anginal,152,215,,normal,117,False,0.2,,0
+77,Male,asymptomatic,122,4,False,,133,True,1.1,flat,1
+70,Male,asymptomatic,170,5,,normal,63,True,0.8,,1
+77,Male,asymptomatic,120,0,False,normal,63,True,0.8,flat,1
+66,Male,asymptomatic,124,603,True,normal,162,False,-0.1,,1
+61,Male,asymptomatic,200,251,,normal,128,True,-0.1,upsloping,1
+54,Male,asymptomatic,137,148,True,lv hypertrophy,136,False,0.2,flat,1
+70,Male,asymptomatic,133,208,True,normal,89,False,4.7,flat,1
+65,Male,non-anginal,130,211,True,normal,162,False,0.1,,0
+60,Male,non-anginal,130,221,False,normal,104,,0.5,upsloping,1
+30,Male,typical angina,123,318,,lv hypertrophy,132,False,-0.1,,0
+61,Male,asymptomatic,130,0,False,normal,118,True,3.2,flat,1
+28,Female,non-anginal,124,135,False,normal,184,False,-0.0,flat,0
+48,Male,non-anginal,130,122,False,normal,175,False,-0.0,upsloping,1
+44,Male,non-anginal,134,129,False,normal,162,False,-0.2,,0
+54,Male,atypical angina,128,141,True,normal,114,False,-0.1,downsloping,1
+30,Male,atypical angina,94,15,,lv hypertrophy,89,True,0.3,upsloping,1
+64,Male,asymptomatic,144,158,,normal,95,True,1.6,downsloping,0
+46,Male,asymptomatic,166,230,False,normal,114,True,4.2,downsloping,1
+77,Male,asymptomatic,200,207,True,normal,141,True,2.7,flat,1
+47,Female,atypical angina,132,0,False,normal,184,False,-2.6,upsloping,1
+53,Male,atypical angina,158,0,False,normal,160,False,0.9,upsloping,0
+33,Female,non-anginal,117,179,False,normal,192,False,0.8,,0
+64,Male,asymptomatic,154,7,False,st-t abnormality,140,True,3.8,flat,1
+28,Female,atypical angina,121,0,False,normal,192,False,-0.2,upsloping,0
+77,Male,non-anginal,139,163,True,normal,109,True,3.6,flat,1
+63,Male,atypical angina,129,432,False,normal,99,False,-0.2,flat,1
+50,Male,asymptomatic,150,147,False,lv hypertrophy,111,,1.0,flat,0
+68,Male,typical angina,137,0,False,normal,83,False,1.3,upsloping,1
+53,Female,non-anginal,130,300,False,normal,137,False,-0.2,,0
+58,Male,asymptomatic,94,309,False,normal,108,True,4.2,downsloping,1
+77,Male,non-anginal,125,0,False,normal,140,True,3.8,upsloping,1
+45,Male,non-anginal,117,0,False,normal,93,False,-0.1,,0
+43,Male,atypical angina,148,251,False,normal,107,False,1.1,flat,0
+40,Male,atypical angina,121,139,,normal,63,True,0.1,,0
+70,Male,atypical angina,167,331,True,normal,114,False,1.2,,1
+77,Female,asymptomatic,127,260,False,normal,92,,0.5,flat,1
+74,Male,asymptomatic,121,123,,normal,127,True,1.1,downsloping,1
+76,Male,asymptomatic,111,298,False,st-t abnormality,112,True,3.3,flat,1
+48,Male,asymptomatic,103,244,False,lv hypertrophy,134,False,2.7,flat,1
+45,Female,asymptomatic,124,88,False,normal,192,False,-0.1,,1
+46,Male,atypical angina,141,144,False,st-t abnormality,166,False,0.4,upsloping,0
+73,Male,non-anginal,157,141,False,st-t abnormality,168,False,-0.1,flat,1
+77,Male,asymptomatic,171,221,True,st-t abnormality,138,False,0.3,flat,1
+44,Male,asymptomatic,163,7,False,st-t abnormality,156,True,-0.1,upsloping,0
+51,Male,non-anginal,130,326,,normal,75,True,0.5,downsloping,1
+60,Female,atypical angina,130,132,False,normal,149,False,-0.3,,0
+64,Male,asymptomatic,130,54,True,normal,150,True,4.0,upsloping,1
+28,Male,typical angina,163,174,True,normal,80,,4.5,upsloping,1
+43,Male,asymptomatic,126,207,False,st-t abnormality,109,False,1.0,flat,0
+56,Male,asymptomatic,130,222,False,normal,137,True,0.1,flat,1
+57,Female,asymptomatic,154,305,False,lv hypertrophy,127,,3.0,flat,1
+28,Female,non-anginal,81,152,False,normal,123,False,-0.1,,0
+69,Male,non-anginal,136,190,True,st-t abnormality,122,True,6.2,,1
+28,Male,atypical angina,116,129,False,normal,192,False,0.1,,0
+62,Male,asymptomatic,127,52,True,normal,129,True,0.5,flat,1
+76,Female,atypical angina,146,135,False,normal,140,False,-0.2,downsloping,1
+49,Male,non-anginal,137,163,False,normal,114,True,0.7,flat,1
+71,Male,asymptomatic,130,0,False,lv hypertrophy,63,True,1.6,flat,1
+53,Male,atypical angina,169,143,False,st-t abnormality,158,False,0.3,,0
+77,Male,non-anginal,130,142,False,st-t abnormality,172,False,0.5,,1
+43,Male,asymptomatic,134,51,,lv hypertrophy,138,True,1.9,flat,1
+32,Female,atypical angina,114,160,,normal,140,False,-0.1,upsloping,0
+57,Female,atypical angina,124,172,False,lv hypertrophy,146,False,-0.2,,0
+57,Male,atypical angina,131,259,False,st-t abnormality,111,False,-0.2,flat,0
+57,Female,atypical angina,127,125,False,normal,184,False,-0.2,,0
+40,Male,non-anginal,96,160,False,st-t abnormality,149,False,-2.6,flat,0
+77,Male,non-anginal,126,44,True,lv hypertrophy,107,True,1.2,flat,1
+77,Male,atypical angina,132,202,False,normal,167,True,0.1,,1
+68,Male,asymptomatic,95,142,True,normal,145,True,6.1,downsloping,0
+49,Male,asymptomatic,114,270,False,normal,140,True,-0.0,flat,1
+42,Male,asymptomatic,130,126,False,normal,111,True,0.5,downsloping,1
+77,Male,asymptomatic,96,53,False,lv hypertrophy,96,True,1.2,flat,1
+28,Female,non-anginal,114,0,False,normal,126,False,5.1,upsloping,1
+39,Male,asymptomatic,123,0,True,normal,141,False,6.2,upsloping,1
+64,Male,asymptomatic,200,130,False,normal,129,False,3.2,,1
+62,Male,non-anginal,161,221,False,normal,83,False,-0.1,,0
+57,Male,asymptomatic,156,172,True,normal,168,True,-0.2,downsloping,1
+43,Male,atypical angina,129,52,True,lv hypertrophy,141,False,0.1,upsloping,1
+60,Male,atypical angina,130,122,False,normal,135,True,0.1,upsloping,1
+52,Male,asymptomatic,130,285,False,normal,80,True,2.3,upsloping,1
+56,Male,asymptomatic,140,0,False,normal,187,,0.5,upsloping,0
+53,Male,asymptomatic,113,138,,normal,141,False,0.1,flat,0
+41,Female,non-anginal,129,200,False,normal,138,False,0.5,,0
+69,Male,asymptomatic,89,65,,lv hypertrophy,140,True,2.3,flat,1
+73,Male,asymptomatic,137,282,,normal,75,True,2.4,flat,1
+47,Male,non-anginal,130,154,False,normal,192,False,4.6,,0
+48,Male,non-anginal,129,186,False,normal,73,False,-0.0,,1
+46,Male,non-anginal,114,106,False,normal,192,False,0.2,,0
+39,Male,asymptomatic,124,196,False,normal,153,True,0.8,,0
+68,Male,typical angina,181,0,,lv hypertrophy,140,True,0.2,downsloping,1
+61,Male,non-anginal,115,0,False,normal,143,,1.0,,0
+45,Male,non-anginal,129,0,False,normal,192,,2.3,,1
+42,Female,non-anginal,130,118,False,normal,192,False,0.5,,0
+67,Male,asymptomatic,148,414,False,st-t abnormality,155,False,0.1,flat,1
+59,Female,asymptomatic,110,242,False,normal,131,True,0.1,,1
+77,Male,asymptomatic,151,54,True,st-t abnormality,130,,0.9,flat,1
+56,Female,atypical angina,109,214,,st-t abnormality,149,False,-0.0,upsloping,1
+77,Male,non-anginal,137,117,,st-t abnormality,166,True,1.1,downsloping,0
+56,Male,non-anginal,168,131,False,lv hypertrophy,125,,0.1,,0
+55,Male,asymptomatic,139,603,True,normal,140,False,0.9,,1
+58,Male,asymptomatic,127,221,False,normal,149,False,1.6,flat,0
+45,Female,non-anginal,125,177,True,normal,192,False,0.1,upsloping,0
+74,Male,asymptomatic,94,178,False,normal,73,True,0.5,,1
+47,Male,non-anginal,116,225,False,normal,181,False,-0.0,upsloping,0
+41,Male,typical angina,117,126,False,normal,183,False,1.9,,0
+60,Male,asymptomatic,130,241,False,normal,85,True,1.0,flat,1
+77,Male,asymptomatic,113,312,True,normal,63,False,0.2,flat,1
+36,Male,non-anginal,142,123,False,normal,192,,-0.1,,0
+33,Male,non-anginal,122,284,False,st-t abnormality,77,False,-0.2,,0
+50,Male,atypical angina,118,0,True,normal,145,False,0.1,upsloping,0
+51,Male,non-anginal,136,0,,,63,False,0.3,downsloping,1
+67,Male,typical angina,116,0,False,st-t abnormality,115,False,1.4,downsloping,0
+57,Female,atypical angina,139,164,False,normal,98,,-0.0,upsloping,1
+77,Male,non-anginal,135,57,,normal,63,True,4.6,,1
+39,Male,asymptomatic,115,198,True,lv hypertrophy,192,False,0.5,,0
+47,Male,asymptomatic,134,0,False,normal,164,True,0.7,upsloping,1
+64,Male,asymptomatic,125,0,False,st-t abnormality,134,False,-0.2,upsloping,0
+58,Male,non-anginal,120,117,True,normal,163,False,-0.3,upsloping,0
+36,Male,atypical angina,110,107,False,normal,192,False,-0.0,,0
+36,Female,asymptomatic,115,240,False,normal,131,False,0.3,flat,1
+68,Male,non-anginal,132,160,,normal,132,True,1.7,downsloping,1
+77,Male,asymptomatic,154,21,False,normal,73,False,0.5,flat,1
+61,Male,asymptomatic,148,45,False,st-t abnormality,85,True,0.2,,0
+40,Male,non-anginal,122,0,False,normal,135,False,0.2,flat,0
+42,Male,atypical angina,135,154,False,normal,94,False,0.5,,0
+62,Male,asymptomatic,139,111,True,normal,192,False,0.2,,0
+66,Female,non-anginal,130,0,False,normal,192,False,0.0,,1
+59,Female,atypical angina,150,95,False,normal,192,False,1.7,downsloping,0
+52,Male,asymptomatic,165,197,False,st-t abnormality,125,False,1.6,upsloping,0
+41,Female,non-anginal,114,131,False,normal,192,False,1.5,upsloping,0
+77,Male,asymptomatic,140,289,False,lv hypertrophy,63,True,0.5,flat,1
+67,Male,asymptomatic,133,15,True,normal,119,False,1.5,flat,1
+53,Male,non-anginal,113,143,True,normal,163,True,2.9,downsloping,1
+46,Female,atypical angina,130,132,False,normal,192,False,-0.2,,0
+48,Male,asymptomatic,124,173,,normal,140,False,-0.0,flat,1
+37,Male,atypical angina,141,255,False,normal,128,True,-0.2,flat,1
+74,Male,asymptomatic,116,17,,normal,141,True,1.2,downsloping,1
+29,Male,non-anginal,140,61,False,normal,131,False,-0.0,flat,0
+32,Female,non-anginal,135,214,,st-t abnormality,192,True,0.2,,0
+62,Male,typical angina,123,123,,normal,72,False,0.7,flat,0
+68,Male,asymptomatic,132,0,False,st-t abnormality,93,False,-0.2,flat,1
+59,Male,asymptomatic,127,192,False,normal,80,False,-0.0,,1
+74,Male,non-anginal,128,150,False,normal,83,,-0.4,flat,1
+28,Male,atypical angina,135,0,False,normal,114,False,0.1,flat,0
+44,Male,asymptomatic,128,0,False,normal,63,True,5.9,flat,1
+63,Male,atypical angina,137,18,False,normal,182,True,-0.1,,1
+56,Male,asymptomatic,133,205,False,lv hypertrophy,162,False,2.8,flat,1
+49,Male,non-anginal,133,144,False,st-t abnormality,64,False,2.6,flat,1
+77,Male,asymptomatic,147,135,True,lv hypertrophy,188,False,0.2,upsloping,0
+71,Male,asymptomatic,200,267,,lv hypertrophy,112,False,2.0,upsloping,1
+43,Male,non-anginal,118,111,False,normal,133,,0.1,upsloping,1
+39,Male,typical angina,111,162,,normal,106,True,0.3,downsloping,0
+44,Male,atypical angina,87,18,True,normal,140,False,3.5,downsloping,1
+77,Male,typical angina,133,153,True,normal,188,False,2.8,upsloping,1
+75,Male,asymptomatic,128,0,False,normal,140,,0.3,,1
+72,Male,asymptomatic,142,166,False,normal,140,True,0.9,,1
+49,Male,non-anginal,130,0,False,st-t abnormality,131,False,0.1,upsloping,1
+70,Male,asymptomatic,117,24,True,normal,97,True,2.5,upsloping,1
+58,Male,atypical angina,97,0,False,st-t abnormality,162,False,-0.1,,1
+47,Female,atypical angina,126,172,False,normal,192,False,-0.2,,0
+53,Male,asymptomatic,134,0,True,lv hypertrophy,157,True,2.2,flat,1
+77,Male,non-anginal,112,433,False,normal,129,True,1.0,downsloping,1
+40,Male,asymptomatic,134,280,True,lv hypertrophy,97,False,0.1,flat,1
+56,Male,asymptomatic,142,0,False,normal,105,False,0.2,flat,1
+43,Male,asymptomatic,127,223,False,normal,85,False,0.2,flat,1
+44,Male,non-anginal,134,163,False,normal,132,False,0.1,,0
+70,Male,non-anginal,200,50,,normal,148,False,2.7,downsloping,1
+60,Male,asymptomatic,116,47,False,st-t abnormality,63,True,2.7,downsloping,1
+30,Male,non-anginal,128,172,False,normal,178,,0.2,upsloping,0
+52,Male,asymptomatic,135,177,True,lv hypertrophy,140,,0.1,,0
+59,Male,asymptomatic,134,0,False,normal,63,False,0.2,downsloping,1
+57,Male,asymptomatic,145,0,True,normal,161,False,0.2,,0
+55,Female,asymptomatic,124,266,False,normal,192,False,0.2,,0
+51,Male,asymptomatic,124,118,False,normal,124,True,1.6,upsloping,0
+44,Male,asymptomatic,124,136,False,normal,120,False,-0.0,,0
+41,Male,typical angina,120,175,,normal,94,False,-0.1,upsloping,0
+48,Male,asymptomatic,144,119,,normal,135,False,0.2,,0
+74,Male,asymptomatic,128,221,False,lv hypertrophy,151,False,1.3,,1
+45,Male,non-anginal,83,115,False,lv hypertrophy,140,False,3.1,flat,1
+76,Male,non-anginal,137,168,,normal,140,True,5.1,flat,1
+38,Male,atypical angina,110,2,True,normal,182,False,1.3,flat,1
+40,Female,non-anginal,137,120,False,normal,192,False,-0.3,,0
+69,Female,atypical angina,136,0,False,normal,150,False,-0.0,,1
+58,Male,asymptomatic,130,0,True,normal,116,True,4.0,upsloping,1
+51,Male,typical angina,109,0,False,normal,159,False,0.1,,0
+58,Male,asymptomatic,151,0,False,normal,93,True,2.6,downsloping,1
+65,Male,typical angina,154,204,False,lv hypertrophy,111,False,3.1,,0
+51,Male,atypical angina,127,165,False,normal,151,False,0.0,,1
+28,Male,atypical angina,130,117,,normal,144,False,-0.2,,0
+45,Male,asymptomatic,149,0,False,st-t abnormality,152,True,5.5,,1
+62,Male,typical angina,132,191,True,normal,163,True,-0.1,,1
+47,Male,asymptomatic,129,0,False,normal,68,True,1.4,,1
+56,Male,non-anginal,134,85,True,normal,174,False,-0.2,,0
+33,Male,atypical angina,150,163,,st-t abnormality,86,,3.1,,0
+41,Male,non-anginal,127,221,False,normal,171,False,-0.2,upsloping,0
+54,Male,typical angina,134,42,False,normal,142,True,3.4,flat,1
+63,Male,non-anginal,179,168,False,normal,121,False,0.2,upsloping,1
+55,Male,asymptomatic,148,156,True,normal,151,True,5.0,flat,1
+62,Female,non-anginal,169,0,False,st-t abnormality,140,False,2.0,upsloping,0
+77,Male,non-anginal,109,37,,st-t abnormality,63,,3.5,,1
+77,Male,non-anginal,155,342,False,st-t abnormality,82,True,0.9,upsloping,1
+51,Male,non-anginal,125,127,False,normal,149,False,0.2,,0
+77,Male,asymptomatic,126,164,,st-t abnormality,164,True,0.2,flat,1
+59,Female,non-anginal,180,110,False,normal,129,False,-0.0,,0
+28,Male,atypical angina,130,221,False,normal,138,True,-0.0,,0
+64,Male,asymptomatic,118,211,True,normal,71,False,-0.2,flat,1
+51,Male,non-anginal,144,65,,normal,66,True,1.9,flat,1
+46,Male,asymptomatic,134,130,False,lv hypertrophy,182,False,3.7,,0
+46,Male,non-anginal,129,118,False,normal,155,False,0.1,,0
+69,Male,non-anginal,130,332,False,normal,63,True,-0.1,,1
+33,Male,atypical angina,138,124,False,st-t abnormality,172,False,-0.3,,0
+57,Male,asymptomatic,119,49,False,normal,63,,6.2,flat,1
+66,Male,asymptomatic,123,272,False,normal,136,False,0.2,,0
+29,Male,non-anginal,115,132,False,normal,109,False,3.4,,0
+53,Male,atypical angina,98,263,False,normal,133,False,0.5,upsloping,0
+43,Female,atypical angina,122,105,False,normal,192,False,-0.2,,0
+77,Male,asymptomatic,130,309,False,st-t abnormality,73,True,1.3,,1
+72,Male,non-anginal,129,0,False,normal,139,True,0.1,upsloping,1
+58,Male,asymptomatic,103,34,True,st-t abnormality,98,,-0.1,downsloping,1
+47,Male,non-anginal,132,0,,normal,168,False,1.3,downsloping,1
+60,Male,atypical angina,127,120,False,normal,192,False,0.5,,0
+53,Male,asymptomatic,124,210,,st-t abnormality,63,False,1.5,upsloping,0
+32,Female,atypical angina,111,143,False,normal,103,False,-0.3,,0
+67,Female,non-anginal,136,150,False,normal,109,False,3.2,,0
+61,Female,asymptomatic,115,143,False,lv hypertrophy,128,False,1.5,,0
+56,Male,atypical angina,132,219,True,normal,123,False,-1.0,flat,1
+51,Male,atypical angina,139,133,False,normal,192,False,-0.1,upsloping,0
+58,Male,asymptomatic,179,257,False,st-t abnormality,133,True,4.0,flat,1
+30,Male,atypical angina,121,143,False,lv hypertrophy,73,False,-0.2,upsloping,0
+39,Male,non-anginal,124,171,,,154,,0.1,flat,0
+73,Male,asymptomatic,125,236,False,normal,112,True,4.7,downsloping,1
+75,Male,non-anginal,116,191,True,normal,138,False,0.6,flat,1
+47,Male,asymptomatic,118,0,False,st-t abnormality,135,True,1.9,flat,0
+59,Male,typical angina,151,338,False,normal,165,True,2.3,upsloping,0
+77,Male,asymptomatic,139,384,True,st-t abnormality,63,True,3.4,upsloping,1
+72,Male,non-anginal,128,193,False,st-t abnormality,86,True,0.7,upsloping,1
+50,Male,asymptomatic,159,374,False,lv hypertrophy,78,True,0.5,,1
+28,Female,non-anginal,115,0,False,normal,175,False,-0.2,,0
+46,Male,asymptomatic,125,22,False,normal,131,True,0.1,flat,1
+49,Male,asymptomatic,130,0,False,normal,159,True,-2.6,flat,1
+43,Male,atypical angina,130,0,False,normal,127,False,0.2,flat,0
+37,Male,non-anginal,117,0,,st-t abnormality,137,,2.7,downsloping,1
+34,Male,atypical angina,125,122,False,normal,189,False,-0.1,,0
+62,Female,non-anginal,143,125,False,st-t abnormality,163,False,0.1,upsloping,0
+41,Male,non-anginal,121,348,False,normal,151,False,-0.1,upsloping,0
+59,Male,non-anginal,135,233,False,normal,141,True,0.9,,1
+59,Male,asymptomatic,145,0,False,normal,74,False,2.4,flat,1
+70,Male,asymptomatic,130,222,True,normal,86,True,0.5,downsloping,1
+36,Female,non-anginal,99,137,False,normal,165,True,-0.1,,0
+68,Male,asymptomatic,140,198,True,lv hypertrophy,185,False,1.3,flat,1
+54,Male,asymptomatic,112,134,False,normal,136,True,1.0,upsloping,1
+77,Male,asymptomatic,148,317,True,normal,73,True,1.3,flat,1
+63,Male,asymptomatic,171,5,False,normal,110,False,-0.4,flat,1
+77,Male,asymptomatic,131,120,,normal,191,,-0.4,,0
+54,Male,non-anginal,114,125,False,normal,164,False,0.1,,0
+45,Female,atypical angina,130,170,,lv hypertrophy,83,False,0.1,downsloping,0
+43,Male,asymptomatic,130,174,False,normal,120,False,0.3,flat,0
+57,Female,atypical angina,83,112,False,normal,171,False,-0.2,,0
+47,Male,asymptomatic,110,120,False,st-t abnormality,177,False,0.7,,1
+73,Male,asymptomatic,131,235,,normal,63,False,3.2,flat,1
+69,Male,non-anginal,148,153,False,normal,89,False,3.5,flat,0
+41,Male,non-anginal,127,140,False,normal,140,True,4.5,,1
+29,Male,non-anginal,118,127,False,lv hypertrophy,134,True,-0.1,flat,0
+68,Male,asymptomatic,118,262,False,normal,111,True,0.0,,1
+43,Male,asymptomatic,134,154,,normal,104,True,4.9,downsloping,1
+58,Male,asymptomatic,125,204,False,st-t abnormality,131,True,1.7,,1
+34,Female,atypical angina,113,134,False,normal,141,False,0.0,upsloping,0
+75,Male,non-anginal,117,116,False,normal,176,False,-2.6,,0
+75,Male,non-anginal,143,16,False,normal,111,False,1.0,,0
+77,Male,asymptomatic,131,0,False,normal,109,True,3.7,flat,1
+43,Male,asymptomatic,134,0,False,normal,80,,-0.1,flat,1
+55,Male,asymptomatic,123,200,False,st-t abnormality,63,False,1.4,downsloping,1
+32,Male,asymptomatic,136,124,False,normal,134,,-0.2,,0
+34,Male,atypical angina,117,152,False,normal,130,False,0.5,,0
+56,Male,asymptomatic,200,6,True,normal,114,False,0.5,flat,1
+77,Male,non-anginal,130,171,True,st-t abnormality,121,True,1.4,upsloping,0
+74,Female,non-anginal,125,224,,st-t abnormality,163,,0.9,downsloping,0
+28,Male,asymptomatic,122,155,,,130,,0.5,flat,1
+70,Female,non-anginal,127,62,True,normal,140,False,-1.6,,1
+30,Female,typical angina,121,227,True,normal,167,False,0.0,flat,0
+77,Male,non-anginal,112,137,False,st-t abnormality,71,False,0.5,flat,1
+45,Male,atypical angina,160,0,False,,175,False,-0.1,upsloping,1
+28,Male,asymptomatic,110,210,True,normal,68,,3.0,flat,1
+59,Male,asymptomatic,112,315,False,normal,139,False,3.5,,0
+47,Male,asymptomatic,166,130,False,normal,189,True,0.4,upsloping,0
+51,Male,atypical angina,119,149,True,st-t abnormality,142,True,3.5,upsloping,1
+51,Male,asymptomatic,126,212,False,normal,182,True,2.6,downsloping,1
+59,Male,asymptomatic,130,303,False,normal,138,False,0.0,flat,1
+51,Male,asymptomatic,135,296,False,normal,66,True,2.5,flat,1
+33,Male,typical angina,155,81,False,normal,182,False,-0.2,upsloping,0
+65,Male,asymptomatic,116,157,False,normal,126,False,-2.6,,1
+77,Male,non-anginal,135,171,,st-t abnormality,143,False,-0.0,downsloping,1
+76,Male,asymptomatic,181,246,True,normal,63,True,1.6,flat,1
+57,Male,asymptomatic,130,130,True,normal,140,False,3.1,flat,1
+49,Male,non-anginal,170,108,False,st-t abnormality,153,,6.0,,1
+35,Male,typical angina,121,290,True,lv hypertrophy,116,,4.7,upsloping,0
+73,Male,asymptomatic,173,230,True,lv hypertrophy,90,True,1.9,flat,1
+33,Male,atypical angina,110,0,True,normal,142,True,2.5,,1
+28,Male,non-anginal,125,205,False,st-t abnormality,160,False,0.1,flat,1
+36,Female,atypical angina,117,170,False,normal,159,False,0.6,upsloping,0
+29,Male,atypical angina,138,140,False,normal,192,False,-0.2,,0
+44,Male,atypical angina,116,116,,normal,192,False,0.2,,0
+76,Male,asymptomatic,129,225,True,st-t abnormality,143,True,0.1,downsloping,1
+39,Female,non-anginal,122,123,False,normal,63,False,3.6,,0
+49,Female,asymptomatic,117,110,False,normal,186,False,-0.2,,0
+74,Male,asymptomatic,133,263,False,normal,159,True,3.7,,1
+39,Male,asymptomatic,135,44,True,normal,63,,1.8,flat,1
+71,Male,atypical angina,110,230,False,st-t abnormality,122,True,0.0,flat,1
+49,Female,asymptomatic,127,149,False,normal,167,True,-0.0,flat,0
+44,Male,non-anginal,90,240,False,normal,140,False,2.8,upsloping,0
+45,Female,atypical angina,130,221,False,normal,155,False,-0.1,,0
+77,Male,non-anginal,136,221,False,normal,111,False,1.7,,1
+44,Male,non-anginal,91,16,False,lv hypertrophy,136,True,0.3,flat,1
+43,Female,atypical angina,119,199,False,normal,192,False,-0.3,upsloping,0
+55,Female,non-anginal,114,108,False,normal,159,False,0.5,upsloping,0
+56,Male,asymptomatic,126,203,False,normal,63,False,4.6,flat,1
+65,Male,asymptomatic,111,122,False,lv hypertrophy,140,True,0.7,downsloping,1
+64,Male,asymptomatic,117,182,,normal,129,True,0.4,,0
+40,Male,non-anginal,117,118,False,normal,135,False,-0.3,,1
+54,Male,non-anginal,108,302,,lv hypertrophy,137,True,-0.0,upsloping,1
+66,Male,asymptomatic,131,185,False,lv hypertrophy,150,False,3.2,,1
+48,Male,non-anginal,101,221,False,lv hypertrophy,144,True,-0.2,flat,1
+77,Male,asymptomatic,118,7,False,st-t abnormality,63,False,0.5,downsloping,1
+72,Male,atypical angina,113,102,False,normal,140,True,0.3,upsloping,0
+65,Female,atypical angina,111,0,False,normal,170,False,1.6,,0
+73,Male,asymptomatic,120,29,False,normal,122,True,1.2,upsloping,1
+70,Male,atypical angina,136,0,False,normal,130,False,0.2,upsloping,1
+28,Female,atypical angina,136,113,False,normal,192,False,-0.0,upsloping,0
+57,Female,non-anginal,170,7,False,normal,192,False,0.2,,0
+77,Male,asymptomatic,176,14,True,lv hypertrophy,119,False,2.9,downsloping,1
+74,Male,non-anginal,130,0,False,st-t abnormality,63,True,1.4,flat,1
+65,Male,asymptomatic,159,261,False,st-t abnormality,143,False,0.6,flat,0
+70,Male,asymptomatic,147,227,False,normal,63,True,0.0,flat,1
+64,Male,atypical angina,101,148,False,normal,174,False,-0.1,,0
+54,Male,non-anginal,134,276,,normal,140,True,3.2,,0
+68,Male,asymptomatic,120,77,True,normal,97,False,1.9,downsloping,1
+61,Male,non-anginal,165,161,False,normal,171,False,0.1,,1
+35,Male,non-anginal,109,131,False,lv hypertrophy,176,False,-0.2,,0
+53,Male,asymptomatic,136,0,False,normal,140,True,-0.6,flat,0
+64,Female,non-anginal,103,129,True,lv hypertrophy,113,False,0.2,upsloping,0
+53,Male,non-anginal,126,0,False,lv hypertrophy,86,False,3.9,flat,1
+61,Male,non-anginal,168,178,False,st-t abnormality,63,False,-0.2,,1
+38,Male,asymptomatic,139,230,False,normal,140,False,-0.2,,0
+59,Male,non-anginal,135,176,True,normal,140,,2.5,flat,0
+77,Male,atypical angina,130,199,False,normal,169,True,-0.0,,0
+45,Male,non-anginal,130,115,False,normal,126,False,0.1,upsloping,1
+67,Male,asymptomatic,165,153,True,normal,156,False,-0.2,,1
+43,Female,atypical angina,126,142,False,normal,153,False,0.0,,0
+50,Female,atypical angina,114,135,False,normal,157,False,0.6,flat,1
+63,Male,asymptomatic,111,206,True,normal,74,,2.4,flat,1
+46,Female,atypical angina,111,328,False,normal,116,False,1.1,,0
+77,Male,asymptomatic,180,257,False,lv hypertrophy,63,True,0.8,flat,1
+41,Male,non-anginal,141,263,False,normal,176,False,0.7,downsloping,0
+52,Female,non-anginal,109,121,False,normal,122,False,-0.1,,0
+74,Male,asymptomatic,139,0,True,st-t abnormality,88,,1.2,upsloping,1
+72,Male,asymptomatic,132,230,True,normal,124,True,4.4,flat,1
+41,Female,atypical angina,136,190,False,normal,173,False,1.2,,0
+67,Male,atypical angina,129,124,False,normal,145,True,0.4,flat,1
+65,Male,asymptomatic,140,0,False,lv hypertrophy,131,True,1.2,flat,1
+51,Male,asymptomatic,114,241,False,st-t abnormality,97,True,0.1,downsloping,1
+46,Male,typical angina,129,92,False,normal,147,True,4.6,upsloping,0
+39,Female,non-anginal,125,114,False,st-t abnormality,141,False,-0.2,,0
+38,Male,atypical angina,109,148,False,normal,159,False,-0.2,,1
+48,Male,non-anginal,132,0,True,normal,110,False,-0.1,,0
+56,Male,asymptomatic,130,208,False,lv hypertrophy,116,False,1.1,,0
+44,Female,non-anginal,131,90,False,st-t abnormality,147,True,0.1,,0
+57,Male,non-anginal,169,137,False,normal,79,False,3.8,flat,1
+68,Male,asymptomatic,125,238,,normal,140,True,2.0,upsloping,1
+49,Female,atypical angina,140,221,False,normal,77,False,0.2,upsloping,0
+29,Male,asymptomatic,127,211,False,st-t abnormality,93,False,-0.2,,0
+28,Male,non-anginal,138,111,False,normal,187,False,-0.0,,0
+68,Male,asymptomatic,92,163,True,normal,74,True,1.2,flat,1
+44,Female,atypical angina,117,181,True,normal,178,False,-0.1,upsloping,0
+48,Male,atypical angina,138,0,True,normal,182,False,-0.0,upsloping,0
+77,Male,non-anginal,114,32,False,lv hypertrophy,108,,0.5,downsloping,0
+48,Male,typical angina,135,256,,normal,66,,1.1,downsloping,1
+28,Male,non-anginal,131,122,False,lv hypertrophy,192,False,-0.2,upsloping,1
+71,Male,atypical angina,144,157,,st-t abnormality,113,True,0.1,,1
+61,Male,asymptomatic,129,0,False,normal,63,True,3.0,,1
+43,Male,asymptomatic,130,0,False,lv hypertrophy,140,False,3.4,,0
+50,Female,non-anginal,126,89,False,lv hypertrophy,159,False,-0.1,,0
+56,Female,atypical angina,110,241,False,normal,167,False,0.2,,0
+77,Male,non-anginal,107,202,False,normal,153,True,0.2,,1
+77,Male,asymptomatic,107,177,True,normal,132,True,1.8,flat,1
+54,Male,non-anginal,171,0,False,normal,136,True,0.5,flat,1
+46,Male,non-anginal,115,150,True,normal,140,False,0.1,,0
+50,Female,asymptomatic,112,157,,normal,101,False,2.3,,0
+60,Male,asymptomatic,130,111,True,lv hypertrophy,156,False,-0.0,downsloping,1
+57,Male,asymptomatic,102,392,,st-t abnormality,117,,0.1,flat,1
+74,Male,typical angina,88,226,True,normal,178,False,0.1,,1
+43,Male,atypical angina,131,170,,normal,63,False,0.5,,0
+66,Male,atypical angina,111,145,,normal,161,True,1.5,flat,0
+39,Male,non-anginal,174,124,False,normal,153,False,1.3,downsloping,1
+57,Male,asymptomatic,126,167,False,normal,108,,0.5,,1
+70,Male,asymptomatic,117,294,,normal,63,True,4.3,flat,1
+68,Male,non-anginal,149,139,False,st-t abnormality,108,True,0.9,upsloping,1
+77,Male,asymptomatic,138,2,False,st-t abnormality,63,True,1.6,flat,1
+51,Male,asymptomatic,130,38,False,lv hypertrophy,63,True,0.8,flat,1
+67,Male,asymptomatic,127,213,False,normal,78,True,3.3,,1
+46,Male,atypical angina,130,175,False,lv hypertrophy,93,True,0.1,,1
+67,Male,asymptomatic,139,189,True,normal,127,False,0.0,flat,1
+62,Male,atypical angina,120,157,False,normal,110,False,-0.2,,0
+55,Female,non-anginal,125,109,False,normal,187,False,0.1,upsloping,1
+47,Male,non-anginal,145,116,True,normal,154,False,0.6,,0
+32,Female,atypical angina,187,108,False,normal,175,False,-0.1,upsloping,0
+31,Male,non-anginal,127,120,,normal,133,False,0.3,,0
+38,Female,atypical angina,130,221,False,normal,192,False,0.1,flat,0
+62,Female,asymptomatic,123,413,True,st-t abnormality,72,True,2.1,flat,1
+42,Male,asymptomatic,131,211,False,lv hypertrophy,192,False,-0.3,,0
+68,Male,asymptomatic,130,0,True,normal,128,True,1.8,flat,1
+59,Male,non-anginal,152,159,,normal,163,,-0.0,downsloping,1
+52,Female,non-anginal,122,123,False,normal,185,False,-0.1,,0
+41,Female,atypical angina,135,105,False,normal,192,False,0.7,,0
+53,Male,atypical angina,104,178,False,lv hypertrophy,184,False,0.0,flat,1
+57,Male,non-anginal,110,118,False,normal,63,False,4.4,upsloping,0
+52,Female,atypical angina,130,151,False,normal,171,False,2.1,,1
+77,Male,asymptomatic,179,152,True,lv hypertrophy,68,True,1.4,flat,1
+63,Male,asymptomatic,150,0,False,normal,87,True,4.8,flat,1
+55,Male,atypical angina,127,163,False,lv hypertrophy,98,,0.3,upsloping,0
+68,Male,asymptomatic,156,54,True,st-t abnormality,107,True,5.1,flat,1
+46,Female,atypical angina,129,99,False,normal,162,False,-0.3,upsloping,0
+65,Male,asymptomatic,136,194,False,st-t abnormality,77,False,0.8,upsloping,1
+52,Female,atypical angina,134,125,False,normal,140,False,0.0,,0
+74,Male,asymptomatic,137,16,,st-t abnormality,108,True,1.0,flat,1
+28,Male,atypical angina,100,145,False,normal,170,False,-0.2,,0
+62,Female,atypical angina,126,0,True,st-t abnormality,153,True,1.4,upsloping,1
+52,Male,non-anginal,158,133,False,normal,146,True,-0.1,upsloping,1
+44,Male,non-anginal,116,108,False,st-t abnormality,140,False,-0.2,flat,0
+55,Male,non-anginal,111,261,False,normal,120,True,0.1,,0
+59,Male,asymptomatic,150,154,,normal,140,False,3.9,flat,1
+64,Male,asymptomatic,120,0,True,lv hypertrophy,129,True,3.2,flat,1
+41,Male,non-anginal,113,140,False,normal,171,False,-0.2,flat,0
+28,Male,non-anginal,126,262,False,normal,124,False,1.0,,1
+39,Male,atypical angina,130,275,False,normal,163,False,-0.2,flat,1
+47,Male,non-anginal,160,105,False,normal,81,False,0.7,flat,1
+45,Male,non-anginal,113,129,False,normal,139,False,1.4,,0
+68,Male,asymptomatic,142,287,False,normal,63,True,0.1,flat,1
+67,Male,asymptomatic,96,55,True,normal,63,True,1.6,flat,1
+68,Male,asymptomatic,132,346,False,st-t abnormality,94,True,3.6,flat,1
+60,Male,non-anginal,124,177,False,normal,138,True,0.0,downsloping,0
+41,Male,non-anginal,146,213,False,normal,169,True,-0.1,upsloping,0
+61,Male,asymptomatic,135,8,False,lv hypertrophy,160,True,0.2,,1
+45,Male,asymptomatic,142,268,False,st-t abnormality,106,False,-0.2,upsloping,0
+42,Female,non-anginal,111,0,False,normal,185,False,-0.2,,0
+44,Male,asymptomatic,169,191,False,normal,109,False,0.9,,1
+53,Male,asymptomatic,118,280,,normal,70,True,0.2,upsloping,1
+44,Female,non-anginal,121,120,False,normal,189,False,3.4,upsloping,0
+41,Female,asymptomatic,133,189,,lv hypertrophy,161,,2.3,upsloping,0
+32,Female,atypical angina,125,158,False,normal,160,False,0.3,,1
+77,Male,asymptomatic,109,143,True,normal,91,False,3.7,flat,1
+53,Male,non-anginal,132,221,,normal,147,True,4.0,,0
+77,Male,typical angina,134,7,,normal,63,False,3.0,flat,1
+46,Female,non-anginal,174,268,False,normal,162,False,0.2,upsloping,0
+31,Female,atypical angina,164,185,False,normal,170,False,0.0,upsloping,0
+56,Male,non-anginal,87,257,False,normal,153,True,0.5,upsloping,1
+47,Male,non-anginal,127,164,False,normal,130,,0.5,,0
+40,Male,typical angina,152,0,,normal,157,False,-0.0,upsloping,0
+64,Male,asymptomatic,130,198,,st-t abnormality,140,,0.8,downsloping,0
+68,Male,asymptomatic,136,213,True,st-t abnormality,102,True,-0.1,,1
+77,Male,asymptomatic,133,0,False,st-t abnormality,105,True,1.7,flat,1
+28,Male,asymptomatic,132,224,False,lv hypertrophy,140,False,0.5,flat,1
+60,Male,asymptomatic,133,194,True,normal,146,False,1.7,flat,1
+28,Male,asymptomatic,116,186,True,normal,99,,1.7,flat,0
+50,Female,asymptomatic,119,245,False,normal,176,False,0.1,,0
+57,Male,non-anginal,131,0,True,normal,129,,0.0,flat,0
+67,Male,asymptomatic,91,22,False,normal,115,True,0.0,,1
+59,Male,asymptomatic,137,168,False,normal,82,True,1.7,downsloping,1
+42,Female,non-anginal,103,69,False,normal,192,False,-0.2,,0
+43,Female,atypical angina,133,0,False,normal,192,False,-0.6,upsloping,0
+59,Male,non-anginal,121,168,False,normal,146,True,2.8,downsloping,1
+77,Male,asymptomatic,118,174,True,normal,68,False,3.2,,1
+55,Female,typical angina,147,195,,normal,166,False,-0.3,,0
+42,Female,atypical angina,171,109,False,st-t abnormality,148,False,-0.1,,0
+53,Male,asymptomatic,125,159,False,normal,89,False,1.5,flat,1
+77,Male,asymptomatic,170,261,False,st-t abnormality,71,True,1.6,flat,1
+40,Male,non-anginal,126,99,False,normal,122,False,-0.2,,0
+40,Male,typical angina,117,229,,normal,134,False,0.5,flat,0
+42,Male,asymptomatic,130,165,False,normal,145,False,0.1,flat,0
+53,Male,asymptomatic,113,58,True,lv hypertrophy,63,True,2.7,flat,1
+73,Male,asymptomatic,171,241,,lv hypertrophy,63,True,-0.0,flat,1
+53,Male,asymptomatic,130,193,False,normal,83,False,0.1,flat,1
+44,Male,typical angina,128,0,False,normal,180,True,0.8,upsloping,1
+38,Male,asymptomatic,131,287,True,normal,111,False,0.0,,1
+28,Female,atypical angina,134,285,False,normal,191,False,0.1,,0
+62,Female,non-anginal,128,0,False,normal,143,True,0.8,flat,1
+64,Male,non-anginal,115,174,False,,191,False,-0.1,upsloping,0
+55,Male,non-anginal,129,230,,normal,84,True,0.2,downsloping,1
+33,Male,asymptomatic,124,146,False,normal,170,False,-0.2,upsloping,1
+51,Female,asymptomatic,125,122,False,normal,175,False,0.1,,0
+52,Male,non-anginal,130,264,False,normal,104,False,0.6,upsloping,1
+41,Male,asymptomatic,130,100,False,st-t abnormality,87,False,0.1,,0
+65,Female,non-anginal,130,166,False,normal,171,True,0.3,,1
+57,Male,non-anginal,114,138,False,normal,166,True,0.5,flat,1
+59,Male,asymptomatic,134,128,False,normal,145,True,0.1,downsloping,1
+69,Male,asymptomatic,151,247,False,st-t abnormality,127,True,0.4,flat,1
+56,Male,asymptomatic,127,7,True,lv hypertrophy,117,False,4.3,,1
+33,Male,atypical angina,88,128,False,normal,192,False,-0.3,,0
+67,Male,non-anginal,135,314,,st-t abnormality,91,True,0.0,downsloping,1
+56,Male,non-anginal,115,151,False,lv hypertrophy,104,True,0.3,,0
+67,Male,asymptomatic,156,117,False,lv hypertrophy,138,False,1.4,,1
+48,Male,asymptomatic,116,202,False,st-t abnormality,129,True,3.0,upsloping,1
+58,Male,asymptomatic,137,0,False,normal,131,True,0.3,,1
+77,Male,asymptomatic,122,321,True,st-t abnormality,63,True,0.5,,1
+77,Male,asymptomatic,111,207,False,normal,63,False,1.3,downsloping,0
+52,Male,asymptomatic,90,168,False,st-t abnormality,84,False,1.7,flat,1
+63,Female,non-anginal,152,108,,normal,170,False,-0.0,,0
+63,Male,asymptomatic,124,10,False,normal,95,True,1.7,,1
+54,Male,atypical angina,130,161,,normal,140,False,4.5,,0
+38,Male,non-anginal,141,101,False,normal,178,False,2.4,upsloping,0
+53,Male,asymptomatic,165,0,False,normal,140,True,0.5,upsloping,1
+55,Male,asymptomatic,159,0,True,st-t abnormality,110,True,0.3,flat,1
+43,Male,non-anginal,113,96,False,st-t abnormality,192,False,-0.1,,0
+62,Male,atypical angina,140,113,False,normal,162,False,-0.2,downsloping,0
+47,Male,asymptomatic,151,603,True,normal,63,False,1.4,flat,0
+28,Female,atypical angina,122,221,True,normal,145,False,0.1,upsloping,0
+58,Male,non-anginal,130,71,False,normal,131,True,-0.3,,0
+63,Male,asymptomatic,163,231,,normal,72,True,0.8,flat,1
+77,Male,asymptomatic,127,168,True,normal,140,True,1.0,,1
+42,Female,non-anginal,134,214,True,normal,94,False,-0.1,,1
+71,Male,non-anginal,136,2,,normal,63,True,-0.4,flat,1
+28,Female,atypical angina,200,303,False,normal,85,False,2.0,flat,1
+63,Male,asymptomatic,130,221,False,,81,False,-0.1,flat,0
+29,Female,atypical angina,135,165,False,normal,140,False,-1.0,,0
+45,Male,asymptomatic,129,150,False,normal,130,False,6.2,upsloping,1
+77,Male,non-anginal,101,237,False,normal,161,True,2.3,upsloping,1
+53,Male,asymptomatic,140,41,True,st-t abnormality,102,True,4.6,flat,1
+60,Male,asymptomatic,135,152,False,normal,136,False,0.8,downsloping,1
+33,Male,asymptomatic,123,214,False,normal,76,True,0.5,upsloping,1
+55,Male,asymptomatic,130,225,False,normal,119,False,-0.3,upsloping,1
+44,Male,atypical angina,130,122,False,normal,154,False,0.9,,0
+69,Male,asymptomatic,128,213,True,normal,95,True,-0.1,flat,1
+68,Male,atypical angina,145,439,True,st-t abnormality,68,True,0.0,downsloping,1
+77,Male,asymptomatic,129,404,False,normal,119,True,0.7,downsloping,0
+60,Female,atypical angina,110,120,False,normal,168,False,-0.7,upsloping,1
+55,Male,non-anginal,137,0,False,normal,183,False,0.1,upsloping,0
+28,Male,atypical angina,113,149,False,normal,150,False,0.0,,0
+69,Male,asymptomatic,141,44,False,normal,113,False,0.2,,1
+51,Female,non-anginal,123,214,False,lv hypertrophy,102,True,0.5,downsloping,0
+57,Male,atypical angina,127,246,False,lv hypertrophy,130,False,-0.0,flat,0
+32,Female,asymptomatic,133,162,False,normal,141,False,0.5,,1
+39,Female,non-anginal,107,202,False,normal,133,False,0.1,upsloping,0
+69,Male,asymptomatic,140,262,True,st-t abnormality,147,True,5.3,flat,1
+42,Male,asymptomatic,130,17,False,normal,157,True,4.5,upsloping,0
+77,Male,asymptomatic,122,296,False,normal,63,True,2.8,flat,1
+55,Female,atypical angina,135,129,False,normal,140,False,1.9,,0
+54,Male,asymptomatic,164,2,False,normal,88,,-0.2,flat,1
+72,Male,atypical angina,122,34,,normal,130,True,1.3,,1
+42,Male,non-anginal,130,221,,normal,192,False,0.1,,0
+61,Male,non-anginal,109,153,,normal,138,,0.0,,0
+45,Female,asymptomatic,128,221,False,normal,176,False,-0.1,flat,0
+40,Male,non-anginal,136,0,False,st-t abnormality,140,True,0.5,flat,1
+45,Male,atypical angina,136,23,False,lv hypertrophy,162,,3.5,upsloping,1
+63,Male,asymptomatic,106,252,False,normal,133,False,1.3,downsloping,1
+47,Male,non-anginal,115,151,,normal,138,False,2.6,,0
+66,Female,non-anginal,125,134,,normal,178,True,3.7,flat,1
+37,Male,typical angina,99,160,False,normal,116,False,-0.1,upsloping,0
+55,Female,atypical angina,130,0,False,normal,178,False,4.2,,0
+47,Male,non-anginal,130,182,False,st-t abnormality,80,True,4.5,flat,1
+48,Male,typical angina,125,198,False,st-t abnormality,71,False,4.9,upsloping,1
+77,Male,non-anginal,133,221,False,st-t abnormality,141,False,-0.2,,1
+46,Male,non-anginal,119,4,False,normal,140,True,-0.1,flat,1
+39,Female,atypical angina,114,19,False,normal,157,False,4.0,,0
+55,Male,asymptomatic,113,232,False,lv hypertrophy,134,True,0.5,upsloping,1
+45,Male,asymptomatic,165,140,False,lv hypertrophy,118,False,0.3,,0
+64,Male,asymptomatic,126,26,,lv hypertrophy,95,,0.8,flat,0
+38,Male,asymptomatic,123,174,True,normal,117,False,0.8,,0
+46,Male,asymptomatic,128,19,True,normal,63,True,3.2,,0
+59,Male,non-anginal,129,198,False,st-t abnormality,167,False,1.7,,0
+77,Male,atypical angina,115,100,,normal,174,False,0.7,upsloping,0
+50,Female,asymptomatic,126,125,False,normal,133,False,0.0,,0
+28,Male,atypical angina,104,97,False,normal,192,False,-0.1,,0
+41,Male,non-anginal,130,113,False,normal,192,False,0.5,,0
+39,Male,non-anginal,149,136,False,normal,140,,0.5,flat,1
+70,Male,typical angina,99,326,True,normal,135,,-0.0,,1
+39,Male,atypical angina,150,131,False,normal,148,False,0.2,flat,1
+73,Male,asymptomatic,136,20,True,normal,63,False,1.5,flat,1
+43,Male,non-anginal,143,0,False,normal,107,True,1.5,,1
+60,Female,typical angina,115,202,False,lv hypertrophy,106,False,4.1,upsloping,0
+69,Male,asymptomatic,147,290,False,st-t abnormality,140,True,0.7,,1
+71,Female,non-anginal,178,191,False,lv hypertrophy,132,False,1.6,flat,1
+37,Female,atypical angina,121,171,False,normal,170,False,-0.1,flat,0
+47,Female,non-anginal,114,143,True,st-t abnormality,140,False,0.3,,0
+60,Male,non-anginal,140,133,False,lv hypertrophy,166,False,0.5,,0
+55,Female,atypical angina,126,213,True,normal,171,True,-0.4,upsloping,0
+61,Male,asymptomatic,130,169,False,st-t abnormality,120,True,4.7,,1
+28,Female,non-anginal,137,100,,normal,120,False,0.1,downsloping,1
+31,Male,asymptomatic,131,221,False,normal,153,False,-0.0,,0
+48,Male,asymptomatic,123,213,False,lv hypertrophy,161,,5.0,downsloping,1
+49,Male,asymptomatic,136,160,False,lv hypertrophy,131,False,0.0,flat,0
+67,Male,asymptomatic,131,2,False,st-t abnormality,77,True,0.1,flat,1
+72,Male,typical angina,157,134,False,st-t abnormality,125,False,0.2,,0
+67,Male,asymptomatic,98,0,True,st-t abnormality,84,True,4.5,flat,1
+77,Male,non-anginal,134,79,False,normal,93,False,0.1,downsloping,0
+55,Male,asymptomatic,115,40,False,normal,63,True,3.0,flat,1
+67,Male,non-anginal,129,170,,st-t abnormality,87,True,4.2,upsloping,1
+32,Male,atypical angina,116,496,False,normal,117,False,1.1,flat,1
+64,Male,asymptomatic,128,0,,lv hypertrophy,140,True,1.5,flat,1
+66,Male,asymptomatic,133,221,False,lv hypertrophy,63,True,0.5,flat,1
+47,Female,non-anginal,134,274,False,lv hypertrophy,153,False,-0.2,,1
+67,Male,atypical angina,112,207,False,normal,102,False,-0.3,,0
+45,Female,asymptomatic,136,13,False,normal,111,False,0.8,upsloping,0
+71,Male,non-anginal,138,178,False,normal,143,False,1.8,downsloping,1
+70,Male,asymptomatic,116,221,,normal,192,False,0.5,upsloping,0
+28,Male,typical angina,110,230,False,normal,140,False,-0.1,,0
+64,Male,non-anginal,120,0,False,normal,192,False,-0.4,,0
+50,Male,asymptomatic,129,221,,normal,63,,1.6,flat,1
+38,Female,asymptomatic,142,0,False,normal,140,False,0.0,,0
+57,Female,asymptomatic,136,7,True,lv hypertrophy,175,False,0.2,,0
+61,Male,asymptomatic,139,139,True,lv hypertrophy,86,True,3.1,,1
+48,Male,asymptomatic,85,238,False,normal,157,,2.7,flat,0
+55,Male,typical angina,125,90,False,normal,143,False,2.3,flat,1
+55,Male,non-anginal,157,116,False,normal,136,False,0.8,,0
+60,Male,non-anginal,119,108,True,normal,192,False,1.6,,1
+77,Male,non-anginal,84,199,True,lv hypertrophy,125,True,2.3,downsloping,1
+53,Male,atypical angina,135,0,False,normal,173,False,-0.2,flat,0
+43,Male,atypical angina,141,126,False,normal,166,False,-0.2,,0
+71,Male,asymptomatic,200,38,True,normal,143,True,-0.2,downsloping,1
+60,Male,non-anginal,122,168,False,normal,151,True,-0.2,,0
+45,Male,non-anginal,135,260,False,normal,140,True,0.9,upsloping,0
+52,Male,asymptomatic,117,146,False,normal,116,True,0.2,downsloping,1
+77,Male,asymptomatic,116,249,True,lv hypertrophy,122,True,1.6,flat,1
+55,Female,non-anginal,166,224,False,normal,76,True,0.2,,1
+50,Male,non-anginal,131,0,True,normal,192,True,3.3,downsloping,0
+73,Male,asymptomatic,96,0,False,st-t abnormality,143,False,0.0,,1
+54,Male,non-anginal,122,105,False,st-t abnormality,81,False,0.4,,1
+62,Male,asymptomatic,133,510,True,st-t abnormality,79,True,1.1,flat,1
+55,Male,non-anginal,95,0,False,st-t abnormality,133,True,0.5,,1
+57,Male,asymptomatic,137,0,False,normal,145,True,1.4,flat,0
+32,Female,atypical angina,108,159,False,normal,178,False,0.5,,0
+43,Male,asymptomatic,131,122,False,st-t abnormality,72,True,2.5,flat,1
+28,Male,asymptomatic,126,35,False,normal,175,False,0.7,,1
+60,Male,typical angina,144,0,False,lv hypertrophy,148,False,0.2,flat,1
+43,Male,asymptomatic,130,246,,lv hypertrophy,76,True,-0.0,,1
+29,Female,non-anginal,122,119,False,lv hypertrophy,171,False,3.5,upsloping,0
+51,Female,non-anginal,114,176,False,normal,183,False,-0.1,,0
+40,Female,asymptomatic,172,268,False,normal,63,False,0.1,flat,0
+34,Male,non-anginal,100,161,False,normal,136,False,1.4,,0
+56,Female,non-anginal,128,109,False,normal,176,False,-0.1,,0
+48,Male,typical angina,130,198,True,normal,77,False,2.8,downsloping,0
+46,Male,typical angina,113,92,True,lv hypertrophy,107,False,-0.1,,1
+66,Male,asymptomatic,151,157,False,st-t abnormality,130,False,-0.2,upsloping,1
+53,Male,asymptomatic,132,0,True,normal,143,,1.5,upsloping,1
+53,Female,asymptomatic,153,146,False,normal,157,False,0.3,,1
+35,Male,non-anginal,183,159,False,normal,137,False,0.7,upsloping,0
+35,Female,asymptomatic,133,230,False,lv hypertrophy,192,False,1.5,upsloping,0
+68,Female,non-anginal,126,187,False,st-t abnormality,96,False,-0.0,upsloping,0
+67,Male,asymptomatic,109,126,False,st-t abnormality,157,False,-0.1,upsloping,0
+72,Male,asymptomatic,110,300,True,st-t abnormality,140,False,2.9,flat,1
+30,Male,non-anginal,171,171,False,normal,158,False,5.0,,0
+74,Male,asymptomatic,180,173,False,normal,87,True,4.0,,1
+53,Male,typical angina,114,196,False,lv hypertrophy,69,False,1.7,,0
+39,Female,non-anginal,108,104,False,normal,190,False,0.2,,0
+57,Male,non-anginal,124,125,False,normal,160,False,0.0,upsloping,0
+70,Male,non-anginal,173,0,False,normal,87,False,5.2,downsloping,1
+77,Male,asymptomatic,130,325,False,st-t abnormality,66,True,2.3,flat,0
+28,Female,typical angina,178,129,False,normal,168,False,0.0,upsloping,0
+43,Male,asymptomatic,123,151,,normal,152,,0.3,flat,1
+58,Male,asymptomatic,153,174,False,st-t abnormality,63,,1.3,flat,1
+69,Male,asymptomatic,115,179,False,st-t abnormality,122,False,0.3,flat,1
+48,Female,atypical angina,109,307,False,normal,167,False,0.2,upsloping,0
+77,Male,non-anginal,162,119,,normal,160,False,-2.6,downsloping,0
+43,Female,atypical angina,112,93,False,normal,192,False,0.1,,0
+57,Male,non-anginal,130,0,False,lv hypertrophy,87,True,0.5,flat,1
+58,Male,non-anginal,134,0,True,normal,187,False,0.3,flat,0
+64,Male,asymptomatic,121,197,False,lv hypertrophy,151,True,0.2,flat,0
+68,Male,non-anginal,129,239,False,normal,142,True,-0.1,upsloping,0
+65,Female,non-anginal,165,293,False,normal,63,False,1.5,,1
+40,Male,non-anginal,114,187,,normal,63,False,0.1,flat,1
+47,Male,non-anginal,114,467,False,st-t abnormality,104,False,0.1,flat,1
+65,Female,asymptomatic,114,172,True,normal,135,False,-1.7,flat,0
+59,Male,asymptomatic,114,164,False,normal,90,True,1.2,,0
+64,Male,asymptomatic,145,181,,normal,163,True,2.6,,1
+48,Male,asymptomatic,132,0,False,normal,154,False,-0.2,,0
+53,Female,non-anginal,130,169,False,normal,175,False,0.2,flat,0
+64,Male,asymptomatic,119,160,True,lv hypertrophy,113,False,0.2,flat,1
+70,Male,asymptomatic,131,204,True,st-t abnormality,140,False,0.3,flat,1
+52,Male,non-anginal,169,129,False,st-t abnormality,177,True,-0.0,flat,0
+62,Male,asymptomatic,138,106,False,normal,127,False,-0.0,flat,1
+71,Male,asymptomatic,168,21,True,normal,63,,0.3,downsloping,1
+39,Female,asymptomatic,119,0,False,normal,176,True,0.2,downsloping,1
+54,Male,non-anginal,130,121,True,st-t abnormality,109,False,-0.3,,0
+66,Male,typical angina,125,0,True,normal,89,True,1.1,downsloping,1
+63,Male,typical angina,130,42,,lv hypertrophy,76,True,1.3,flat,1
+48,Male,atypical angina,131,142,False,normal,154,False,-0.1,,0
+31,Male,asymptomatic,120,185,False,normal,107,False,-0.2,,1
+67,Male,asymptomatic,124,214,False,st-t abnormality,66,False,0.1,,1
+59,Male,asymptomatic,130,62,False,st-t abnormality,124,True,0.5,flat,1
+44,Male,asymptomatic,135,160,False,normal,166,True,-0.0,upsloping,1
+41,Male,typical angina,147,135,False,normal,181,False,2.0,flat,1
+46,Male,typical angina,112,127,,lv hypertrophy,180,False,-0.3,downsloping,0
+52,Male,non-anginal,130,221,False,normal,140,False,-0.3,,0
+39,Male,non-anginal,139,131,False,normal,95,,0.3,flat,1
+67,Male,non-anginal,147,172,,normal,87,True,0.5,flat,1
+48,Male,non-anginal,135,366,True,normal,152,True,1.6,flat,1
+43,Male,non-anginal,121,124,,lv hypertrophy,140,False,0.2,downsloping,0
+75,Male,atypical angina,127,165,,normal,146,True,1.5,flat,1
+62,Male,non-anginal,137,225,False,st-t abnormality,118,False,1.0,flat,1
+69,Male,asymptomatic,127,127,False,normal,136,False,1.4,flat,1
+28,Female,atypical angina,133,221,False,normal,140,False,0.2,,0
+77,Male,atypical angina,116,21,True,normal,90,True,0.7,upsloping,1
+77,Male,asymptomatic,134,173,False,normal,158,False,6.2,flat,1
+38,Female,non-anginal,128,111,False,normal,171,False,-0.3,,0
+41,Male,non-anginal,114,113,,normal,177,False,0.5,,0
+49,Male,non-anginal,127,149,,st-t abnormality,94,,0.5,,1
+49,Male,atypical angina,112,312,False,normal,173,False,0.0,,1
+41,Male,atypical angina,122,183,False,normal,118,True,3.1,upsloping,0
+62,Male,asymptomatic,148,45,True,lv hypertrophy,93,True,2.8,flat,1
+77,Male,asymptomatic,176,252,True,lv hypertrophy,106,False,-0.1,upsloping,0
+44,Male,asymptomatic,131,170,False,lv hypertrophy,66,False,0.6,upsloping,0
+50,Female,non-anginal,141,221,,normal,140,True,-0.0,upsloping,1
+58,Male,asymptomatic,134,221,False,lv hypertrophy,63,True,0.6,flat,1
+46,Male,non-anginal,135,153,False,normal,69,False,1.1,upsloping,0
+47,Male,non-anginal,193,221,True,lv hypertrophy,140,True,0.2,flat,1
+76,Male,asymptomatic,128,281,True,lv hypertrophy,149,True,0.5,downsloping,1
+33,Female,non-anginal,144,165,False,st-t abnormality,192,True,0.0,upsloping,0
+54,Male,atypical angina,200,174,False,normal,73,False,0.5,,0
+58,Male,asymptomatic,150,0,False,lv hypertrophy,146,False,0.1,flat,1
+55,Male,asymptomatic,127,221,,normal,140,False,1.9,,1
+77,Male,asymptomatic,117,201,True,normal,140,False,2.1,,1
+56,Male,non-anginal,133,221,False,normal,141,True,0.8,upsloping,1
+47,Male,asymptomatic,119,191,True,normal,108,False,1.8,flat,0
+67,Male,asymptomatic,120,8,True,st-t abnormality,82,True,1.4,downsloping,1
+42,Male,asymptomatic,136,172,False,normal,63,,1.5,flat,1
+65,Female,atypical angina,144,243,True,st-t abnormality,185,False,0.8,upsloping,1
+35,Female,typical angina,114,91,False,normal,140,True,-0.1,upsloping,0
+54,Male,non-anginal,118,0,False,normal,174,False,0.0,,0
+28,Male,non-anginal,132,0,False,normal,183,False,1.3,upsloping,0
+61,Male,asymptomatic,137,0,False,st-t abnormality,114,True,1.9,flat,1
+38,Female,atypical angina,124,246,,normal,133,False,0.5,,0
+47,Female,atypical angina,99,168,False,normal,183,False,-0.4,,0
+64,Male,asymptomatic,124,159,True,normal,141,True,0.2,,0
+55,Male,non-anginal,136,0,False,normal,161,False,-0.0,flat,1
+53,Male,atypical angina,149,127,False,normal,95,False,2.9,,0
+51,Male,asymptomatic,140,50,False,normal,125,True,1.9,,0
+48,Male,asymptomatic,140,214,False,st-t abnormality,80,,1.4,flat,1
+61,Female,asymptomatic,121,192,False,normal,174,False,-0.3,,0
+46,Female,non-anginal,136,120,False,normal,184,False,-0.3,,0
+28,Male,non-anginal,156,113,,normal,148,False,0.2,,1
+63,Male,non-anginal,135,181,False,normal,91,False,0.5,flat,1
+53,Male,non-anginal,131,166,False,normal,148,False,-1.7,,0
+77,Male,asymptomatic,101,298,True,st-t abnormality,67,True,2.0,flat,1
+29,Female,non-anginal,112,134,False,normal,192,False,0.3,,0
+51,Male,atypical angina,144,173,True,normal,104,False,0.0,flat,1
+41,Female,atypical angina,97,103,False,normal,192,,-0.1,,0
+42,Female,asymptomatic,126,169,False,normal,160,False,0.2,,0
+51,Male,asymptomatic,130,263,False,st-t abnormality,74,True,0.9,flat,0
+72,Male,asymptomatic,150,49,,st-t abnormality,84,True,0.6,flat,1
+66,Female,asymptomatic,122,129,True,normal,118,True,-0.1,flat,1
+65,Male,non-anginal,128,0,,normal,148,True,1.5,downsloping,1
+77,Male,asymptomatic,133,227,True,st-t abnormality,142,,0.2,flat,1
+56,Male,non-anginal,104,258,False,normal,124,False,0.2,,1
+30,Male,asymptomatic,128,170,False,normal,127,False,2.4,upsloping,0
+61,Male,asymptomatic,116,166,False,normal,140,True,0.6,flat,1
+45,Male,asymptomatic,162,167,True,st-t abnormality,86,False,1.3,upsloping,1
+32,Male,typical angina,138,131,False,normal,154,False,-0.1,upsloping,0
+70,Male,asymptomatic,133,0,True,st-t abnormality,94,False,0.5,flat,1
+39,Male,non-anginal,146,129,True,lv hypertrophy,97,,1.3,downsloping,1
+52,Male,atypical angina,131,173,False,normal,125,True,0.1,,1
+51,Female,asymptomatic,127,215,False,normal,113,False,3.0,flat,1
+56,Male,asymptomatic,130,179,False,normal,138,False,0.0,,0
+68,Male,typical angina,134,240,,lv hypertrophy,109,False,0.5,downsloping,1
+77,Male,asymptomatic,149,0,False,st-t abnormality,64,True,1.6,flat,1
+60,Male,asymptomatic,143,0,,normal,137,True,3.2,downsloping,1
+67,Male,asymptomatic,129,348,False,normal,160,True,0.5,downsloping,0
+63,Male,non-anginal,138,339,True,st-t abnormality,152,False,0.1,flat,1
+77,Male,asymptomatic,200,0,False,st-t abnormality,63,True,1.6,flat,1
+56,Female,atypical angina,132,109,False,normal,149,False,-0.1,,0
+55,Male,asymptomatic,182,258,False,normal,136,False,0.5,flat,0
+54,Male,asymptomatic,132,68,False,st-t abnormality,192,False,-0.2,downsloping,0
+37,Male,asymptomatic,120,192,False,normal,85,True,0.1,flat,0
+51,Male,atypical angina,122,103,False,normal,192,True,1.6,flat,0
+54,Male,non-anginal,138,0,False,normal,113,False,2.3,,0
+52,Female,atypical angina,126,0,False,normal,137,False,3.3,,1
+54,Male,non-anginal,151,163,,normal,171,False,0.6,,1
+60,Male,non-anginal,141,252,False,normal,135,False,0.0,upsloping,1
+57,Male,asymptomatic,162,28,False,st-t abnormality,63,True,5.3,flat,1
+77,Male,asymptomatic,130,198,False,normal,167,True,2.5,,1
+41,Female,non-anginal,95,119,False,st-t abnormality,161,False,-0.2,,1
+51,Female,atypical angina,88,118,False,st-t abnormality,192,False,0.3,,1
+60,Male,non-anginal,138,222,True,st-t abnormality,96,False,0.3,,0
+69,Female,atypical angina,135,141,False,st-t abnormality,185,False,0.4,upsloping,0
+77,Male,asymptomatic,133,244,True,st-t abnormality,67,True,0.9,flat,1
+43,Female,non-anginal,103,182,False,normal,189,False,0.5,,0
+71,Male,asymptomatic,134,131,False,st-t abnormality,126,False,0.6,,1
+46,Female,non-anginal,122,108,False,normal,192,False,-0.0,upsloping,0
+58,Male,asymptomatic,134,286,False,st-t abnormality,144,True,0.5,upsloping,1
+62,Male,non-anginal,142,207,False,normal,140,False,0.5,upsloping,1
+64,Male,asymptomatic,131,130,,normal,89,False,0.3,,0
+31,Male,non-anginal,134,148,False,normal,192,False,0.3,,1
+28,Male,atypical angina,142,147,False,normal,167,False,-0.0,flat,0
+49,Male,atypical angina,111,226,False,normal,186,False,-0.1,upsloping,0
+71,Male,asymptomatic,130,268,False,normal,94,True,2.3,upsloping,1
+61,Female,non-anginal,126,119,False,st-t abnormality,172,False,-0.1,downsloping,1
+43,Male,non-anginal,167,111,False,normal,170,True,1.2,downsloping,1
+28,Female,atypical angina,137,320,False,normal,144,False,-0.1,flat,1
+32,Female,non-anginal,129,0,False,normal,118,False,-0.1,,0
+54,Male,asymptomatic,128,149,False,normal,190,False,-0.0,,1
+57,Male,asymptomatic,108,154,False,lv hypertrophy,136,False,1.1,,0
+45,Male,asymptomatic,114,212,,normal,112,False,-0.2,upsloping,0
+76,Male,atypical angina,128,282,False,normal,78,False,-0.3,,0
+77,Male,asymptomatic,127,18,True,normal,63,True,2.1,flat,1
+28,Male,non-anginal,132,199,False,st-t abnormality,135,True,0.2,downsloping,1
+59,Male,atypical angina,131,0,False,normal,170,False,-0.1,,0
+47,Male,asymptomatic,139,227,True,normal,150,,0.8,flat,1
+47,Male,non-anginal,109,202,False,normal,119,False,0.1,upsloping,0
+49,Male,asymptomatic,174,279,True,st-t abnormality,142,False,0.1,flat,0
+39,Male,asymptomatic,116,147,,normal,132,True,4.5,flat,1
+68,Male,asymptomatic,126,275,False,normal,118,True,3.7,flat,1
+61,Male,asymptomatic,133,15,False,lv hypertrophy,91,True,1.0,flat,1
+52,Male,non-anginal,140,150,False,lv hypertrophy,146,False,1.5,,1
+59,Male,asymptomatic,141,0,False,normal,105,True,2.4,,1
+52,Male,asymptomatic,130,211,True,lv hypertrophy,112,True,3.2,flat,1
+46,Male,non-anginal,130,159,,normal,89,False,2.7,flat,1
+45,Male,asymptomatic,118,3,,lv hypertrophy,72,False,0.8,downsloping,1
+51,Male,asymptomatic,112,203,False,normal,161,False,2.7,flat,0
+28,Female,non-anginal,133,134,False,normal,172,False,-0.1,,0
+70,Male,asymptomatic,139,277,False,normal,143,False,0.9,flat,1
+31,Male,asymptomatic,112,267,False,normal,132,False,-0.0,upsloping,1
+60,Male,asymptomatic,132,162,False,normal,161,False,1.9,,0
+59,Male,non-anginal,132,126,False,normal,133,False,0.0,,0
+55,Female,atypical angina,130,104,False,normal,111,False,0.1,,1
+49,Male,asymptomatic,129,188,False,st-t abnormality,69,,0.7,upsloping,1
+65,Male,asymptomatic,130,0,True,st-t abnormality,160,False,1.0,downsloping,1
+55,Male,non-anginal,117,208,False,normal,192,False,-0.4,flat,0
+61,Male,non-anginal,136,346,False,normal,127,False,0.6,,0
+32,Male,non-anginal,144,119,False,normal,176,False,-0.2,,0
+55,Male,asymptomatic,114,253,False,normal,147,False,0.5,flat,1
+31,Male,asymptomatic,114,247,False,normal,135,False,-0.0,,0
+36,Female,typical angina,126,221,False,normal,161,False,-0.2,upsloping,0
+37,Male,non-anginal,127,239,True,st-t abnormality,140,False,-0.0,upsloping,0
+55,Male,non-anginal,102,0,True,,154,False,-0.2,flat,1
+77,Male,non-anginal,110,0,False,normal,147,False,-0.1,,0
+64,Male,asymptomatic,140,0,False,normal,116,True,0.9,flat,1
+43,Female,atypical angina,124,159,False,normal,140,False,0.1,,0
+42,Male,non-anginal,111,278,True,normal,164,False,2.1,downsloping,1
+70,Male,asymptomatic,97,9,False,lv hypertrophy,63,True,0.5,flat,1
+64,Male,asymptomatic,130,51,True,normal,116,False,0.1,flat,1
+64,Male,atypical angina,118,132,False,st-t abnormality,192,False,-0.3,,1
+73,Male,non-anginal,136,238,False,normal,124,,4.1,downsloping,1
+58,Male,atypical angina,176,0,True,normal,127,True,-1.5,downsloping,1
+47,Female,non-anginal,139,101,False,normal,181,False,0.1,,0
+41,Male,asymptomatic,152,227,False,normal,153,False,-0.1,upsloping,0
+52,Male,asymptomatic,188,128,False,normal,139,False,0.5,upsloping,1
+60,Male,typical angina,124,151,False,lv hypertrophy,89,False,0.2,,0
+71,Male,asymptomatic,110,125,True,normal,73,False,0.3,,1
+60,Female,typical angina,171,125,True,normal,137,True,0.2,downsloping,0
+35,Male,non-anginal,119,123,False,normal,63,False,-0.1,,0
+59,Male,non-anginal,130,179,False,normal,140,True,0.1,,0
+58,Male,asymptomatic,134,38,,normal,89,True,1.5,upsloping,1
+72,Male,asymptomatic,136,216,False,st-t abnormality,114,True,1.5,,1
+42,Male,atypical angina,97,132,False,normal,128,False,0.2,,0
+43,Female,typical angina,124,215,,st-t abnormality,92,False,0.8,,0
+50,Male,asymptomatic,111,175,,normal,100,True,1.2,downsloping,1
+40,Male,atypical angina,102,146,,st-t abnormality,85,True,3.5,,0
+54,Male,asymptomatic,130,164,True,normal,96,False,5.4,flat,1
+49,Female,asymptomatic,134,0,True,st-t abnormality,192,,1.5,flat,1
+68,Male,non-anginal,131,0,False,normal,115,True,5.6,flat,1
+77,Male,asymptomatic,136,29,True,normal,94,True,1.5,flat,1
+31,Female,atypical angina,141,0,True,normal,192,False,0.1,,0
+70,Male,asymptomatic,147,30,True,lv hypertrophy,63,False,0.8,flat,1
+44,Male,asymptomatic,135,0,,normal,192,False,1.2,flat,0
+77,Male,asymptomatic,131,49,False,normal,63,True,0.1,flat,1
+72,Male,asymptomatic,128,0,True,st-t abnormality,67,True,-0.1,flat,1
+28,Female,asymptomatic,127,176,False,normal,166,False,0.3,,0
+50,Male,asymptomatic,130,120,True,normal,125,False,-0.2,upsloping,0
+38,Female,non-anginal,122,226,False,normal,127,False,1.0,,0
+54,Male,non-anginal,143,2,False,normal,171,True,0.5,,1
+46,Female,non-anginal,130,221,False,st-t abnormality,137,False,0.1,,0
+77,Male,atypical angina,144,185,False,st-t abnormality,134,,2.9,upsloping,1
+53,Male,asymptomatic,130,228,False,normal,140,,0.2,upsloping,0
+37,Male,non-anginal,112,119,,lv hypertrophy,175,False,-0.1,,0
+44,Male,typical angina,131,150,True,normal,147,False,0.5,,0
+59,Male,asymptomatic,145,239,False,st-t abnormality,65,False,0.5,,0
+77,Male,atypical angina,200,170,False,st-t abnormality,77,False,-0.2,,0
+64,Male,non-anginal,129,179,False,normal,170,False,2.0,flat,1
+48,Male,asymptomatic,135,27,False,normal,156,False,0.2,downsloping,1
+56,Male,asymptomatic,169,235,,normal,79,True,-0.1,flat,0
+75,Female,asymptomatic,114,127,,lv hypertrophy,171,True,0.2,flat,1
+39,Female,non-anginal,118,161,False,normal,165,False,0.1,,1
+46,Male,asymptomatic,141,0,True,normal,127,True,0.1,flat,1
+58,Male,asymptomatic,131,0,False,normal,91,False,0.5,,0
+59,Male,asymptomatic,200,256,False,normal,105,False,0.1,upsloping,1
+28,Male,non-anginal,130,148,False,normal,144,False,1.1,,0
+72,Male,non-anginal,130,159,False,st-t abnormality,153,False,0.1,upsloping,0
+56,Female,non-anginal,130,219,True,st-t abnormality,87,True,0.1,,1
+44,Female,non-anginal,109,285,False,normal,160,False,0.1,,0
+63,Male,atypical angina,130,298,False,normal,192,True,0.1,upsloping,1
+51,Male,typical angina,200,221,False,normal,152,False,0.0,flat,1
+54,Male,asymptomatic,155,150,False,normal,85,True,4.9,flat,1
+70,Male,asymptomatic,160,32,True,lv hypertrophy,63,False,0.2,flat,1
+77,Male,atypical angina,166,177,True,normal,65,True,4.5,flat,1
+55,Male,non-anginal,111,351,False,lv hypertrophy,169,False,-0.0,flat,0
+62,Male,atypical angina,86,201,False,normal,129,False,-0.1,upsloping,0
+28,Male,non-anginal,130,0,False,normal,63,,1.6,flat,1
+57,Male,asymptomatic,117,0,False,st-t abnormality,110,False,1.5,,0
+75,Male,typical angina,178,0,False,normal,80,True,2.5,upsloping,1
+28,Female,typical angina,109,135,False,normal,152,False,0.0,,0
+55,Male,atypical angina,144,163,False,normal,192,True,0.5,,0
+71,Male,asymptomatic,122,0,False,normal,65,True,-0.2,,1
+63,Male,asymptomatic,126,0,False,normal,110,True,6.1,upsloping,1
+49,Male,atypical angina,160,231,False,st-t abnormality,156,True,-1.4,,0
+60,Male,non-anginal,129,244,False,normal,131,False,0.8,,1
+54,Male,asymptomatic,142,150,,normal,192,True,-0.1,downsloping,0
+56,Male,non-anginal,113,232,True,lv hypertrophy,139,False,0.6,flat,0
+34,Female,non-anginal,95,90,False,normal,192,True,-0.0,upsloping,0
+30,Female,non-anginal,103,113,False,normal,192,False,0.1,,0
+42,Male,asymptomatic,121,233,False,lv hypertrophy,67,True,-0.2,,0
+28,Male,atypical angina,139,153,False,lv hypertrophy,162,False,2.8,flat,0
+77,Male,asymptomatic,116,0,False,lv hypertrophy,131,True,2.8,flat,1
+58,Male,asymptomatic,127,157,False,normal,166,False,0.5,,1
+73,Male,asymptomatic,111,0,True,lv hypertrophy,63,False,0.2,,1
+74,Male,typical angina,119,166,False,lv hypertrophy,161,False,-0.1,upsloping,0
+49,Male,asymptomatic,129,328,False,normal,175,True,3.5,,1
+53,Male,asymptomatic,119,186,,,116,True,-0.1,,1
+66,Male,asymptomatic,160,187,True,normal,109,True,3.6,flat,1
+41,Male,asymptomatic,136,193,False,normal,83,True,-0.1,,0
+59,Male,atypical angina,128,80,False,normal,179,False,2.1,upsloping,0
+48,Male,typical angina,123,174,True,lv hypertrophy,140,False,0.6,upsloping,1
+55,Male,asymptomatic,148,256,True,normal,155,False,0.4,,0
+43,Female,atypical angina,132,281,False,normal,173,False,0.1,,0
+48,Male,asymptomatic,112,0,False,normal,63,False,0.5,flat,1
+66,Male,atypical angina,123,153,,normal,78,True,-0.2,,0
+59,Male,asymptomatic,126,0,True,lv hypertrophy,189,False,-0.1,upsloping,0
+63,Male,asymptomatic,130,191,True,normal,142,True,3.8,upsloping,1
+28,Female,atypical angina,122,108,False,normal,140,False,0.3,,1
+33,Male,non-anginal,130,0,False,normal,140,True,1.8,,1
+62,Male,atypical angina,128,0,False,normal,169,False,1.2,,0
+58,Male,atypical angina,130,135,False,normal,192,False,1.9,,0
+60,Male,atypical angina,115,117,False,st-t abnormality,165,False,-0.2,,1
+72,Male,atypical angina,132,115,False,normal,152,False,-0.3,,0
+72,Male,asymptomatic,129,127,False,normal,140,True,0.9,flat,1
+67,Male,non-anginal,131,250,False,normal,91,,0.9,downsloping,1
+58,Male,atypical angina,114,114,,normal,155,False,3.7,downsloping,1
+62,Male,non-anginal,117,161,False,st-t abnormality,134,False,0.3,,0
+69,Male,asymptomatic,125,0,False,st-t abnormality,142,True,0.2,flat,0
+77,Female,non-anginal,157,141,False,normal,131,False,0.1,,1
+60,Male,asymptomatic,130,154,False,lv hypertrophy,146,False,0.3,downsloping,0
+66,Male,asymptomatic,107,372,False,st-t abnormality,63,False,-0.1,flat,1
+63,Male,asymptomatic,149,0,False,normal,67,True,1.3,flat,1
+58,Male,asymptomatic,130,0,True,normal,63,False,0.5,flat,0
+51,Female,atypical angina,130,231,False,normal,187,False,-1.0,,0
+77,Male,asymptomatic,109,243,False,normal,133,True,1.6,,1
+57,Male,non-anginal,136,0,True,normal,76,True,3.6,upsloping,1
+65,Male,typical angina,130,0,,normal,116,False,2.4,downsloping,1
+51,Male,asymptomatic,144,205,,st-t abnormality,143,True,1.5,flat,0
+39,Female,atypical angina,124,109,False,normal,162,False,-0.1,flat,0
+55,Male,atypical angina,130,122,False,normal,134,False,-0.2,flat,1
+67,Male,asymptomatic,130,39,False,lv hypertrophy,131,False,0.9,upsloping,1
+77,Male,asymptomatic,108,187,False,normal,78,True,1.7,,1
+60,Female,asymptomatic,130,235,True,st-t abnormality,140,True,0.0,upsloping,1
+40,Male,non-anginal,124,0,False,lv hypertrophy,127,True,1.1,,0
+32,Female,non-anginal,152,156,False,normal,160,False,2.9,,0
+40,Male,asymptomatic,135,0,False,normal,132,False,0.3,,0
+59,Male,asymptomatic,136,180,False,st-t abnormality,88,True,0.1,downsloping,1
+36,Female,typical angina,140,152,False,normal,149,False,-0.1,,1
+47,Male,asymptomatic,134,176,False,normal,139,True,-0.0,downsloping,0
+65,Male,asymptomatic,126,194,False,normal,140,True,0.5,flat,1
+74,Male,asymptomatic,130,52,True,lv hypertrophy,63,True,3.0,flat,1
+37,Female,non-anginal,117,135,False,normal,192,False,0.0,upsloping,0
+63,Male,asymptomatic,141,142,False,normal,101,True,-0.3,flat,1
+47,Female,non-anginal,130,39,True,normal,155,False,2.9,,1
+75,Male,asymptomatic,132,0,True,normal,166,False,0.1,downsloping,1
+70,Male,asymptomatic,89,189,False,st-t abnormality,129,True,1.1,flat,1
+59,Male,asymptomatic,123,0,False,normal,108,True,1.8,downsloping,1
+45,Female,asymptomatic,134,359,True,normal,146,True,0.2,,1
+48,Female,non-anginal,136,153,True,lv hypertrophy,149,False,-0.1,,0
+60,Male,asymptomatic,151,259,True,normal,73,False,4.0,flat,1
+68,Male,non-anginal,139,221,False,normal,160,True,-1.1,downsloping,1
+62,Female,atypical angina,134,147,False,normal,192,False,0.5,,0
+62,Male,asymptomatic,121,229,,st-t abnormality,98,True,5.0,,0
+42,Male,non-anginal,159,89,False,st-t abnormality,140,,-0.2,upsloping,0
+77,Male,asymptomatic,138,36,True,lv hypertrophy,67,,4.5,flat,1
+66,Male,asymptomatic,139,36,False,lv hypertrophy,164,False,1.0,,1
+60,Female,asymptomatic,131,203,False,st-t abnormality,135,False,1.3,downsloping,1
+61,Male,asymptomatic,165,0,False,normal,126,True,3.5,flat,1
+33,Male,atypical angina,154,221,,normal,69,False,0.3,,0
+46,Female,asymptomatic,120,130,False,normal,163,False,0.8,,0
+65,Male,atypical angina,127,92,False,normal,136,,1.4,downsloping,1
+51,Male,asymptomatic,141,4,True,normal,102,True,1.0,,0
+52,Male,asymptomatic,110,122,True,normal,136,True,0.2,upsloping,1
+74,Male,non-anginal,200,284,,,116,True,2.7,flat,1
+54,Male,asymptomatic,119,251,True,st-t abnormality,63,True,1.3,flat,1
+67,Male,atypical angina,116,0,False,normal,186,False,-0.0,,0
+37,Male,asymptomatic,134,422,True,normal,87,True,0.2,upsloping,1
+60,Male,asymptomatic,133,0,,st-t abnormality,63,True,4.6,flat,1
+60,Female,atypical angina,142,175,False,st-t abnormality,175,False,0.5,upsloping,0
+64,Male,non-anginal,127,258,False,normal,116,True,0.5,upsloping,0
+54,Male,asymptomatic,131,0,False,normal,78,True,4.6,flat,1
+48,Female,atypical angina,101,105,False,normal,192,False,-0.2,upsloping,0
+44,Female,non-anginal,143,101,False,normal,148,False,1.6,,0
+60,Male,asymptomatic,139,198,False,normal,63,False,0.2,upsloping,1
+35,Male,non-anginal,130,38,False,normal,159,False,0.1,,0
+57,Male,typical angina,128,173,False,normal,137,True,0.5,flat,1
+58,Male,non-anginal,138,134,False,normal,140,False,-0.2,upsloping,1
+73,Male,asymptomatic,121,255,True,normal,76,True,5.5,flat,1
+72,Male,typical angina,121,184,False,normal,104,False,-0.2,,0
+66,Male,non-anginal,120,479,True,normal,190,False,2.5,flat,0
+77,Male,atypical angina,184,163,False,normal,147,False,-0.2,,0
+68,Male,atypical angina,108,5,False,normal,171,False,-0.2,,0
+28,Male,atypical angina,127,157,False,normal,192,False,0.0,flat,0
+31,Male,asymptomatic,128,202,False,normal,80,False,0.3,flat,1
+28,Male,asymptomatic,119,154,False,normal,184,False,0.1,flat,0
+37,Male,atypical angina,143,144,False,normal,175,False,0.0,upsloping,0
+43,Male,asymptomatic,134,0,False,normal,147,False,0.1,flat,1
+28,Male,atypical angina,124,154,False,normal,185,False,0.5,,0
+77,Male,non-anginal,175,42,True,st-t abnormality,67,True,2.9,flat,1
+77,Male,non-anginal,118,0,False,normal,148,True,-0.1,,1
+46,Male,asymptomatic,118,90,False,st-t abnormality,150,,0.1,,0
+51,Female,atypical angina,130,129,False,normal,145,False,0.0,,0
+55,Male,asymptomatic,159,206,,normal,152,True,-0.0,flat,1
+65,Male,non-anginal,130,344,False,st-t abnormality,63,False,0.1,upsloping,1
+75,Male,asymptomatic,176,0,False,normal,103,,1.4,flat,1
+77,Male,asymptomatic,135,0,True,lv hypertrophy,105,True,2.0,flat,1
+66,Male,non-anginal,144,119,True,normal,138,True,0.5,,0
+35,Female,atypical angina,154,48,False,normal,181,False,1.0,upsloping,0
+75,Male,non-anginal,160,0,False,st-t abnormality,116,True,2.0,upsloping,1
+72,Male,asymptomatic,141,288,False,normal,89,False,1.8,flat,1
+57,Male,asymptomatic,127,0,False,normal,153,True,-0.2,upsloping,0
+54,Male,non-anginal,134,445,False,normal,138,,-0.2,,1
+53,Male,asymptomatic,138,134,False,normal,65,False,-0.0,,0
+65,Male,non-anginal,143,183,False,st-t abnormality,145,False,-0.3,upsloping,0
+52,Male,atypical angina,130,300,False,st-t abnormality,192,False,-0.2,,0
+61,Male,asymptomatic,131,291,False,normal,73,False,1.4,flat,1
+37,Female,non-anginal,120,129,False,normal,156,False,1.7,,0
+63,Male,non-anginal,130,136,,normal,158,False,-0.1,flat,0
+51,Female,non-anginal,146,179,False,normal,126,False,-0.1,downsloping,0
+28,Female,non-anginal,112,129,False,normal,161,False,0.3,,0
+42,Male,atypical angina,130,133,,normal,157,False,-0.1,,0
+52,Male,asymptomatic,123,139,False,normal,138,True,-0.2,,1
+28,Female,asymptomatic,114,0,False,lv hypertrophy,157,,0.0,,0
+59,Male,asymptomatic,124,25,True,st-t abnormality,63,True,2.7,flat,1
+32,Male,typical angina,127,162,,normal,94,False,-0.1,,0
+54,Male,asymptomatic,130,233,True,st-t abnormality,63,False,0.3,flat,1
+55,Male,non-anginal,191,198,False,st-t abnormality,135,False,-0.1,flat,0
+61,Female,atypical angina,131,116,,normal,139,False,0.0,,0
+44,Female,atypical angina,121,218,False,normal,153,False,-0.1,,0
+77,Male,non-anginal,122,249,False,st-t abnormality,165,False,1.4,flat,1
+75,Male,atypical angina,167,112,False,st-t abnormality,160,False,2.5,,1
+49,Male,asymptomatic,128,115,False,normal,171,,0.5,flat,1
+67,Female,non-anginal,166,190,False,lv hypertrophy,94,False,0.1,,0
+59,Female,atypical angina,91,89,False,lv hypertrophy,165,False,-0.0,,0
+52,Male,non-anginal,130,135,True,normal,191,False,3.0,,0
+62,Male,atypical angina,168,3,True,normal,153,False,4.0,upsloping,0
+47,Male,typical angina,130,173,True,st-t abnormality,116,,3.3,flat,0
+49,Male,typical angina,185,105,,normal,85,False,0.2,,0
+77,Male,asymptomatic,126,0,False,,137,True,0.5,,1
+55,Female,typical angina,157,183,True,lv hypertrophy,86,False,4.6,flat,1
+59,Male,asymptomatic,125,0,False,normal,143,False,0.3,,1
+77,Male,asymptomatic,136,7,False,lv hypertrophy,95,True,4.1,flat,1
+69,Male,asymptomatic,133,154,,,78,False,0.0,downsloping,1
+33,Male,atypical angina,92,220,False,normal,192,False,0.2,,0
+40,Male,non-anginal,122,0,True,st-t abnormality,134,,4.5,flat,1
+39,Male,asymptomatic,124,134,False,st-t abnormality,128,,0.5,downsloping,1
+40,Male,typical angina,128,304,True,lv hypertrophy,140,True,1.4,flat,1
+43,Male,non-anginal,124,148,False,normal,156,False,4.2,,0
+33,Male,atypical angina,166,103,False,lv hypertrophy,113,False,1.2,,1
+77,Male,non-anginal,131,109,False,normal,108,True,0.1,,0
+62,Male,non-anginal,145,231,False,normal,116,True,2.2,upsloping,1
+51,Male,non-anginal,131,121,False,st-t abnormality,119,False,-0.3,,0
+68,Male,non-anginal,134,189,True,st-t abnormality,159,,-0.1,flat,1
+55,Male,atypical angina,130,259,True,lv hypertrophy,160,False,0.0,,0
+40,Male,non-anginal,111,175,False,normal,156,False,-0.2,upsloping,0
+59,Male,asymptomatic,138,287,True,normal,63,,1.7,flat,1
+70,Male,atypical angina,142,27,True,normal,110,True,1.4,downsloping,1
+77,Male,non-anginal,136,189,False,st-t abnormality,151,True,0.6,flat,1
+68,Male,asymptomatic,118,25,False,st-t abnormality,142,False,1.4,flat,1
+77,Male,asymptomatic,138,233,False,lv hypertrophy,106,False,1.1,downsloping,1
+48,Male,asymptomatic,114,0,False,lv hypertrophy,140,False,0.5,flat,0
+55,Male,atypical angina,127,86,False,st-t abnormality,192,False,1.2,,0
+60,Male,atypical angina,165,0,False,normal,87,False,0.2,,1
+47,Male,atypical angina,137,134,False,lv hypertrophy,159,,3.3,,0
+75,Male,non-anginal,118,285,False,normal,77,False,0.4,upsloping,1
+56,Male,non-anginal,143,22,False,normal,103,False,1.3,,1
+47,Male,non-anginal,121,86,False,normal,178,True,0.5,flat,0
+51,Male,typical angina,135,150,False,normal,187,False,3.4,upsloping,1
+40,Female,atypical angina,145,197,False,lv hypertrophy,168,False,0.3,,0
+42,Male,atypical angina,130,112,,st-t abnormality,119,False,2.0,,0
+63,Female,non-anginal,134,224,False,normal,144,False,0.3,,0
+77,Male,asymptomatic,123,206,False,normal,140,False,0.0,flat,1
+57,Male,asymptomatic,135,248,False,st-t abnormality,130,True,-0.1,,0
+60,Male,asymptomatic,133,166,False,normal,157,True,-0.8,,1
+41,Male,asymptomatic,123,147,False,st-t abnormality,91,True,2.1,downsloping,1
+48,Male,asymptomatic,130,112,False,normal,192,False,2.3,,1
+60,Male,asymptomatic,137,195,False,normal,109,True,-0.0,upsloping,1
+47,Male,non-anginal,140,178,False,normal,107,False,0.5,downsloping,0
+69,Male,non-anginal,132,43,False,normal,106,True,1.6,flat,1
+48,Male,asymptomatic,134,143,False,normal,63,,0.3,upsloping,1
+48,Male,asymptomatic,119,21,False,normal,129,False,2.2,flat,1
+46,Female,atypical angina,110,117,False,normal,124,False,2.3,,0
+51,Female,asymptomatic,124,178,False,lv hypertrophy,161,False,-0.1,flat,0
+30,Female,atypical angina,131,112,False,normal,140,False,-0.2,,0
+58,Male,asymptomatic,131,0,False,st-t abnormality,71,True,3.3,flat,1
+47,Male,typical angina,93,192,True,normal,96,False,1.1,flat,0
+38,Male,typical angina,140,0,False,normal,136,False,0.9,,1
+61,Male,asymptomatic,130,263,False,st-t abnormality,109,True,1.0,upsloping,1
+44,Female,non-anginal,85,0,False,normal,192,False,0.3,,0
+69,Male,asymptomatic,111,232,False,normal,70,False,0.4,flat,1
+65,Female,non-anginal,129,221,False,normal,103,False,-0.1,,1
+71,Female,non-anginal,113,0,True,normal,164,False,-0.3,upsloping,0
+77,Male,typical angina,173,281,True,st-t abnormality,125,,4.1,upsloping,1
+42,Female,atypical angina,124,15,False,normal,192,False,4.1,downsloping,0
+77,Male,asymptomatic,118,22,True,normal,167,True,1.4,flat,0
+45,Male,non-anginal,129,0,False,normal,163,,4.1,,0
+49,Female,non-anginal,124,215,,normal,116,False,0.9,,0
+28,Male,non-anginal,117,116,True,normal,166,False,0.5,,0
+58,Male,asymptomatic,120,199,True,lv hypertrophy,140,False,2.9,flat,1
+53,Male,asymptomatic,100,234,,lv hypertrophy,160,,3.4,flat,1
+63,Female,asymptomatic,134,120,False,st-t abnormality,175,False,-0.2,,0
+58,Male,asymptomatic,119,201,False,lv hypertrophy,148,False,0.0,flat,0
+77,Male,asymptomatic,127,190,True,normal,63,True,5.0,flat,1
+63,Male,asymptomatic,116,0,,normal,143,True,0.5,upsloping,1
+41,Male,atypical angina,121,131,False,normal,141,False,2.1,upsloping,0
+52,Female,atypical angina,130,149,False,normal,134,False,1.9,,1
+61,Male,non-anginal,120,162,False,normal,187,False,0.9,,0
+60,Male,asymptomatic,137,115,False,st-t abnormality,130,True,0.3,flat,1
+50,Male,non-anginal,142,436,False,lv hypertrophy,102,True,4.6,flat,1
+49,Male,non-anginal,110,146,,normal,122,False,0.3,,0
+56,Male,atypical angina,131,216,,normal,75,,0.3,flat,0
+55,Male,non-anginal,130,111,True,normal,140,,-0.2,upsloping,1
+44,Female,atypical angina,150,50,True,normal,192,False,0.2,,0
+37,Female,asymptomatic,115,112,False,normal,144,False,0.8,,0
+77,Male,asymptomatic,130,155,False,st-t abnormality,163,True,5.5,upsloping,1
+47,Male,non-anginal,130,0,False,normal,126,True,1.7,,0
+51,Male,non-anginal,90,323,False,normal,74,False,-0.0,,0
+77,Male,asymptomatic,139,283,True,normal,105,True,-0.2,flat,1
+37,Male,asymptomatic,112,221,False,st-t abnormality,168,False,1.5,,0
+41,Male,typical angina,131,186,,normal,63,True,1.2,flat,0
+65,Male,asymptomatic,125,0,False,st-t abnormality,66,True,3.6,,1
+54,Female,non-anginal,138,109,False,normal,89,True,2.0,,0
+43,Male,non-anginal,129,159,False,normal,154,False,1.5,,1
+62,Female,asymptomatic,121,152,,normal,118,False,-1.3,downsloping,1
+49,Male,atypical angina,178,168,False,normal,140,,2.4,,0
+57,Female,non-anginal,125,249,False,normal,176,False,0.3,,0
+65,Male,asymptomatic,124,190,True,normal,63,True,0.0,flat,1
+47,Female,non-anginal,121,314,,normal,85,False,0.3,flat,0
+31,Male,atypical angina,116,204,False,lv hypertrophy,192,False,0.5,upsloping,0
+72,Female,atypical angina,111,117,False,normal,188,True,0.0,,0
+65,Male,asymptomatic,200,263,False,normal,106,True,3.2,flat,1
+49,Male,non-anginal,115,145,False,normal,140,True,0.1,upsloping,0
+34,Female,atypical angina,113,89,False,normal,140,False,-0.1,,0
+43,Male,asymptomatic,107,165,False,lv hypertrophy,124,False,5.1,,0
+77,Male,asymptomatic,165,0,False,st-t abnormality,63,True,0.5,flat,1
+58,Female,non-anginal,119,110,False,normal,192,False,-0.3,,0
+58,Male,non-anginal,145,238,False,st-t abnormality,95,False,1.3,,1
+75,Male,asymptomatic,126,96,True,st-t abnormality,147,True,3.4,flat,0
+61,Male,asymptomatic,138,2,,normal,172,False,0.5,,1
+56,Male,asymptomatic,130,181,False,normal,69,False,0.5,flat,1
+58,Male,asymptomatic,134,0,False,st-t abnormality,87,True,1.3,upsloping,1
+59,Male,atypical angina,119,0,False,normal,140,False,0.2,flat,1
+57,Male,non-anginal,122,130,False,st-t abnormality,178,False,-0.2,upsloping,0
+42,Male,typical angina,144,0,True,st-t abnormality,169,False,2.9,upsloping,1
+62,Male,asymptomatic,109,209,False,normal,91,True,1.4,upsloping,1
+34,Male,non-anginal,143,0,False,normal,159,False,0.2,flat,0
+30,Male,non-anginal,91,130,,normal,96,False,-0.2,,0
+48,Female,asymptomatic,128,31,True,st-t abnormality,68,False,3.3,downsloping,1
+54,Male,asymptomatic,144,0,True,st-t abnormality,160,,0.1,upsloping,0
+71,Male,atypical angina,123,173,False,normal,63,True,2.1,,1
+46,Male,atypical angina,148,221,False,,77,False,0.6,flat,1
+68,Male,non-anginal,126,0,False,st-t abnormality,157,True,-0.1,,1
+58,Male,atypical angina,119,42,False,normal,159,True,-0.2,flat,0
+53,Male,asymptomatic,87,603,False,lv hypertrophy,82,,0.5,,1
+63,Female,non-anginal,130,133,False,lv hypertrophy,120,True,0.5,upsloping,1
+47,Male,asymptomatic,132,0,,normal,90,,4.8,flat,1
+46,Female,atypical angina,152,221,False,normal,122,False,-0.3,upsloping,0
+52,Male,non-anginal,126,89,False,normal,140,False,-0.2,,0
+58,Female,non-anginal,128,127,True,normal,192,False,-0.0,,0
+47,Male,non-anginal,148,200,False,normal,166,False,2.0,,0
+45,Female,non-anginal,82,120,False,normal,192,False,-0.0,,0
+32,Male,non-anginal,124,154,False,normal,174,False,3.5,,1
+49,Male,atypical angina,130,106,,st-t abnormality,150,False,1.4,downsloping,0
+59,Male,non-anginal,111,148,True,normal,131,True,0.3,flat,1
+77,Male,asymptomatic,135,250,False,normal,140,False,1.2,flat,1
+50,Female,non-anginal,132,0,False,normal,192,False,-0.3,downsloping,0
+46,Male,non-anginal,98,119,False,normal,84,False,0.5,,0
+62,Male,asymptomatic,119,143,False,normal,158,True,1.1,flat,0
+35,Male,typical angina,136,155,,st-t abnormality,65,True,0.5,upsloping,1
+35,Male,non-anginal,131,228,False,normal,140,False,1.4,upsloping,0
+54,Male,non-anginal,130,249,False,st-t abnormality,96,False,1.8,,1
+46,Female,atypical angina,122,258,False,st-t abnormality,120,False,0.1,,0
+38,Male,asymptomatic,118,0,False,normal,113,False,-0.3,,0
+47,Male,non-anginal,130,158,False,st-t abnormality,110,False,-0.1,upsloping,0
+35,Female,atypical angina,117,140,False,normal,192,False,-1.0,,0
+60,Male,asymptomatic,139,242,True,normal,113,True,0.1,upsloping,1
+77,Male,asymptomatic,147,7,False,normal,86,True,0.8,flat,1
+64,Male,asymptomatic,121,174,False,lv hypertrophy,114,,0.1,flat,1
+43,Male,atypical angina,125,139,False,normal,184,False,-0.2,,0
+77,Female,non-anginal,114,257,True,st-t abnormality,152,False,2.5,,1
+36,Male,atypical angina,112,172,False,normal,120,False,0.2,flat,0
+29,Male,typical angina,130,21,False,normal,140,False,0.5,flat,0
+58,Male,non-anginal,141,135,False,normal,178,False,-0.0,flat,0
+58,Male,asymptomatic,136,231,False,normal,140,True,0.5,flat,1
+77,Male,asymptomatic,130,249,True,normal,84,True,3.7,upsloping,1
+53,Male,asymptomatic,123,164,False,normal,102,True,1.8,upsloping,1
+53,Male,non-anginal,120,217,False,normal,135,False,1.4,downsloping,0
+77,Male,non-anginal,130,43,,normal,192,True,0.0,,0
+72,Male,asymptomatic,150,194,False,normal,153,True,1.4,flat,1
+53,Male,non-anginal,119,170,,normal,184,True,0.0,flat,1
+35,Female,asymptomatic,129,30,False,normal,151,False,1.1,flat,0
+35,Female,asymptomatic,132,155,False,st-t abnormality,110,False,1.8,,1
+52,Male,asymptomatic,140,47,True,lv hypertrophy,121,True,1.9,flat,1
+61,Male,non-anginal,140,215,False,normal,189,True,2.8,flat,0
+30,Male,atypical angina,130,114,True,lv hypertrophy,185,False,0.1,upsloping,1
+72,Male,asymptomatic,152,5,True,normal,63,True,1.0,flat,1
+54,Male,asymptomatic,130,0,False,normal,128,False,0.2,downsloping,1
+52,Male,asymptomatic,125,222,False,lv hypertrophy,63,False,0.1,flat,1
+70,Male,asymptomatic,127,22,False,lv hypertrophy,63,,-0.4,flat,1
+36,Male,atypical angina,126,108,,lv hypertrophy,189,False,2.4,,0
+77,Male,asymptomatic,155,221,True,lv hypertrophy,112,True,0.0,flat,1
+53,Male,asymptomatic,130,248,False,normal,127,,2.0,,1
+67,Female,typical angina,129,191,False,normal,152,True,1.3,,0
+62,Male,asymptomatic,165,376,False,st-t abnormality,110,True,3.4,flat,1
+51,Male,asymptomatic,143,253,False,st-t abnormality,113,True,-0.2,flat,1
+35,Male,asymptomatic,132,0,False,normal,117,False,1.8,,1
+64,Male,asymptomatic,124,189,False,normal,150,True,0.1,,0
+31,Female,non-anginal,152,182,False,lv hypertrophy,143,,3.9,,1
+56,Male,asymptomatic,130,231,False,st-t abnormality,139,False,-0.2,upsloping,0
+62,Male,non-anginal,135,0,False,normal,124,,2.3,downsloping,1
+28,Female,non-anginal,118,0,False,normal,161,False,0.2,,1
+38,Male,atypical angina,150,112,False,normal,149,False,0.3,,0
+54,Female,atypical angina,124,203,False,normal,185,False,-0.0,,0
+67,Male,non-anginal,114,196,False,normal,140,True,0.1,upsloping,0
+77,Male,asymptomatic,119,0,False,st-t abnormality,145,True,-1.4,upsloping,0
+64,Female,atypical angina,111,150,False,normal,186,False,-0.2,,0
+47,Male,asymptomatic,108,0,False,normal,115,True,-0.1,,0
+39,Male,non-anginal,129,249,False,st-t abnormality,161,False,0.5,,0
+50,Male,asymptomatic,134,98,False,st-t abnormality,63,True,0.1,,1
+47,Male,asymptomatic,136,124,False,normal,102,False,0.1,flat,1
+54,Male,non-anginal,127,107,False,normal,192,True,3.8,upsloping,0
+42,Male,asymptomatic,115,118,,,88,False,0.2,,1
+54,Female,non-anginal,121,378,False,normal,166,True,-0.0,,1
+63,Male,asymptomatic,130,249,True,st-t abnormality,115,False,0.5,flat,1
+56,Male,asymptomatic,127,237,True,normal,63,False,1.1,flat,1
+71,Male,atypical angina,127,201,False,normal,131,True,-0.2,,1
+77,Female,asymptomatic,130,0,False,st-t abnormality,148,False,0.5,,1
+66,Male,atypical angina,112,196,False,normal,173,False,0.5,upsloping,1
+65,Male,asymptomatic,126,0,,lv hypertrophy,140,False,-0.2,flat,1
+57,Male,asymptomatic,137,209,False,lv hypertrophy,115,,0.8,flat,0
+64,Female,non-anginal,133,107,,normal,151,False,3.3,downsloping,0
+33,Male,non-anginal,131,143,False,normal,182,False,-0.1,upsloping,0
+77,Male,non-anginal,130,195,False,st-t abnormality,145,,1.2,flat,1
+59,Male,asymptomatic,118,123,True,normal,66,False,5.7,upsloping,1
+40,Male,asymptomatic,170,277,False,lv hypertrophy,137,,0.9,,1
+68,Male,asymptomatic,130,8,True,normal,67,True,2.3,flat,1
+33,Female,atypical angina,110,89,False,normal,192,False,0.1,,0
+73,Male,asymptomatic,152,161,False,normal,91,True,0.5,,1
+50,Male,asymptomatic,131,197,False,,183,,-0.1,flat,1
+54,Male,non-anginal,130,0,False,st-t abnormality,140,False,-0.1,,1
+71,Male,typical angina,95,58,False,lv hypertrophy,63,True,1.4,upsloping,1
+77,Male,typical angina,118,0,True,st-t abnormality,139,True,1.2,,1
+69,Male,typical angina,151,272,True,normal,70,,-0.2,upsloping,1
+57,Male,typical angina,149,126,False,normal,130,False,5.1,flat,0
+77,Male,asymptomatic,87,215,False,normal,85,True,3.3,upsloping,1
+69,Male,asymptomatic,127,0,False,normal,115,True,0.5,flat,1
+48,Male,typical angina,125,142,False,normal,92,True,0.5,flat,1
+46,Male,atypical angina,113,152,False,normal,140,False,1.5,,0
+60,Male,non-anginal,144,143,False,normal,132,False,0.1,downsloping,0
+38,Male,asymptomatic,114,104,False,normal,149,False,0.2,,1
+50,Male,asymptomatic,129,5,,normal,75,False,2.4,,1
+77,Male,typical angina,123,112,,normal,139,True,4.7,,1
+65,Male,asymptomatic,138,29,True,normal,65,,3.7,flat,1
+48,Female,asymptomatic,123,276,False,st-t abnormality,118,False,0.2,,1
+74,Male,asymptomatic,121,168,False,st-t abnormality,94,True,-2.6,,0
+47,Male,asymptomatic,112,181,False,lv hypertrophy,136,False,-0.0,flat,0
+42,Male,asymptomatic,123,221,False,normal,177,False,1.5,,1
+70,Male,asymptomatic,149,0,False,st-t abnormality,97,True,2.2,flat,1
+75,Male,asymptomatic,126,190,True,st-t abnormality,145,True,2.4,flat,1
+69,Male,asymptomatic,100,242,True,normal,91,True,3.0,flat,1
+39,Male,asymptomatic,120,0,False,st-t abnormality,157,,3.4,,1
+61,Male,non-anginal,133,217,False,normal,174,False,-0.1,,0
+55,Male,non-anginal,130,221,,normal,78,False,0.0,,1
+52,Male,non-anginal,137,106,False,normal,142,False,1.2,,1
+60,Male,asymptomatic,103,21,True,normal,80,,2.7,downsloping,1
+44,Female,non-anginal,127,215,False,normal,176,False,0.9,upsloping,0
+76,Male,asymptomatic,148,0,True,st-t abnormality,154,True,3.7,flat,1
+54,Male,asymptomatic,127,133,False,st-t abnormality,134,True,0.2,,0
+58,Male,non-anginal,130,336,False,lv hypertrophy,64,False,0.3,,1
+69,Male,asymptomatic,132,210,False,normal,146,True,0.2,downsloping,1
+65,Male,asymptomatic,129,188,,st-t abnormality,65,True,0.5,flat,1
+55,Male,typical angina,124,201,,normal,140,,0.1,flat,1
+77,Female,asymptomatic,115,245,True,,89,False,1.4,flat,1
+49,Male,asymptomatic,130,189,False,st-t abnormality,107,True,0.2,,1
+52,Male,typical angina,148,191,True,lv hypertrophy,68,True,2.7,flat,1
+59,Male,non-anginal,114,296,True,normal,134,False,2.9,,1
+52,Male,asymptomatic,130,320,,normal,81,False,0.5,,1
+44,Male,non-anginal,124,127,,normal,147,False,1.0,,0
+54,Male,non-anginal,126,248,False,st-t abnormality,89,False,1.3,upsloping,0
+28,Female,asymptomatic,128,96,False,,149,False,-0.1,upsloping,0
+64,Female,asymptomatic,164,175,False,lv hypertrophy,192,False,-0.3,,0
+71,Male,asymptomatic,114,142,False,normal,121,False,4.0,,1
+32,Female,asymptomatic,114,154,True,normal,140,False,0.1,,0
+59,Male,non-anginal,117,120,False,normal,87,,0.1,flat,0
+50,Male,asymptomatic,99,0,False,normal,140,True,0.2,,0
+28,Female,non-anginal,127,96,False,normal,192,False,0.1,,0
+44,Male,typical angina,126,143,True,lv hypertrophy,128,False,1.5,upsloping,1
+64,Male,asymptomatic,127,134,False,normal,126,False,-0.1,,0
+75,Male,asymptomatic,119,23,True,st-t abnormality,120,True,0.2,flat,1
+28,Female,non-anginal,124,112,False,normal,192,False,0.2,,0
+77,Male,asymptomatic,132,316,False,st-t abnormality,71,True,1.3,downsloping,1
+77,Male,non-anginal,162,168,True,normal,131,True,3.5,downsloping,1
+58,Male,typical angina,169,191,,normal,117,,0.9,downsloping,1
+63,Male,asymptomatic,130,185,True,normal,161,False,0.5,flat,1
+28,Male,atypical angina,125,121,True,st-t abnormality,186,False,1.5,upsloping,0
+37,Female,atypical angina,112,191,False,normal,147,False,-0.0,flat,0
+35,Female,atypical angina,130,130,False,normal,150,False,0.3,,0
+62,Male,non-anginal,122,282,True,normal,170,False,0.0,upsloping,1
+49,Male,typical angina,116,0,False,lv hypertrophy,95,True,3.3,flat,0
+57,Female,typical angina,101,139,False,lv hypertrophy,138,False,-0.0,,1
+46,Male,asymptomatic,116,0,False,normal,99,False,2.5,flat,1
+38,Male,non-anginal,148,0,False,normal,166,False,1.0,,0
+46,Female,non-anginal,139,144,False,st-t abnormality,147,False,-0.1,,0
+56,Male,asymptomatic,148,316,False,normal,102,False,1.4,flat,1
+29,Female,atypical angina,114,239,False,normal,167,False,0.1,upsloping,0
+45,Male,asymptomatic,131,221,False,st-t abnormality,129,True,3.3,flat,1
+45,Male,atypical angina,156,345,False,normal,131,False,0.1,flat,0
+75,Female,non-anginal,166,158,False,st-t abnormality,144,False,1.9,,0
+54,Male,typical angina,131,0,False,normal,136,False,0.4,,1
+45,Male,non-anginal,147,110,False,normal,159,False,0.2,downsloping,1
+71,Male,non-anginal,153,263,False,normal,131,False,0.6,,0
+48,Male,non-anginal,110,103,False,normal,192,False,0.1,upsloping,0
+43,Male,asymptomatic,112,0,,normal,66,True,1.7,,1
+52,Female,non-anginal,155,105,False,normal,188,False,0.5,,0
+47,Female,atypical angina,138,112,False,normal,190,False,-0.8,,0
+42,Male,asymptomatic,126,126,False,normal,112,False,0.1,,0
+68,Male,asymptomatic,144,15,False,normal,98,False,4.9,flat,1
+29,Male,typical angina,147,117,False,normal,142,True,-0.0,,0
+60,Female,atypical angina,116,141,False,normal,178,False,-0.3,,0
+62,Male,asymptomatic,121,0,False,normal,139,False,3.1,flat,0
+28,Male,typical angina,129,34,True,lv hypertrophy,94,False,1.1,flat,1
+61,Male,atypical angina,147,122,False,normal,128,False,2.8,flat,1
+58,Male,asymptomatic,109,153,False,st-t abnormality,113,True,0.5,flat,1
+77,Male,typical angina,132,389,True,normal,63,True,2.4,flat,1
+51,Male,non-anginal,136,0,False,normal,137,,-0.0,flat,1
+28,Male,non-anginal,91,143,False,lv hypertrophy,184,False,0.0,,0
+28,Male,non-anginal,122,158,,normal,153,False,-0.0,,0
+57,Male,asymptomatic,132,246,False,st-t abnormality,79,True,1.2,flat,1
+63,Male,atypical angina,129,109,False,normal,192,False,-0.1,,0
+77,Male,asymptomatic,152,176,True,normal,137,False,3.1,,1
+59,Male,atypical angina,130,277,False,lv hypertrophy,63,True,3.1,flat,0
+77,Male,asymptomatic,136,55,True,lv hypertrophy,63,,1.9,flat,1
+39,Female,non-anginal,114,121,False,normal,161,False,3.0,,0
+67,Male,non-anginal,118,365,True,st-t abnormality,63,True,0.3,upsloping,1
+51,Female,asymptomatic,152,199,False,lv hypertrophy,141,False,-0.1,flat,1
+62,Male,asymptomatic,130,29,True,normal,115,False,0.2,flat,1
+57,Male,non-anginal,124,150,False,normal,128,False,1.4,downsloping,1
+46,Male,non-anginal,166,194,False,normal,140,False,0.8,upsloping,1
+67,Male,asymptomatic,118,19,False,lv hypertrophy,66,False,0.7,,1
+52,Male,asymptomatic,140,0,,normal,79,True,1.2,flat,1
+61,Male,non-anginal,137,233,False,normal,94,False,-0.1,flat,0
+77,Male,asymptomatic,99,170,True,st-t abnormality,146,False,2.6,flat,0
+49,Male,non-anginal,132,163,False,st-t abnormality,92,False,-0.5,flat,1
+47,Male,non-anginal,160,166,False,lv hypertrophy,140,False,1.6,,1
+77,Male,asymptomatic,132,262,False,lv hypertrophy,85,True,1.7,flat,1
+45,Male,asymptomatic,131,169,False,normal,158,,4.4,flat,1
+40,Male,asymptomatic,98,126,False,normal,188,False,0.2,,0
+28,Male,asymptomatic,136,151,False,st-t abnormality,192,,-0.0,upsloping,1
+33,Female,asymptomatic,111,221,False,normal,170,False,0.3,,0
+39,Male,asymptomatic,131,282,True,lv hypertrophy,139,False,-0.0,upsloping,0
+60,Female,non-anginal,125,136,False,,158,False,-0.1,upsloping,0
+69,Male,atypical angina,113,176,,normal,99,False,0.5,downsloping,1
+77,Male,asymptomatic,129,6,True,normal,76,True,1.5,flat,1
+71,Female,non-anginal,122,177,,normal,121,False,3.3,,1
+59,Male,asymptomatic,128,0,True,lv hypertrophy,154,False,-0.3,upsloping,1
+68,Female,asymptomatic,177,261,True,st-t abnormality,85,False,4.9,flat,1
+63,Female,non-anginal,146,181,False,lv hypertrophy,88,False,0.5,downsloping,1
+56,Male,atypical angina,109,136,,st-t abnormality,140,,0.0,flat,1
+63,Male,non-anginal,139,258,False,st-t abnormality,109,False,0.2,flat,0
+72,Male,non-anginal,114,140,False,normal,150,False,1.2,downsloping,1
+28,Female,non-anginal,200,132,False,st-t abnormality,128,,-0.2,downsloping,0
+28,Male,typical angina,130,0,False,normal,72,,-0.3,flat,1
+77,Male,asymptomatic,139,14,,normal,63,True,3.8,downsloping,1
+49,Male,typical angina,128,277,False,normal,138,False,-0.1,,1
+62,Male,asymptomatic,112,191,False,normal,104,False,0.3,flat,0
+77,Male,asymptomatic,105,25,True,normal,63,True,0.8,flat,1
+38,Male,atypical angina,105,18,,normal,140,,0.8,upsloping,0
+28,Female,non-anginal,140,112,False,normal,161,False,-0.1,,0
+57,Female,atypical angina,131,110,False,normal,165,False,0.2,,0
+57,Female,non-anginal,99,0,False,normal,126,False,4.4,,1
+77,Male,non-anginal,133,0,False,st-t abnormality,65,,3.6,flat,1
+70,Male,asymptomatic,116,0,False,st-t abnormality,86,True,-0.1,flat,1
+58,Female,non-anginal,134,189,False,normal,99,False,2.6,,0
+56,Female,atypical angina,118,164,False,st-t abnormality,143,False,-0.1,,0
+41,Male,non-anginal,135,129,True,normal,137,False,2.2,upsloping,0
+59,Male,asymptomatic,131,151,True,normal,147,False,-0.1,,1
+53,Male,atypical angina,135,133,,normal,157,False,1.0,,0
+49,Male,asymptomatic,135,11,False,st-t abnormality,118,True,0.1,flat,1
+52,Female,non-anginal,120,182,False,normal,192,False,0.2,upsloping,0
+72,Male,asymptomatic,142,40,True,normal,70,,1.4,downsloping,1
+77,Male,asymptomatic,108,155,False,normal,173,True,0.7,upsloping,0
+66,Male,non-anginal,130,122,False,normal,143,True,0.8,,1
+58,Female,non-anginal,100,0,False,normal,143,False,-0.3,,0
+44,Male,non-anginal,130,168,True,normal,132,True,-0.0,flat,1
+35,Female,non-anginal,110,221,False,normal,140,False,-0.1,,0
+61,Male,asymptomatic,123,0,True,normal,147,False,2.9,,1
+42,Male,asymptomatic,101,137,False,normal,192,False,0.2,,0
+54,Female,atypical angina,116,102,False,normal,192,False,0.1,,0
+69,Male,asymptomatic,154,209,True,normal,140,True,0.7,flat,1
+40,Male,asymptomatic,129,139,False,normal,93,False,0.8,,0
+54,Female,atypical angina,151,106,False,normal,164,False,3.1,downsloping,1
+33,Male,non-anginal,137,143,False,normal,156,False,0.1,,0
+66,Male,non-anginal,130,0,False,normal,170,False,2.9,,1
+63,Male,asymptomatic,129,140,True,normal,116,True,0.4,flat,1
+74,Male,asymptomatic,122,259,True,normal,149,False,-0.5,upsloping,1
+51,Male,non-anginal,124,114,False,st-t abnormality,160,False,-0.1,,0
+50,Male,non-anginal,117,205,False,lv hypertrophy,106,True,1.5,downsloping,0
+32,Male,non-anginal,126,177,False,st-t abnormality,163,False,0.1,,0
+44,Female,atypical angina,135,62,False,lv hypertrophy,117,False,1.6,,0
+50,Male,atypical angina,88,149,False,lv hypertrophy,153,False,0.1,upsloping,1
+72,Male,asymptomatic,128,286,True,lv hypertrophy,63,True,1.9,flat,1
+74,Male,non-anginal,164,360,False,lv hypertrophy,148,True,-0.0,,1
+67,Male,asymptomatic,136,0,False,st-t abnormality,108,True,1.1,flat,1
+59,Male,asymptomatic,122,158,True,st-t abnormality,117,True,2.4,,1
+44,Male,non-anginal,153,137,True,lv hypertrophy,175,False,2.2,downsloping,0
+66,Male,asymptomatic,90,211,True,normal,162,,0.1,,1
+68,Male,typical angina,129,91,False,normal,121,True,-0.1,,1
+52,Male,atypical angina,146,168,False,st-t abnormality,159,False,0.5,upsloping,0
+38,Male,non-anginal,125,169,,normal,161,False,0.2,,1
+50,Male,non-anginal,145,132,False,lv hypertrophy,142,False,0.0,upsloping,1
+60,Male,atypical angina,127,178,False,st-t abnormality,160,True,0.5,,1
+41,Male,non-anginal,116,0,False,normal,130,False,3.2,,1
+44,Male,non-anginal,113,142,False,normal,155,,0.5,,1
+68,Male,asymptomatic,130,21,True,st-t abnormality,111,True,1.0,flat,1
+28,Male,asymptomatic,98,236,False,lv hypertrophy,163,False,4.0,upsloping,0
+41,Male,typical angina,125,292,False,normal,143,True,1.4,,0
+50,Male,non-anginal,98,321,False,normal,166,True,2.1,upsloping,0
+70,Male,atypical angina,169,213,False,st-t abnormality,140,False,-0.1,,0
+61,Male,asymptomatic,128,2,False,normal,89,True,3.5,flat,1
+46,Male,atypical angina,143,224,False,normal,140,False,0.6,downsloping,0
+46,Male,atypical angina,133,221,False,normal,186,False,0.2,,0
+62,Male,asymptomatic,114,277,True,st-t abnormality,107,False,0.6,flat,1
+69,Male,atypical angina,139,198,True,normal,155,False,1.8,,0
+64,Male,asymptomatic,163,14,False,st-t abnormality,71,True,0.3,,0
+76,Male,asymptomatic,130,19,True,normal,63,True,3.0,flat,1
+28,Male,asymptomatic,130,0,False,normal,101,False,0.6,flat,0
+44,Male,typical angina,139,0,True,normal,140,,0.5,upsloping,0
+50,Female,non-anginal,158,0,False,normal,176,False,0.1,flat,0
+67,Male,atypical angina,135,199,False,normal,114,False,-0.0,,0
+48,Male,typical angina,118,264,,normal,72,False,1.7,flat,1
+64,Male,asymptomatic,142,23,False,normal,189,False,-0.2,flat,0
+55,Male,asymptomatic,129,164,True,lv hypertrophy,118,True,1.6,flat,1
+53,Male,non-anginal,131,5,False,st-t abnormality,123,False,-0.0,flat,1
+65,Male,non-anginal,111,236,True,lv hypertrophy,68,,-0.1,upsloping,1
+45,Female,non-anginal,124,228,False,lv hypertrophy,192,False,0.1,upsloping,0
+28,Male,atypical angina,138,139,False,normal,192,False,0.1,,0
+46,Female,asymptomatic,122,125,False,normal,180,False,-0.2,,0
+48,Female,non-anginal,167,382,False,normal,110,False,0.3,,0
+55,Male,typical angina,180,124,,normal,134,False,1.1,flat,0
+66,Male,asymptomatic,142,50,False,normal,192,False,2.0,flat,1
+41,Male,asymptomatic,139,157,False,lv hypertrophy,63,True,4.9,flat,0
+60,Male,asymptomatic,129,0,False,normal,75,True,3.3,flat,1
+61,Male,asymptomatic,200,61,True,st-t abnormality,63,True,0.6,flat,1
+39,Male,atypical angina,139,132,False,normal,116,False,-0.2,upsloping,0
+64,Male,atypical angina,153,113,False,normal,161,False,-0.2,,0
+57,Male,asymptomatic,131,235,False,normal,85,False,0.0,,1
+43,Female,non-anginal,124,94,False,normal,160,False,-0.2,,0
+52,Male,asymptomatic,130,0,,normal,89,,4.5,downsloping,1
+46,Male,asymptomatic,130,172,False,normal,97,False,-0.0,flat,0
+62,Male,atypical angina,133,171,,normal,166,True,3.0,flat,1
+53,Male,non-anginal,145,0,False,lv hypertrophy,140,False,4.2,flat,1
+77,Female,non-anginal,147,121,False,st-t abnormality,140,False,0.1,upsloping,0
+28,Male,atypical angina,140,204,True,st-t abnormality,112,False,1.1,,1
+38,Male,asymptomatic,128,224,False,st-t abnormality,176,True,0.0,,0
+59,Male,asymptomatic,127,10,,st-t abnormality,97,False,2.9,flat,1
+53,Male,atypical angina,119,498,,normal,142,False,-0.1,flat,1
+61,Male,asymptomatic,145,4,True,lv hypertrophy,110,True,1.4,downsloping,1
+51,Male,non-anginal,128,138,True,normal,104,False,-0.3,,0
+36,Female,non-anginal,131,108,False,normal,172,False,-0.1,,0
+28,Male,asymptomatic,125,221,False,normal,119,,-0.1,flat,0
+28,Male,asymptomatic,138,119,True,normal,192,False,-0.0,upsloping,1
+73,Female,asymptomatic,132,152,False,normal,127,True,-0.1,downsloping,1
+73,Male,asymptomatic,129,151,False,st-t abnormality,164,False,0.1,,1
+41,Male,non-anginal,109,127,False,normal,141,False,0.0,,0
+57,Female,non-anginal,123,168,False,normal,140,False,-0.2,,0
+46,Female,atypical angina,139,0,True,st-t abnormality,142,False,-0.1,upsloping,0
+51,Male,asymptomatic,135,0,False,normal,63,True,2.2,,1
+48,Female,non-anginal,148,109,False,normal,157,False,1.7,,0
+54,Male,non-anginal,137,154,False,st-t abnormality,119,False,-0.1,flat,1
+63,Male,asymptomatic,133,10,False,normal,63,True,3.6,upsloping,1
+60,Male,asymptomatic,95,242,False,st-t abnormality,129,,0.1,flat,1
+77,Male,non-anginal,160,0,False,st-t abnormality,65,True,3.2,,1
+54,Male,asymptomatic,126,46,True,lv hypertrophy,105,False,1.4,upsloping,0
+40,Male,non-anginal,111,60,False,normal,192,False,0.1,,1
+43,Male,asymptomatic,128,197,False,st-t abnormality,63,True,1.1,upsloping,1
+77,Male,asymptomatic,116,152,True,normal,82,True,2.2,flat,1
+45,Male,typical angina,132,128,,normal,139,False,-0.0,,0
+66,Male,asymptomatic,147,115,False,normal,140,False,1.6,,1
+45,Male,typical angina,120,156,False,normal,192,False,-0.0,upsloping,0
+77,Male,non-anginal,134,131,True,normal,140,True,-0.3,downsloping,1
+77,Male,asymptomatic,132,26,False,st-t abnormality,105,,3.4,downsloping,1
+77,Male,non-anginal,130,219,False,st-t abnormality,79,True,0.3,downsloping,1
+77,Male,asymptomatic,129,138,False,normal,150,True,1.3,flat,1
+49,Male,asymptomatic,170,43,,st-t abnormality,137,True,5.7,flat,1
+28,Female,atypical angina,153,150,False,normal,180,False,0.1,,0
+51,Male,non-anginal,124,124,False,normal,192,False,0.5,,0
+77,Male,atypical angina,129,221,False,normal,186,False,-0.2,,1
+51,Male,asymptomatic,137,252,False,normal,64,False,-0.4,downsloping,0
+55,Female,atypical angina,136,0,False,normal,192,False,-0.3,,0
+34,Female,atypical angina,131,67,False,normal,174,False,4.0,,0
+76,Male,asymptomatic,159,21,True,st-t abnormality,63,True,0.0,downsloping,1
+77,Male,asymptomatic,120,0,False,normal,94,True,1.4,downsloping,1
+55,Male,typical angina,134,184,False,lv hypertrophy,140,True,0.1,flat,1
+41,Male,asymptomatic,133,173,True,normal,161,False,1.0,downsloping,0
+60,Male,asymptomatic,111,274,False,normal,119,True,0.2,flat,0
+29,Female,non-anginal,130,189,False,normal,178,False,-0.1,,0
+62,Male,asymptomatic,200,267,False,lv hypertrophy,93,True,2.2,flat,1
+74,Male,asymptomatic,144,261,,st-t abnormality,131,True,0.8,,1
+58,Male,asymptomatic,120,193,False,lv hypertrophy,80,False,-0.1,,1
+77,Male,atypical angina,130,117,False,normal,140,False,0.1,upsloping,1
+52,Male,asymptomatic,136,169,True,normal,192,True,0.0,flat,1
+49,Male,non-anginal,121,186,False,lv hypertrophy,151,,0.2,downsloping,1
+42,Female,atypical angina,164,141,False,normal,130,False,0.2,upsloping,1
+42,Female,non-anginal,117,107,,normal,177,False,0.2,,0
+28,Male,non-anginal,142,0,False,normal,181,True,0.7,,0
+46,Female,non-anginal,112,246,False,normal,168,False,-0.2,,0
+57,Female,typical angina,150,508,,normal,76,False,0.1,,0
+61,Male,asymptomatic,131,369,True,lv hypertrophy,75,False,1.6,flat,1
+77,Male,non-anginal,164,103,False,normal,152,False,0.2,,0
+44,Female,atypical angina,141,192,False,normal,141,False,2.1,,0
+48,Male,asymptomatic,139,32,,st-t abnormality,140,,5.1,upsloping,1
+50,Female,non-anginal,128,181,False,normal,167,False,0.5,,0
+48,Female,non-anginal,137,34,False,normal,159,False,0.5,upsloping,0
+50,Male,non-anginal,200,0,False,normal,192,True,5.1,upsloping,0
+28,Female,atypical angina,95,0,False,normal,190,False,1.3,,0
+55,Male,asymptomatic,139,176,False,normal,130,True,2.5,,1
+47,Female,atypical angina,127,122,,normal,135,False,0.1,,0
+49,Male,asymptomatic,112,118,False,normal,188,False,0.1,flat,1
+62,Male,asymptomatic,125,159,,normal,96,True,0.3,flat,1
+58,Male,asymptomatic,134,248,,lv hypertrophy,65,,0.9,upsloping,1
+28,Male,non-anginal,106,137,False,normal,191,False,-0.2,,0
+40,Male,asymptomatic,129,0,,normal,106,True,0.2,flat,1
+48,Female,non-anginal,131,103,False,normal,157,False,-0.3,,0
+51,Male,atypical angina,122,115,False,normal,113,False,0.5,flat,0
+45,Male,non-anginal,104,113,False,lv hypertrophy,140,False,0.1,,0
+52,Female,asymptomatic,149,0,False,normal,151,True,-0.1,flat,0
+52,Male,atypical angina,128,165,False,normal,140,False,0.0,upsloping,0
+77,Male,asymptomatic,148,247,False,st-t abnormality,69,True,0.8,flat,0
+28,Male,atypical angina,130,0,True,normal,118,False,2.4,flat,0
+43,Male,non-anginal,104,0,,st-t abnormality,129,False,1.6,upsloping,0
+72,Male,asymptomatic,113,169,False,st-t abnormality,106,True,3.7,flat,1
+73,Male,asymptomatic,128,6,True,lv hypertrophy,63,True,4.7,flat,1
+53,Male,asymptomatic,133,0,False,normal,181,False,0.1,,0
+58,Male,non-anginal,129,168,False,st-t abnormality,81,,-0.2,upsloping,1
+60,Male,non-anginal,122,198,False,normal,144,True,0.0,,0
+65,Male,asymptomatic,172,0,False,normal,86,False,0.1,flat,1
+77,Male,asymptomatic,138,66,,st-t abnormality,63,False,0.6,flat,1
+77,Male,non-anginal,122,131,False,normal,87,True,1.3,downsloping,1
+58,Male,asymptomatic,135,199,False,normal,140,False,0.3,,1
+68,Male,typical angina,130,200,False,normal,135,True,-0.0,upsloping,1
+40,Male,asymptomatic,147,161,True,st-t abnormality,164,False,4.1,,0
+28,Male,atypical angina,110,112,True,normal,164,False,0.0,upsloping,0
+30,Male,typical angina,122,170,False,normal,88,False,0.5,flat,1
+67,Male,asymptomatic,101,0,False,st-t abnormality,66,True,0.5,flat,1
+42,Male,non-anginal,94,196,False,lv hypertrophy,155,False,0.2,,1
+67,Female,atypical angina,133,122,,normal,159,True,0.4,,1
+48,Male,non-anginal,200,22,False,normal,110,,1.0,flat,1
+75,Male,asymptomatic,139,225,False,st-t abnormality,116,True,-0.1,flat,1
+45,Male,asymptomatic,117,319,,normal,68,False,5.3,,1
+39,Male,asymptomatic,129,18,False,st-t abnormality,166,,-0.1,flat,1
+46,Male,atypical angina,89,164,False,normal,172,False,0.0,flat,0
+76,Male,asymptomatic,140,258,False,st-t abnormality,63,True,1.7,downsloping,1
+71,Male,asymptomatic,131,33,,normal,81,True,4.2,flat,1
+55,Male,typical angina,134,0,True,lv hypertrophy,72,False,1.0,upsloping,1
+42,Female,non-anginal,114,129,False,normal,177,False,-0.2,,0
+55,Male,asymptomatic,133,289,,lv hypertrophy,140,True,3.5,upsloping,1
+41,Female,atypical angina,119,0,,normal,147,False,1.0,,0
+34,Female,atypical angina,123,265,True,normal,137,False,0.1,,0
+62,Male,asymptomatic,179,235,True,normal,108,True,4.8,flat,1
+46,Male,non-anginal,104,195,,,178,,0.5,,1
+42,Female,atypical angina,138,51,False,normal,192,False,0.2,upsloping,0
+65,Male,non-anginal,136,280,,normal,134,False,2.4,downsloping,1
+51,Male,atypical angina,142,152,False,normal,96,True,4.6,upsloping,0
+61,Male,non-anginal,138,154,,normal,140,True,1.7,downsloping,0
+44,Male,asymptomatic,132,300,,normal,170,True,-0.2,,0
+51,Male,non-anginal,84,452,False,lv hypertrophy,116,,6.2,,0
+43,Male,atypical angina,122,115,False,normal,192,False,-0.2,,0
+66,Male,asymptomatic,136,201,False,normal,140,True,0.1,,1
+41,Female,typical angina,147,149,True,normal,140,False,2.8,upsloping,0
+43,Male,non-anginal,85,201,False,normal,71,False,0.1,,1
+77,Male,non-anginal,131,98,False,normal,166,True,0.4,upsloping,0
+73,Male,asymptomatic,139,197,False,st-t abnormality,63,True,4.4,flat,1
+34,Male,atypical angina,122,226,,normal,155,False,4.6,flat,0
+42,Male,asymptomatic,132,355,False,normal,131,,-0.0,flat,1
+60,Female,atypical angina,130,207,False,normal,142,False,4.5,,0
+69,Male,non-anginal,200,236,False,st-t abnormality,132,False,0.4,flat,0
+77,Male,asymptomatic,127,18,,st-t abnormality,66,True,2.2,flat,1
+69,Female,non-anginal,131,0,False,lv hypertrophy,63,False,0.5,upsloping,0
+65,Male,asymptomatic,110,37,False,lv hypertrophy,170,False,0.1,,1
+54,Male,non-anginal,129,221,True,normal,152,True,0.5,,1
+37,Male,asymptomatic,103,132,True,normal,95,,0.0,flat,0
+62,Male,asymptomatic,131,162,False,st-t abnormality,140,False,-0.1,flat,1
+72,Male,asymptomatic,132,0,False,lv hypertrophy,126,True,-0.0,upsloping,1
+63,Male,atypical angina,129,310,False,normal,138,False,-0.2,,1
+32,Male,atypical angina,114,221,False,normal,155,False,1.3,,0
+62,Male,atypical angina,122,0,False,lv hypertrophy,173,True,2.4,upsloping,1
+77,Male,non-anginal,126,140,False,normal,64,False,0.2,flat,1
+64,Male,asymptomatic,163,151,False,lv hypertrophy,63,False,-0.1,downsloping,1
+59,Male,asymptomatic,119,374,True,lv hypertrophy,158,True,0.1,flat,1
+68,Male,asymptomatic,123,442,True,lv hypertrophy,63,True,4.3,flat,1
+40,Male,atypical angina,135,160,False,normal,111,False,0.9,,1
+41,Male,asymptomatic,123,180,True,normal,169,False,3.4,downsloping,1
+72,Male,asymptomatic,118,193,False,normal,163,False,2.6,flat,1
+59,Male,asymptomatic,114,108,False,normal,121,,1.6,,1
+44,Female,asymptomatic,133,221,,normal,146,False,0.1,upsloping,0
+53,Female,asymptomatic,146,192,,normal,166,False,5.5,,1
+28,Male,non-anginal,115,110,False,lv hypertrophy,146,True,1.4,flat,1
+77,Male,non-anginal,145,342,,normal,68,,1.4,,0
+71,Male,atypical angina,130,0,False,st-t abnormality,114,,-0.7,,1
+56,Male,asymptomatic,143,183,False,lv hypertrophy,63,False,2.1,flat,1
+70,Female,non-anginal,151,242,False,st-t abnormality,88,False,2.1,downsloping,1
+47,Male,non-anginal,126,69,,normal,192,False,0.2,flat,0
+58,Male,asymptomatic,171,333,False,st-t abnormality,65,True,1.0,,1
+38,Male,asymptomatic,139,114,,normal,63,True,1.6,,1
+48,Female,atypical angina,119,205,False,normal,154,False,1.9,,0
+76,Male,asymptomatic,149,391,True,normal,63,True,3.5,flat,1
+30,Male,atypical angina,130,216,False,st-t abnormality,192,False,1.3,upsloping,0
+37,Male,atypical angina,123,165,,normal,150,False,2.3,upsloping,1
+77,Male,asymptomatic,128,0,False,normal,160,True,-0.2,,1
+56,Female,asymptomatic,176,0,False,normal,172,False,5.5,,0
+53,Male,atypical angina,112,90,False,normal,192,False,0.1,upsloping,0
+70,Male,asymptomatic,128,6,True,normal,81,False,2.8,flat,1
+41,Male,typical angina,143,222,False,lv hypertrophy,141,False,2.4,upsloping,0
+42,Male,typical angina,130,269,True,lv hypertrophy,67,False,-0.0,flat,1
+77,Male,asymptomatic,117,337,True,st-t abnormality,144,False,0.3,flat,0
+46,Male,non-anginal,151,106,False,normal,157,True,1.8,downsloping,1
+52,Male,asymptomatic,142,272,False,lv hypertrophy,91,True,0.2,downsloping,1
+59,Male,asymptomatic,135,206,False,normal,78,,1.7,flat,1
+68,Male,asymptomatic,127,0,False,normal,68,True,0.5,,0
+41,Female,atypical angina,115,128,False,normal,176,False,0.2,flat,0
+65,Male,typical angina,135,142,False,normal,72,True,2.4,upsloping,1
+61,Male,asymptomatic,133,140,False,normal,166,False,-0.2,,0
+69,Male,non-anginal,128,195,False,lv hypertrophy,93,,-0.2,,1
+49,Male,asymptomatic,112,178,False,normal,116,,0.8,,0
+56,Female,atypical angina,129,107,False,st-t abnormality,163,False,-0.0,,1
+42,Female,typical angina,121,0,True,normal,162,False,0.0,flat,1
+58,Male,non-anginal,163,135,False,st-t abnormality,137,False,3.7,flat,1
+62,Female,non-anginal,134,0,False,normal,131,False,-0.2,,1
+54,Male,atypical angina,118,137,True,normal,140,False,1.6,upsloping,0
+76,Male,non-anginal,175,41,,st-t abnormality,83,True,5.6,flat,1
+28,Male,non-anginal,93,168,False,normal,140,True,0.1,,0
+51,Female,atypical angina,110,135,False,normal,173,False,-0.2,,0
+41,Female,atypical angina,131,188,False,normal,174,False,0.1,,0
+28,Male,atypical angina,133,0,False,normal,169,False,2.0,,0
+77,Male,non-anginal,129,0,False,st-t abnormality,118,False,-0.1,,0
+56,Male,asymptomatic,121,0,True,normal,63,False,0.3,flat,1
+77,Male,asymptomatic,137,66,False,normal,63,True,0.4,,1
+62,Male,asymptomatic,136,154,False,normal,96,True,0.0,upsloping,0
+58,Male,non-anginal,142,151,False,normal,146,False,6.1,flat,1
+55,Male,asymptomatic,141,140,False,st-t abnormality,139,False,-0.1,,1
+55,Male,non-anginal,130,109,False,normal,73,True,2.2,downsloping,1
+63,Male,asymptomatic,151,0,True,st-t abnormality,63,,5.5,upsloping,1
+73,Male,non-anginal,135,377,False,st-t abnormality,145,False,1.7,flat,1
+61,Male,non-anginal,130,150,False,normal,131,False,1.6,upsloping,0
+74,Male,asymptomatic,116,193,False,lv hypertrophy,140,False,2.8,,0
+53,Female,non-anginal,117,0,False,lv hypertrophy,135,False,-1.3,upsloping,1
+54,Female,atypical angina,87,0,False,normal,172,False,0.3,,1
+77,Male,non-anginal,200,182,False,normal,109,True,1.2,,1
+59,Male,non-anginal,130,389,False,,144,True,0.8,flat,0
+40,Male,asymptomatic,129,0,False,normal,164,False,0.2,,0
+77,Male,asymptomatic,122,221,True,lv hypertrophy,152,False,0.8,,0
+63,Male,atypical angina,115,603,,normal,144,False,0.3,flat,1
+28,Male,asymptomatic,110,0,False,normal,140,False,0.0,,1
+58,Male,non-anginal,109,44,,normal,134,False,0.0,downsloping,1
+48,Male,asymptomatic,118,221,False,normal,117,False,0.9,,0
+68,Male,asymptomatic,130,195,False,normal,63,True,3.8,flat,1
+49,Male,typical angina,136,132,,normal,192,True,-0.1,,0
+61,Male,asymptomatic,140,0,False,normal,69,True,0.1,,1
+47,Female,atypical angina,129,112,False,normal,192,False,-0.1,,0
+41,Male,non-anginal,118,113,,normal,177,False,2.1,downsloping,0
+47,Female,atypical angina,127,117,False,normal,192,,-0.1,upsloping,0
+45,Male,atypical angina,117,0,False,normal,182,False,-0.1,,0
+35,Male,non-anginal,139,170,,normal,112,,1.8,downsloping,0
+46,Male,asymptomatic,134,158,False,st-t abnormality,168,False,-0.2,,0
+48,Male,asymptomatic,122,0,False,normal,97,False,4.5,upsloping,0
+77,Male,asymptomatic,133,163,True,st-t abnormality,133,True,0.6,flat,0
+56,Male,asymptomatic,137,1,True,st-t abnormality,110,,1.3,flat,1
+77,Male,non-anginal,150,234,True,st-t abnormality,139,False,-0.2,upsloping,0
+42,Female,asymptomatic,120,223,False,normal,63,True,0.5,,1
+55,Male,non-anginal,114,187,False,normal,135,False,1.6,,0
+77,Male,typical angina,131,193,,lv hypertrophy,140,True,0.9,flat,1
+77,Male,asymptomatic,175,247,True,lv hypertrophy,63,True,1.6,flat,1
+77,Male,non-anginal,123,5,False,st-t abnormality,63,False,3.4,flat,1
+48,Male,atypical angina,136,221,False,st-t abnormality,180,False,0.5,upsloping,0
+63,Male,asymptomatic,173,0,False,normal,118,True,2.0,flat,1
+76,Male,asymptomatic,107,10,False,normal,68,True,2.7,downsloping,1
+57,Male,asymptomatic,174,161,False,normal,116,True,-0.1,flat,1
+77,Male,atypical angina,109,165,False,st-t abnormality,147,False,-0.2,,0
+77,Male,atypical angina,133,212,False,st-t abnormality,144,True,0.2,flat,0
+45,Male,asymptomatic,113,222,False,lv hypertrophy,130,True,0.3,flat,0
+77,Female,asymptomatic,119,224,,normal,171,False,2.7,,0
+77,Male,asymptomatic,114,31,True,normal,140,True,0.0,flat,1
+42,Female,non-anginal,109,156,,normal,168,False,0.0,,0
+53,Male,typical angina,128,34,,normal,63,False,1.5,flat,1
+50,Male,atypical angina,108,145,True,normal,124,True,0.5,upsloping,1
+57,Male,asymptomatic,143,9,,normal,159,False,0.6,,1
+58,Male,non-anginal,125,0,False,normal,137,,0.2,upsloping,1
+52,Male,atypical angina,91,163,False,normal,154,False,-0.1,,0
+44,Male,non-anginal,118,0,False,lv hypertrophy,149,False,-0.2,,0
+36,Male,atypical angina,144,174,False,normal,172,False,-0.1,upsloping,0
+48,Male,atypical angina,130,193,False,normal,149,,2.1,flat,1
+53,Male,non-anginal,129,188,False,normal,110,True,2.8,,1
+69,Male,non-anginal,139,138,,lv hypertrophy,117,True,5.3,downsloping,1
+67,Male,asymptomatic,101,119,,normal,142,True,1.0,flat,1
+68,Female,non-anginal,117,132,False,normal,192,False,-0.1,,0
+47,Female,asymptomatic,130,170,,normal,116,False,2.4,,0
+43,Male,atypical angina,127,218,False,normal,89,False,0.1,,0
+53,Female,non-anginal,96,181,False,normal,152,False,1.0,,0
+71,Male,asymptomatic,129,0,False,lv hypertrophy,71,,-0.2,flat,1
+49,Male,asymptomatic,133,122,True,lv hypertrophy,192,False,-2.6,flat,1
+53,Male,asymptomatic,132,120,,normal,113,False,0.6,,1
+41,Male,non-anginal,134,144,False,normal,161,False,0.5,,0
+49,Male,non-anginal,135,158,False,normal,140,False,-0.1,,0
+38,Female,non-anginal,118,272,False,normal,187,False,-0.2,upsloping,0
+34,Female,non-anginal,129,229,,normal,140,False,0.1,,1
+60,Male,asymptomatic,129,146,True,lv hypertrophy,142,False,1.8,,0
+38,Male,atypical angina,133,117,False,normal,92,False,-2.6,,0
+57,Male,typical angina,135,455,False,normal,86,False,3.2,flat,1
+77,Male,asymptomatic,130,150,False,normal,125,True,0.5,flat,1
+71,Male,atypical angina,130,223,,normal,110,,0.9,flat,0
+38,Male,asymptomatic,129,207,False,lv hypertrophy,132,,4.3,downsloping,1
+32,Female,atypical angina,130,120,,normal,190,False,-0.1,,0
+62,Male,asymptomatic,132,135,True,normal,86,False,1.7,flat,1
+77,Female,non-anginal,115,153,True,normal,120,True,-0.0,downsloping,0
+41,Male,non-anginal,172,134,False,normal,140,True,1.7,upsloping,1
+61,Male,asymptomatic,130,29,False,normal,76,False,0.9,flat,1
+65,Male,atypical angina,82,138,False,normal,160,True,0.1,,1
+43,Male,asymptomatic,134,128,False,normal,183,False,0.7,,0
+52,Male,non-anginal,118,147,,st-t abnormality,192,False,0.3,,0
+33,Female,non-anginal,110,177,True,normal,160,False,-0.2,,0
+55,Male,atypical angina,135,156,False,normal,133,False,0.9,,0
+28,Male,asymptomatic,142,225,False,normal,99,,1.5,downsloping,0
+63,Male,non-anginal,114,163,False,normal,156,False,0.1,upsloping,0
+41,Female,asymptomatic,144,208,False,normal,165,False,1.5,upsloping,1
+77,Male,typical angina,95,189,True,st-t abnormality,160,True,-0.1,flat,0
+31,Male,asymptomatic,97,377,False,lv hypertrophy,98,True,0.8,upsloping,0
+43,Female,atypical angina,126,138,False,normal,192,False,-1.8,upsloping,0
+42,Female,non-anginal,151,208,False,lv hypertrophy,133,False,0.2,,1
+46,Male,non-anginal,132,233,False,st-t abnormality,181,False,-0.2,,0
+45,Male,non-anginal,138,83,False,normal,175,False,0.0,,0
+55,Male,non-anginal,131,177,False,st-t abnormality,68,True,0.8,,1
+56,Male,atypical angina,119,221,False,normal,65,True,-0.1,downsloping,1
+56,Male,atypical angina,98,155,True,normal,134,,0.5,flat,1
+51,Male,asymptomatic,123,226,,st-t abnormality,111,,1.0,downsloping,1
+62,Female,asymptomatic,133,305,False,normal,115,True,0.1,upsloping,0
+40,Male,asymptomatic,130,158,False,lv hypertrophy,164,False,0.1,flat,1
+48,Male,atypical angina,100,298,False,normal,94,False,0.1,flat,1
+64,Male,asymptomatic,126,0,False,normal,63,,2.6,flat,0
+77,Male,asymptomatic,130,221,False,normal,140,False,0.7,flat,1
+44,Male,non-anginal,122,176,False,normal,64,True,4.9,,1
+77,Male,asymptomatic,139,0,True,normal,175,True,0.9,,0
+56,Female,non-anginal,109,115,False,normal,170,False,1.4,,1
+77,Male,asymptomatic,165,147,False,st-t abnormality,85,True,5.2,flat,1
+59,Female,atypical angina,134,0,False,normal,175,False,0.7,,0
+57,Female,atypical angina,115,170,True,normal,192,False,0.3,flat,0
+54,Male,asymptomatic,129,192,False,normal,140,False,-0.3,,0
+53,Female,atypical angina,137,348,,normal,130,True,-0.1,,0
+56,Male,asymptomatic,110,308,True,normal,127,True,1.3,upsloping,1
+51,Male,non-anginal,129,156,False,normal,174,False,3.4,upsloping,0
+63,Male,asymptomatic,200,20,True,normal,126,False,-0.0,upsloping,1
+61,Male,asymptomatic,127,126,True,normal,155,True,1.9,flat,1
+50,Male,asymptomatic,130,183,False,lv hypertrophy,140,True,0.2,flat,1
+41,Male,non-anginal,125,155,False,st-t abnormality,100,False,0.1,upsloping,0
+48,Female,non-anginal,138,120,False,normal,88,False,0.3,,0
+62,Male,atypical angina,137,0,False,normal,150,False,2.1,upsloping,0
+63,Male,non-anginal,177,0,False,normal,167,False,0.2,,0
+47,Male,asymptomatic,130,165,False,normal,63,True,4.8,downsloping,1
+67,Male,atypical angina,132,95,False,normal,143,False,1.0,,0
+57,Male,asymptomatic,111,262,True,st-t abnormality,117,True,2.2,upsloping,1
+53,Male,non-anginal,132,47,False,normal,145,,3.1,,0
+57,Male,non-anginal,178,0,True,st-t abnormality,163,,-0.2,,0
+60,Male,asymptomatic,146,0,False,normal,63,False,1.4,flat,1
+46,Male,non-anginal,97,273,False,normal,130,True,2.8,flat,1
+64,Male,non-anginal,182,162,False,st-t abnormality,104,True,-0.2,upsloping,1
+33,Male,asymptomatic,123,0,False,normal,179,True,2.7,upsloping,1
+60,Male,asymptomatic,114,339,True,normal,192,True,0.2,upsloping,0
+70,Male,atypical angina,131,177,,lv hypertrophy,140,False,2.9,,1
+60,Male,asymptomatic,109,9,False,st-t abnormality,161,False,-0.1,upsloping,1
+58,Male,asymptomatic,136,180,False,normal,69,False,1.6,flat,0
+77,Male,non-anginal,137,236,True,st-t abnormality,63,,-0.1,,1
+53,Male,atypical angina,100,228,False,normal,114,True,0.0,downsloping,1
+62,Female,asymptomatic,135,148,False,normal,188,False,0.0,upsloping,0
+50,Male,asymptomatic,116,137,False,normal,116,False,-0.0,,0
+71,Male,asymptomatic,128,55,True,lv hypertrophy,79,True,0.1,,1
+57,Male,atypical angina,123,162,False,normal,159,False,3.4,,1
+33,Male,asymptomatic,125,221,True,normal,159,,2.9,flat,1
+29,Female,asymptomatic,124,107,False,normal,192,False,-0.1,upsloping,0
+46,Female,atypical angina,129,125,,normal,157,False,0.0,,0
+62,Male,asymptomatic,157,170,False,normal,63,True,1.3,flat,1
+77,Male,asymptomatic,138,174,True,,136,True,3.7,flat,1
+34,Male,atypical angina,99,0,False,normal,115,False,-0.1,upsloping,0
+72,Male,non-anginal,112,130,False,normal,140,True,1.0,,0
+63,Female,asymptomatic,129,99,,normal,156,True,2.0,downsloping,0
+63,Male,asymptomatic,172,160,False,,85,True,-2.6,upsloping,0
+77,Male,asymptomatic,147,385,True,st-t abnormality,84,True,1.1,flat,1
+32,Male,non-anginal,127,28,False,normal,132,False,1.1,flat,0
+44,Female,asymptomatic,134,221,True,normal,149,False,0.1,flat,1
+52,Male,non-anginal,116,151,True,st-t abnormality,63,True,1.1,downsloping,1
+63,Male,non-anginal,120,134,False,normal,158,False,0.5,flat,1
+56,Male,typical angina,132,147,,normal,90,,0.5,upsloping,1
+40,Male,asymptomatic,134,193,False,lv hypertrophy,64,,0.5,flat,0
+69,Male,non-anginal,117,38,,normal,122,False,4.3,downsloping,0
+57,Male,atypical angina,92,174,False,st-t abnormality,143,,0.6,,0
+48,Male,non-anginal,113,393,False,normal,104,False,2.2,,1
+30,Female,non-anginal,161,136,False,normal,140,False,0.0,,0
+38,Male,asymptomatic,131,162,False,normal,137,False,-0.1,flat,1
+47,Male,non-anginal,90,0,False,st-t abnormality,142,False,2.3,,0
+49,Male,asymptomatic,146,304,False,st-t abnormality,63,True,-0.1,flat,1
+55,Male,non-anginal,130,274,,st-t abnormality,168,False,-0.1,,0
+37,Male,non-anginal,93,228,True,normal,109,False,0.1,,0
+40,Male,asymptomatic,130,0,,normal,146,True,3.3,downsloping,1
+46,Male,atypical angina,134,176,False,normal,181,False,0.1,,1
+41,Male,atypical angina,127,0,False,lv hypertrophy,89,False,0.0,flat,1
+40,Male,asymptomatic,141,275,True,normal,63,True,0.1,downsloping,1
+28,Male,typical angina,182,7,False,normal,143,False,-0.2,flat,0
+61,Male,asymptomatic,134,0,False,st-t abnormality,105,True,0.2,,1
+77,Male,asymptomatic,133,25,False,normal,76,True,0.5,,1
+71,Male,typical angina,148,145,,normal,63,False,0.0,downsloping,0
+63,Male,asymptomatic,138,109,False,normal,163,False,-0.0,upsloping,0
+64,Male,asymptomatic,120,0,,normal,127,True,1.6,,1
+40,Male,atypical angina,169,190,False,lv hypertrophy,84,False,-0.2,,0
+45,Female,non-anginal,113,123,False,normal,161,False,-0.2,,0
+28,Female,asymptomatic,99,0,False,normal,116,False,-0.1,,0
+59,Female,non-anginal,163,132,False,,167,False,-0.2,downsloping,1
+68,Male,asymptomatic,175,209,False,st-t abnormality,64,True,0.1,flat,0
+55,Female,non-anginal,121,146,False,st-t abnormality,165,False,-0.2,,0
+56,Male,atypical angina,130,206,False,st-t abnormality,126,False,-2.4,,0
+77,Male,asymptomatic,128,0,False,normal,140,True,-0.3,flat,1
+52,Female,atypical angina,135,165,False,normal,192,False,-0.0,upsloping,0
+57,Male,asymptomatic,138,44,False,normal,136,True,0.8,flat,1
+77,Male,asymptomatic,130,345,True,st-t abnormality,81,True,0.9,flat,1
+46,Male,typical angina,135,0,,normal,89,True,0.2,flat,1
+77,Male,non-anginal,127,111,False,lv hypertrophy,97,True,-0.8,flat,0
+49,Female,atypical angina,131,94,,,180,False,5.0,,1
+54,Male,asymptomatic,130,16,True,normal,84,False,3.8,flat,1
+45,Male,asymptomatic,200,275,False,normal,99,,1.6,flat,1
+47,Male,non-anginal,140,21,False,normal,64,False,2.9,upsloping,1
+58,Male,non-anginal,149,171,False,normal,115,False,0.1,,0
+60,Male,non-anginal,156,180,,st-t abnormality,72,True,3.5,,0
+59,Female,asymptomatic,117,162,True,normal,140,True,0.2,flat,1
+52,Male,asymptomatic,132,114,False,st-t abnormality,140,False,3.2,,1
+48,Female,non-anginal,123,100,False,normal,192,False,-0.2,,0
+34,Male,asymptomatic,130,55,False,normal,144,False,-0.2,,1
+32,Male,non-anginal,125,122,False,lv hypertrophy,160,False,0.0,,0
+45,Female,non-anginal,120,140,False,lv hypertrophy,174,,-0.1,,0
+55,Male,non-anginal,109,242,,st-t abnormality,140,False,0.5,,0
+42,Female,typical angina,162,230,False,normal,134,False,0.5,,0
+65,Male,typical angina,108,221,False,lv hypertrophy,79,False,0.2,,0
+59,Male,asymptomatic,149,233,True,lv hypertrophy,140,False,1.2,,1
+35,Female,non-anginal,137,221,False,normal,191,False,0.1,upsloping,0
+67,Male,non-anginal,116,111,False,normal,150,False,1.4,,1
+49,Male,non-anginal,141,0,False,lv hypertrophy,140,True,4.5,upsloping,1
+77,Male,non-anginal,130,304,False,st-t abnormality,65,True,0.3,flat,1
+77,Male,asymptomatic,162,269,False,normal,159,False,2.1,flat,0
+49,Male,asymptomatic,113,235,False,st-t abnormality,63,True,3.3,flat,1
+56,Male,asymptomatic,121,284,False,normal,148,True,1.4,downsloping,1
+69,Male,atypical angina,130,172,False,normal,127,False,-0.0,,0
+77,Male,asymptomatic,148,392,True,st-t abnormality,91,True,1.5,downsloping,1
+59,Male,atypical angina,133,183,False,normal,140,True,0.2,,0
+77,Male,non-anginal,138,107,False,normal,192,False,0.2,downsloping,0
+63,Female,atypical angina,124,168,False,normal,169,False,0.5,,0
+55,Male,atypical angina,85,50,False,normal,192,False,-0.0,,0
+67,Male,non-anginal,173,129,True,normal,140,,1.0,flat,1
+77,Male,asymptomatic,130,195,True,normal,192,True,0.5,upsloping,0
+52,Female,non-anginal,126,0,False,normal,140,False,0.2,,1
+65,Female,asymptomatic,131,235,False,normal,169,False,0.3,upsloping,0
+47,Male,non-anginal,129,97,False,lv hypertrophy,181,False,0.0,downsloping,0
+69,Male,asymptomatic,115,4,,st-t abnormality,147,True,0.8,flat,1
+64,Male,non-anginal,138,0,False,lv hypertrophy,189,False,0.3,,1
+29,Male,asymptomatic,113,53,True,normal,94,True,0.5,,1
+48,Male,typical angina,112,206,False,lv hypertrophy,137,False,0.0,,0
+71,Male,typical angina,120,359,True,normal,63,False,1.9,flat,1
+57,Male,atypical angina,110,0,False,normal,74,True,0.1,,1
+55,Male,atypical angina,122,101,,lv hypertrophy,63,True,1.6,flat,1
+64,Male,non-anginal,132,113,,normal,116,False,2.2,,0
+28,Male,non-anginal,124,0,False,normal,159,False,0.1,,0
+28,Female,non-anginal,135,115,True,normal,168,False,0.2,flat,0
+56,Male,atypical angina,140,116,False,st-t abnormality,170,False,-0.1,,1
+65,Male,asymptomatic,141,166,,st-t abnormality,63,True,-0.1,,0
+77,Male,non-anginal,148,120,False,normal,144,True,-0.1,flat,1
+34,Male,non-anginal,130,124,True,lv hypertrophy,140,,0.2,upsloping,0
+49,Female,non-anginal,133,0,False,normal,121,,2.0,upsloping,0
+55,Male,atypical angina,114,97,False,normal,146,False,0.2,,0
+28,Female,asymptomatic,132,0,False,normal,142,False,2.7,flat,0
+70,Male,asymptomatic,126,246,False,normal,70,True,5.4,flat,1
+56,Female,atypical angina,127,113,False,normal,150,False,-0.0,,0
+50,Male,typical angina,132,211,,lv hypertrophy,63,,4.8,flat,1
+37,Male,typical angina,117,194,False,normal,112,False,1.4,upsloping,1
+46,Female,atypical angina,127,212,False,normal,140,False,-0.2,,0
+56,Male,asymptomatic,125,157,False,normal,151,True,-0.8,upsloping,1
+71,Male,non-anginal,117,175,False,normal,192,False,-0.2,downsloping,0
+36,Male,asymptomatic,113,0,,st-t abnormality,176,,0.1,,0
+53,Male,non-anginal,130,127,False,st-t abnormality,119,True,2.9,downsloping,1
+44,Male,typical angina,121,222,False,normal,176,False,-0.0,flat,0
+77,Male,asymptomatic,169,35,False,normal,63,True,0.5,flat,1
+64,Male,asymptomatic,124,438,False,st-t abnormality,78,True,3.3,flat,1
+77,Male,asymptomatic,130,230,True,normal,137,True,2.1,flat,1
+61,Male,atypical angina,113,202,True,normal,183,True,0.1,flat,0
+43,Male,non-anginal,132,230,False,st-t abnormality,131,True,0.1,,0
+47,Male,atypical angina,125,144,,normal,154,False,0.0,flat,0
+36,Female,atypical angina,149,216,False,normal,156,False,-0.1,,1
+66,Male,asymptomatic,115,129,False,normal,155,True,0.5,,1
+55,Male,asymptomatic,129,0,False,normal,111,True,-0.0,downsloping,1
+43,Female,asymptomatic,111,144,True,lv hypertrophy,165,False,0.0,,0
+51,Male,typical angina,134,191,,normal,63,True,2.7,downsloping,0
+76,Male,non-anginal,126,270,True,normal,116,False,0.9,flat,1
+63,Male,asymptomatic,129,29,False,normal,103,False,-0.2,flat,1
+63,Male,asymptomatic,124,0,True,st-t abnormality,108,False,0.5,flat,1
+69,Male,asymptomatic,159,183,False,normal,162,True,0.0,flat,1
+49,Male,asymptomatic,127,126,False,normal,153,False,1.7,,1
+47,Male,non-anginal,124,91,True,lv hypertrophy,87,False,-0.2,upsloping,0
+45,Male,atypical angina,129,223,False,st-t abnormality,138,False,2.5,flat,0
+77,Male,atypical angina,120,190,,,120,,3.6,flat,1
+28,Male,asymptomatic,132,221,False,normal,174,False,1.1,upsloping,0
+53,Male,asymptomatic,132,184,False,normal,181,False,0.7,,0
+49,Male,asymptomatic,147,163,True,normal,141,True,4.9,flat,1
+77,Male,asymptomatic,181,0,True,normal,113,True,3.2,downsloping,1
+68,Male,non-anginal,138,139,False,lv hypertrophy,177,False,-0.0,,0
+72,Male,asymptomatic,149,53,True,lv hypertrophy,98,True,0.3,downsloping,1
+66,Male,asymptomatic,109,109,False,normal,154,True,2.2,upsloping,1
+60,Male,asymptomatic,131,446,False,normal,134,False,0.0,flat,1
+77,Male,atypical angina,121,113,False,normal,152,True,0.5,,1
+61,Male,non-anginal,144,397,False,st-t abnormality,63,True,1.7,,1
+45,Male,non-anginal,113,221,False,normal,130,,2.3,upsloping,1
+49,Female,non-anginal,130,146,False,normal,149,False,-0.2,,0
+42,Male,non-anginal,124,398,False,normal,145,False,1.2,,1
+59,Male,asymptomatic,164,271,False,st-t abnormality,98,False,-0.0,flat,1
+61,Female,non-anginal,135,326,False,normal,121,False,1.1,,1
+30,Male,non-anginal,123,192,False,normal,158,False,0.0,,0
+67,Female,asymptomatic,143,46,True,normal,90,True,2.6,flat,1
+29,Female,non-anginal,114,221,False,normal,192,False,-0.2,upsloping,0
+60,Male,atypical angina,126,166,False,normal,97,True,-0.1,upsloping,0
+30,Male,asymptomatic,136,170,False,normal,125,True,0.1,downsloping,1
+51,Female,non-anginal,122,121,False,lv hypertrophy,165,False,1.2,flat,0
+28,Female,atypical angina,113,266,False,normal,111,False,0.8,,0
+66,Male,asymptomatic,115,285,True,normal,63,False,0.2,flat,1
+60,Male,atypical angina,133,175,False,normal,128,,2.6,flat,1
+60,Male,non-anginal,126,149,False,st-t abnormality,158,False,0.1,,1
+42,Male,asymptomatic,136,117,False,st-t abnormality,136,False,0.2,flat,0
+63,Male,asymptomatic,133,24,True,normal,86,,-0.2,upsloping,0
+56,Male,atypical angina,138,0,False,normal,81,,2.7,upsloping,1
+39,Male,typical angina,116,154,False,normal,84,,1.5,downsloping,1
+77,Male,asymptomatic,130,141,False,normal,63,True,4.6,flat,1
+28,Female,non-anginal,124,207,,normal,123,True,0.2,,0
+50,Male,asymptomatic,127,155,False,st-t abnormality,139,False,1.5,flat,1
+64,Male,atypical angina,165,0,False,normal,192,False,-0.1,,0
+61,Male,asymptomatic,131,94,False,normal,116,False,0.0,,1
+30,Male,non-anginal,99,133,,normal,154,True,-0.1,downsloping,0
+49,Male,asymptomatic,95,0,False,normal,74,False,-0.2,upsloping,0
+46,Male,asymptomatic,130,149,True,normal,122,False,0.8,flat,1
+63,Male,asymptomatic,135,131,True,st-t abnormality,117,True,2.0,upsloping,1
+39,Male,non-anginal,131,125,False,normal,146,False,2.1,downsloping,0
+45,Male,asymptomatic,127,185,False,normal,162,False,0.2,,0
+55,Male,asymptomatic,141,161,,st-t abnormality,73,False,0.2,upsloping,0
+66,Male,asymptomatic,123,156,False,st-t abnormality,111,,1.7,flat,1
+54,Male,asymptomatic,98,62,,lv hypertrophy,67,True,0.3,downsloping,0
+62,Male,asymptomatic,125,132,False,normal,151,,2.7,upsloping,0
+48,Male,asymptomatic,159,148,True,lv hypertrophy,140,False,0.3,upsloping,1
+57,Male,atypical angina,130,134,False,normal,153,False,-0.3,,0
+45,Male,non-anginal,134,155,False,normal,175,False,-0.1,,0
+70,Male,asymptomatic,117,274,True,normal,138,False,-0.3,downsloping,1
+59,Male,typical angina,129,129,True,lv hypertrophy,140,True,0.4,upsloping,1
+39,Female,atypical angina,131,118,,normal,192,False,-0.2,,0
+44,Male,asymptomatic,132,269,False,st-t abnormality,133,False,-0.2,,1
+49,Male,non-anginal,128,96,True,normal,171,,0.5,flat,1
+60,Male,asymptomatic,150,12,True,st-t abnormality,67,True,3.5,flat,1
+77,Male,atypical angina,152,221,False,normal,138,True,0.5,flat,1
+56,Male,non-anginal,128,159,False,normal,130,False,-0.3,,0
+56,Male,asymptomatic,135,125,,st-t abnormality,185,True,4.3,downsloping,0
+50,Male,atypical angina,109,333,False,,93,False,-0.1,,0
+60,Male,asymptomatic,138,162,False,lv hypertrophy,140,True,1.5,downsloping,1
+39,Male,atypical angina,127,0,,normal,75,False,0.1,,0
+65,Male,asymptomatic,123,298,False,st-t abnormality,128,True,0.8,,1
+50,Male,non-anginal,129,0,,st-t abnormality,140,,4.1,downsloping,1
+77,Male,asymptomatic,166,1,,normal,90,True,1.2,downsloping,1
+74,Male,typical angina,128,139,False,normal,164,False,4.5,flat,1
+77,Male,asymptomatic,174,394,,normal,63,True,3.3,flat,1
+69,Male,asymptomatic,149,0,True,normal,126,False,1.0,upsloping,1
+28,Male,atypical angina,126,134,,normal,187,False,-0.1,,0
+50,Male,non-anginal,137,206,,lv hypertrophy,129,False,0.1,,0
+43,Female,atypical angina,125,286,False,normal,154,False,0.2,upsloping,0
+42,Male,typical angina,119,145,False,normal,159,False,0.5,upsloping,0
+77,Male,atypical angina,129,221,,st-t abnormality,98,False,3.5,upsloping,1
+60,Female,non-anginal,124,129,,normal,144,False,-0.1,,0
+28,Female,atypical angina,109,110,False,normal,184,False,-0.0,,0
+64,Male,non-anginal,127,169,True,st-t abnormality,134,False,-0.0,flat,1
+70,Male,asymptomatic,131,0,True,st-t abnormality,103,True,0.6,flat,1
+46,Female,non-anginal,140,230,False,normal,154,False,4.5,upsloping,0
+50,Male,non-anginal,130,0,False,normal,108,,0.5,,0
+52,Male,non-anginal,122,147,False,lv hypertrophy,93,True,-0.3,,1
+59,Male,atypical angina,113,167,True,lv hypertrophy,124,False,0.2,,1
+59,Male,non-anginal,117,0,False,normal,140,True,1.9,downsloping,1
+51,Female,atypical angina,130,221,False,st-t abnormality,187,False,3.1,,0
+57,Male,atypical angina,118,132,False,normal,148,False,1.5,flat,0
+72,Male,asymptomatic,120,141,False,normal,85,True,0.2,,1
+54,Male,non-anginal,155,150,False,normal,104,,2.0,upsloping,0
+61,Male,non-anginal,125,30,True,normal,151,False,3.5,flat,1
+58,Female,atypical angina,134,208,False,normal,192,False,0.5,,0
+44,Female,atypical angina,144,157,False,normal,164,False,3.6,flat,1
+52,Male,asymptomatic,137,257,False,lv hypertrophy,165,,3.8,flat,1
+47,Female,asymptomatic,133,103,False,lv hypertrophy,130,,0.5,upsloping,1
+39,Female,atypical angina,130,116,False,normal,146,False,0.2,,0
+44,Female,asymptomatic,122,0,False,normal,146,True,0.5,,0
+65,Female,asymptomatic,122,0,True,normal,172,False,0.0,,0
+77,Male,non-anginal,114,0,False,normal,133,True,-0.2,,1
+40,Male,non-anginal,122,127,False,normal,170,False,2.6,upsloping,0
+40,Male,asymptomatic,132,279,False,lv hypertrophy,107,,1.2,flat,1
+77,Male,asymptomatic,111,60,False,st-t abnormality,63,True,-0.0,flat,1
+28,Female,atypical angina,110,106,False,normal,168,False,0.0,,0
+58,Male,non-anginal,130,0,False,normal,156,False,0.5,,1
+60,Male,asymptomatic,125,0,False,normal,130,False,5.0,flat,1
+58,Male,asymptomatic,130,0,False,st-t abnormality,63,False,-0.1,,0
+43,Male,asymptomatic,120,181,False,lv hypertrophy,140,True,0.3,flat,1
+71,Male,typical angina,164,0,True,st-t abnormality,134,True,0.8,flat,1
+68,Male,asymptomatic,151,162,False,normal,71,True,1.0,flat,1
+60,Male,typical angina,116,174,,normal,140,False,1.2,upsloping,0
+34,Male,atypical angina,136,225,False,normal,140,True,0.8,,0
+47,Female,non-anginal,130,169,False,lv hypertrophy,179,False,0.8,flat,1
+28,Male,atypical angina,149,151,False,normal,159,False,4.1,flat,0
+30,Male,atypical angina,133,141,False,normal,174,False,-0.2,,0
+44,Male,non-anginal,117,216,False,st-t abnormality,75,,0.5,flat,1
+47,Male,atypical angina,117,214,False,normal,107,False,-2.4,,1
+48,Female,non-anginal,126,156,False,lv hypertrophy,63,False,0.1,,0
+68,Male,asymptomatic,126,537,False,lv hypertrophy,119,False,4.5,upsloping,1
+28,Male,atypical angina,133,146,False,normal,192,False,1.3,flat,0
+68,Male,asymptomatic,123,528,True,,63,,4.3,flat,1
+77,Male,asymptomatic,119,327,True,st-t abnormality,84,True,1.9,flat,1
+58,Male,asymptomatic,108,177,True,st-t abnormality,118,True,0.5,flat,1
+70,Male,asymptomatic,147,125,True,lv hypertrophy,126,,4.3,downsloping,0
+56,Male,non-anginal,171,179,False,normal,71,True,0.7,,1
+42,Male,typical angina,149,0,,normal,63,False,0.2,,0
+28,Male,atypical angina,118,103,,normal,192,False,0.4,,0
+28,Female,typical angina,132,130,False,lv hypertrophy,177,False,-0.1,upsloping,0
+63,Male,asymptomatic,129,407,True,normal,63,True,0.3,downsloping,1
+28,Male,non-anginal,125,0,False,normal,170,False,-0.3,,0
+76,Male,asymptomatic,116,213,False,normal,130,True,-0.1,upsloping,1
+70,Male,non-anginal,135,112,,st-t abnormality,129,True,1.0,,1
+69,Male,asymptomatic,118,31,True,normal,124,True,0.5,flat,1
+42,Male,non-anginal,139,168,False,normal,161,True,-0.1,downsloping,1
+59,Female,atypical angina,127,193,False,normal,190,False,0.1,,0
+77,Male,asymptomatic,151,57,False,st-t abnormality,63,True,3.0,flat,1
+75,Female,non-anginal,125,271,False,normal,111,True,-0.0,downsloping,1
+48,Male,asymptomatic,135,4,True,normal,67,False,-0.0,upsloping,1
+51,Male,non-anginal,121,249,False,normal,151,,0.1,flat,0
+51,Female,non-anginal,129,208,True,lv hypertrophy,126,,0.3,,0
+50,Female,asymptomatic,130,174,False,normal,64,False,3.3,flat,0
+45,Male,asymptomatic,131,11,True,lv hypertrophy,132,False,-0.1,flat,1
+72,Male,non-anginal,138,0,True,st-t abnormality,63,,1.4,flat,1
+67,Male,asymptomatic,124,200,False,normal,154,True,0.8,,1
+52,Female,non-anginal,122,85,False,normal,170,False,2.0,,1
+41,Male,asymptomatic,179,174,False,normal,135,False,0.2,,1
+40,Male,asymptomatic,137,99,False,normal,192,False,2.9,downsloping,1
+47,Male,atypical angina,121,92,False,normal,186,,2.4,,0
+52,Male,atypical angina,109,226,False,normal,175,False,0.5,,0
+57,Male,asymptomatic,115,374,True,st-t abnormality,71,True,1.5,flat,1
+43,Male,non-anginal,137,530,False,st-t abnormality,153,False,-0.2,flat,0
+66,Male,asymptomatic,127,10,False,st-t abnormality,63,True,1.4,flat,1
+59,Male,non-anginal,129,152,False,st-t abnormality,143,False,3.7,flat,1

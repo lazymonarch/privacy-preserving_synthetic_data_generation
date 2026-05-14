@@ -1,0 +1,245 @@
+{
+    "processed_dataset_path": "data/processed/heart_disease_processed.csv",
+    "synthetic_paths": {
+        "synthetic_4x": "data/synthetic/synthetic_4x_20260501_224008.csv"
+    },
+    "attribute_inference_results": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "attacker_accuracy": 0.7336956521739131,
+            "attacker_auc": 0.815698230511717,
+            "baseline_accuracy": 0.5543478260869565,
+            "baseline_auc": 0.5,
+            "attack_gain": 0.17934782608695654
+        }
+    ],
+    "statistical_similarity_results": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "avg_ks": 0.07699790019762846,
+            "avg_p_value": 0.41436046074264304,
+            "jsd_score": 0.10635637875643197,
+            "correlation_distance": 1.9947757482363275
+        }
+    ],
+    "privacy_thresholds": {
+        "attacker_accuracy": 0.8,
+        "attacker_auc": 0.85,
+        "attack_gain": 0.3,
+        "avg_ks": 0.25,
+        "jsd_score": 0.2,
+        "correlation_distance": 4.5
+    },
+    "statistical_metric_detail": [
+        {
+            "dataset": "synthetic_4x",
+            "feature": "age",
+            "ks_stat": 0.14775815217391305,
+            "p_value": 1.1700540794630133e-11
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "trestbps",
+            "ks_stat": 0.13620923913043478,
+            "p_value": 5.748935076473556e-10
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "chol",
+            "ks_stat": 0.3984375,
+            "p_value": 3.0217312955262354e-84
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "thalch",
+            "ks_stat": 0.18172554347826086,
+            "p_value": 1.9104920223778118e-17
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "oldpeak",
+            "ks_stat": 0.18546195652173914,
+            "p_value": 3.716072313042218e-18
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "target_binary",
+            "ks_stat": 0.010869565217391304,
+            "p_value": 0.9999996947805337
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "sex_Female",
+            "ks_stat": 0.01358695652173913,
+            "p_value": 0.9998854056983879
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "sex_Male",
+            "ks_stat": 0.01358695652173913,
+            "p_value": 0.9998854056983879
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "cp_asymptomatic",
+            "ks_stat": 0.09103260869565218,
+            "p_value": 0.000110203353269437
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "cp_atypical angina",
+            "ks_stat": 0.004415760869565217,
+            "p_value": 1.0
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "cp_non-anginal",
+            "ks_stat": 0.07642663043478261,
+            "p_value": 0.001988124237690693
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "cp_typical angina",
+            "ks_stat": 0.010190217391304348,
+            "p_value": 0.9999999687322353
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "fbs_False",
+            "ks_stat": 0.07676630434782608,
+            "p_value": 0.001869495090628981
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "fbs_True",
+            "ks_stat": 0.03328804347826087,
+            "p_value": 0.5251460489653178
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "restecg_lv hypertrophy",
+            "ks_stat": 0.06046195652173913,
+            "p_value": 0.02632775875540737
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "restecg_normal",
+            "ks_stat": 0.057744565217391304,
+            "p_value": 0.03848657400058921
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "restecg_st-t abnormality",
+            "ks_stat": 0.0078125,
+            "p_value": 0.9999999999999427
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "exang_False",
+            "ks_stat": 0.017323369565217392,
+            "p_value": 0.9937690155518208
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "exang_True",
+            "ks_stat": 0.049592391304347824,
+            "p_value": 0.10826232715982007
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "slope_downsloping",
+            "ks_stat": 0.026494565217391304,
+            "p_value": 0.7968516737356871
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "slope_flat",
+            "ks_stat": 0.06351902173913043,
+            "p_value": 0.016820666297275987
+        },
+        {
+            "dataset": "synthetic_4x",
+            "feature": "slope_upsloping",
+            "ks_stat": 0.03125,
+            "p_value": 0.6065277736945563
+        }
+    ],
+    "privacy_metric_detail": [
+        {
+            "dataset": "synthetic_4x",
+            "Metric": "attacker_accuracy",
+            "Observed": 0.7336956521739131,
+            "Threshold": 0.8,
+            "Direction": "le",
+            "Passed": true,
+            "Risk Band": "Low"
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Metric": "attacker_auc",
+            "Observed": 0.815698230511717,
+            "Threshold": 0.85,
+            "Direction": "le",
+            "Passed": true,
+            "Risk Band": "Medium"
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Metric": "attack_gain",
+            "Observed": 0.17934782608695654,
+            "Threshold": 0.3,
+            "Direction": "le",
+            "Passed": true,
+            "Risk Band": "Low"
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Metric": "avg_ks",
+            "Observed": 0.07699790019762846,
+            "Threshold": 0.25,
+            "Direction": "le",
+            "Passed": true,
+            "Risk Band": "Low"
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Metric": "jsd_score",
+            "Observed": 0.10635637875643197,
+            "Threshold": 0.2,
+            "Direction": "le",
+            "Passed": true,
+            "Risk Band": "Low"
+        },
+        {
+            "dataset": "synthetic_4x",
+            "Metric": "correlation_distance",
+            "Observed": 1.9947757482363275,
+            "Threshold": 4.5,
+            "Direction": "le",
+            "Passed": true,
+            "Risk Band": "Low"
+        }
+    ],
+    "privacy_matrix": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "attacker_accuracy": 0.7336956521739131,
+            "attacker_auc": 0.815698230511717,
+            "attack_gain": 0.17934782608695654,
+            "avg_ks": 0.07699790019762846,
+            "avg_p_value": 0.41436046074264304,
+            "jsd_score": 0.10635637875643197,
+            "correlation_distance": 1.9947757482363275,
+            "overall_privacy_risk": "Medium",
+            "failed_metrics": "None",
+            "statistical_privacy_passed": true,
+            "privacy_gate_passed": true
+        }
+    ],
+    "approved_for_utility_evaluation": [
+        "synthetic_4x"
+    ]
+}

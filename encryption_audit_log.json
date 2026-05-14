@@ -1,0 +1,7 @@
+{
+    "timestamp": "2026-05-01 22:37:31",
+    "raw_hash": "61de24e4c603ce5cab1c79050cd23dfce2307a1a84e90450fee00ccfe1ba4f97",
+    "processed_hash": "933d2e930aa3161afac199cb30ca2efe7d37a77e42b40e22daafe6c14ca0a983",
+    "encryption_method": "Hybrid AES-256-GCM + RSA-2048",
+    "rsa_key_size": 2048
+}

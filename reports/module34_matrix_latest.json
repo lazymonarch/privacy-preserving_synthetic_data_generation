@@ -1,0 +1,70 @@
+{
+    "module12_overview": {
+        "processed_rows": 920,
+        "processed_cols": 12,
+        "train_real_rows": 736,
+        "test_real_rows": 184
+    },
+    "privacy_matrix": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "attacker_accuracy": 0.7336956521739131,
+            "attacker_auc": 0.815698230511717,
+            "attack_gain": 0.17934782608695654,
+            "avg_ks": 0.07699790019762846,
+            "avg_p_value": 0.41436046074264304,
+            "jsd_score": 0.10635637875643197,
+            "correlation_distance": 1.9947757482363275,
+            "overall_privacy_risk": "Medium",
+            "failed_metrics": "None",
+            "statistical_privacy_passed": true,
+            "privacy_gate_passed": true
+        }
+    ],
+    "utility_matrix": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "statistical_privacy_passed": true,
+            "privacy_gate_passed": true,
+            "utility_acceptance_ratio": 0.8866666666666667,
+            "utility_ratio_passed": true,
+            "accuracy_retention_mean": 0.9343311318311317,
+            "f1_retention_mean": 0.9329091666888715,
+            "task_utility_passed": true,
+            "utility_passed": true,
+            "embedding_cosine_similarity": -0.3525225612276767,
+            "representation_similarity_passed": false,
+            "approval_status": "APPROVED_SYNTHETIC_DATASET"
+        }
+    ],
+    "combined_matrix": [
+        {
+            "dataset": "synthetic_4x",
+            "synthetic_path": "data/synthetic/synthetic_4x_20260501_224008.csv",
+            "statistical_privacy_passed_utility": true,
+            "privacy_gate_passed_utility": true,
+            "utility_acceptance_ratio": 0.8866666666666667,
+            "utility_ratio_passed": true,
+            "accuracy_retention_mean": 0.9343311318311317,
+            "f1_retention_mean": 0.9329091666888715,
+            "task_utility_passed": true,
+            "utility_passed": true,
+            "embedding_cosine_similarity": -0.3525225612276767,
+            "representation_similarity_passed": false,
+            "approval_status": "APPROVED_SYNTHETIC_DATASET",
+            "attacker_accuracy": 0.7336956521739131,
+            "attacker_auc": 0.815698230511717,
+            "attack_gain": 0.17934782608695654,
+            "avg_ks": 0.07699790019762846,
+            "avg_p_value": 0.41436046074264304,
+            "jsd_score": 0.10635637875643197,
+            "correlation_distance": 1.9947757482363275,
+            "overall_privacy_risk": "Medium",
+            "failed_metrics": "None",
+            "statistical_privacy_passed_privacy": true,
+            "privacy_gate_passed_privacy": true
+        }
+    ]
+}
